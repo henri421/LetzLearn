@@ -1,19 +1,20 @@
 import { useEffect, useState } from 'react';
 import { db } from './db/database';
 import Session from './components/Session';
-import Quiz from './components/Quiz';
-import Phrases from './components/Phrases';
+import Themes from './components/Themes';
+import Practice from './components/Practice';
 import Dashboard from './components/Dashboard';
 
 const AVAILABLE_LANGS = [{ code: 'lb', name: 'Lëtzebuergesch' }] as const;
 
-type View = 'dashboard' | 'session' | 'quiz' | 'phrases';
+type View = 'dashboard' | 'session' | 'themes' | 'practice';
 
+// Maximum 4 onglets en bas, options limitées en haut (sélecteur de langue uniquement).
 const TABS: { id: View; label: string }[] = [
   { id: 'dashboard', label: 'Accueil' },
   { id: 'session', label: 'Session' },
-  { id: 'quiz', label: 'Quiz' },
-  { id: 'phrases', label: 'Phrases' },
+  { id: 'themes', label: 'Thèmes' },
+  { id: 'practice', label: "S'entraîner" },
 ];
 
 export default function App() {
@@ -50,10 +51,12 @@ export default function App() {
 
       {!activeLang && <p className="tagline">Choisis une langue pour commencer.</p>}
 
-      {activeLang && view === 'dashboard' && <Dashboard lang={activeLang} onStartSession={() => setView('session')} />}
+      {activeLang && view === 'dashboard' && (
+        <Dashboard lang={activeLang} onStartSession={() => setView('session')} />
+      )}
       {activeLang && view === 'session' && <Session lang={activeLang} onExit={() => setView('dashboard')} />}
-      {activeLang && view === 'quiz' && <Quiz lang={activeLang} onExit={() => setView('dashboard')} />}
-      {activeLang && view === 'phrases' && <Phrases lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'themes' && <Themes lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'practice' && <Practice lang={activeLang} onExit={() => setView('dashboard')} />}
 
       {activeLang && (
         <nav className="tabbar">

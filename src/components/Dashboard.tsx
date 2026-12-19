@@ -11,10 +11,24 @@ interface Props {
 
 const EXPORT_MAX_BYTES = 5 * 1024 * 1024;
 
+const WIDGETS = [
+  { id: 'due', label: 'Cartes dues', value: (s: LangStats) => String(s.due) },
+  { id: 'known', label: 'Mots connus', value: (s: LangStats) => String(s.known) },
+  { id: 'mastered', label: 'Mots maîtrisés', value: (s: LangStats) => String(s.mastered) },
+  { id: 'streak', label: 'Série (jours)', value: (s: LangStats) => String(s.streakDays) },
+  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => `${s.weekMinutes} min` },
+  { id: 'reviews', label: 'Révisions totales', value: (s: LangStats) => String(s.totalReviews) },
+  { id: 'success', label: 'Taux de réussite', value: (s: LangStats) => (s.successRate === null ? '—' : `${s.successRate} %`) },
+] as const;
+
+type WidgetId = (typeof WIDGETS)[number]['id'];
+
 export default function Dashboard({ lang, onStartSession }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [editing, setEditing] = useState(false);
+  const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -22,11 +36,14 @@ export default function Dashboard({ lang, onStartSession }: Props) {
       const p = await loadPack(lang);
       setPack(p);
       setStats(await computeStats(p, lang));
+      const saved = await db.meta.get(`dashboard:widgets:${lang}`);
+      if (saved && Array.isArray(saved.value)) {
+        setVisible(saved.value as WidgetId[]);
+      }
     })();
   }, [lang]);
 
   useEffect(() => {
-    // Persistance iOS : demander un stockage persistant (accordé selon heuristiques WebKit).
     if (navigator.storage?.persist) {
       void navigator.storage.persist().then((granted) => {
         if (!granted) setMessage('Stockage persistant non accordé : prévois un export régulier.');
@@ -34,9 +51,10 @@ export default function Dashboard({ lang, onStartSession }: Props) {
     }
   }, []);
 
-  async function refresh() {
-    if (!pack) return;
-    setStats(await computeStats(pack, lang));
+  async function toggleWidget(id: WidgetId) {
+    const next = visible.includes(id) ? visible.filter((w) => w !== id) : [...visible, id];
+    setVisible(next);
+    await db.meta.put({ key: `dashboard:widgets:${lang}`, value: next });
   }
 
   async function exportJson() {
@@ -75,7 +93,7 @@ export default function Dashboard({ lang, onStartSession }: Props) {
         await db.meta.bulkPut((data.meta as never[]) ?? []);
       });
       setMessage('Import réussi.');
-      await refresh();
+      if (pack) setStats(await computeStats(pack, lang));
     } catch (e) {
       setMessage(e instanceof Error ? `Import refusé : ${e.message}` : 'Import refusé.');
     }
@@ -85,38 +103,52 @@ export default function Dashboard({ lang, onStartSession }: Props) {
 
   return (
     <section className="panel dashboard">
-      <h2>{pack.name}</h2>
+      <div className="dashboard-head">
+        <h2>{pack.name}</h2>
+        <button className="link" onClick={() => setEditing((e) => !e)}>
+          {editing ? 'Terminé' : 'Personnaliser'}
+        </button>
+      </div>
+
       <button className="primary pill" onClick={onStartSession}>
         Commencer la session ({stats.due} dues)
       </button>
+
+      {editing && (
+        <div className="widget-picker">
+          {WIDGETS.map((w) => (
+            <label key={w.id} className="widget-toggle">
+              <input
+                type="checkbox"
+                checked={visible.includes(w.id)}
+                onChange={() => void toggleWidget(w.id)}
+              />
+              {w.label}
+            </label>
+          ))}
+        </div>
+      )}
+
       <div className="stat-grid">
-        <div className="stat">
-          <span className="stat-value">{stats.due}</span>
-          <span className="stat-label">cartes dues</span>
-        </div>
-        <div className="stat">
-          <span className="stat-value">{stats.known}</span>
-          <span className="stat-label">mots connus</span>
-        </div>
-        <div className="stat">
-          <span className="stat-value">{stats.mastered}</span>
-          <span className="stat-label">mots maîtrisés</span>
-        </div>
-        <div className="stat">
-          <span className="stat-value">{pack.lexemes.length}</span>
-          <span className="stat-label">mots du paquet</span>
-        </div>
+        {WIDGETS.filter((w) => visible.includes(w.id)).map((w) => (
+          <div key={w.id} className="stat">
+            <span className="stat-value">{w.value(stats)}</span>
+            <span className="stat-label">{w.label}</span>
+          </div>
+        ))}
       </div>
 
       {Object.entries(stats.byTier).map(([tier, s]) => (
         <div key={tier} className="tier-row">
-          <span>Palier {tier}</span>
+          <div className="tier-head">
+            <span>Palier {tier}</span>
+            <span>
+              {s.known}/{s.total} connus
+            </span>
+          </div>
           <div className="bar">
             <div className="bar-fill" style={{ width: `${Math.round((s.known / s.total) * 100)}%` }} />
           </div>
-          <span>
-            {s.known}/{s.total} connus
-          </span>
         </div>
       ))}
 

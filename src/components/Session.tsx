@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { audioUrl, loadPack } from '../engine/packLoader';
 import { buildSession, cardId, type SessionItem } from '../engine/session';
@@ -23,6 +23,11 @@ export default function Session({ lang, onExit }: Props) {
   const [diacriticFree, setDiacriticFree] = useState(false);
   const [results, setResults] = useState<{ good: number; again: number }>({ good: 0, again: 0 });
   const [error, setError] = useState<string | null>(null);
+  const itemStartRef = useRef<number>(Date.now());
+
+  useEffect(() => {
+    itemStartRef.current = Date.now();
+  }, [index]);
 
   useEffect(() => {
     void (async () => {
@@ -58,6 +63,7 @@ export default function Session({ lang, onExit }: Props) {
     async (grade: Grade) => {
       if (!pack || !item) return;
       const started = Date.now();
+      const elapsedMs = started - itemStartRef.current;
       const id = cardId(item.lexeme.id, item.skill);
       const existing = await db.cards.get(id);
       const prev = (existing?.fsrs as Card | undefined) ?? newCard();
@@ -80,7 +86,7 @@ export default function Session({ lang, onExit }: Props) {
         stateBefore: String(log.state),
         stateAfter: String(card.state),
         scheduledDays: log.scheduled_days ?? 0,
-        elapsedMs: 0,
+        elapsedMs,
       });
       await db.practiceLogs.add({
         at: started,
@@ -88,7 +94,7 @@ export default function Session({ lang, onExit }: Props) {
         lexemeId: item.lexeme.id,
         exerciseType: 'production',
         success: grade >= 3,
-        elapsedMs: 0,
+        elapsedMs,
       });
       setResults((r) => ({ good: r.good + (grade >= 3 ? 1 : 0), again: r.again + (grade === 1 ? 1 : 0) }));
       setInput('');
