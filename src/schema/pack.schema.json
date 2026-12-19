@@ -42,6 +42,7 @@
           }
         },
         "ipa": { "type": ["string", "null"] },
+        "cefr": { "type": ["string", "null"], "description": "Niveau CECR le plus bas (A1, A2, B1...), ex. depuis les catégories GWS du LOD" },
         "forms": {
           "type": "array",
           "description": "Formes fléchies et traits morphologiques génériques (genre, cas, auxiliaire, règle de l'Eifel...).",
