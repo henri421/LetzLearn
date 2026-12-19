@@ -131,6 +131,14 @@ export default function Session({ lang, onExit }: Props) {
       </p>
       <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
       {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
+      {(() => {
+        const ex = item.lexeme.examples.find((e) => e.fr);
+        return ex ? (
+          <p className="example-line">
+            {ex.text} {ex.fr && <span className="example-fr">— {ex.fr}</span>}
+          </p>
+        ) : null;
+      })()}
       {item.lexeme.audio?.file && (
         <button className="audio-btn" onClick={playAudio} aria-label="Écouter">
           🔊 Écouter
