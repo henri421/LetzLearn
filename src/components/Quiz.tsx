@@ -3,6 +3,7 @@ import type { Pack } from '../schema/pack';
 import { loadPack, audioUrl } from '../engine/packLoader';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import { db } from '../db/database';
+import { lexemeLevel } from '../engine/levels';
 
 interface Props {
   lang: string;
@@ -73,7 +74,7 @@ export default function Quiz({ lang, onExit }: Props) {
       <p className="progress-line">
         Question {index + 1} / {questions.length}
       </p>
-      <h2 className="gloss">{q.lexeme.lemma}</h2>
+      <h2 className="gloss">{q.lexeme.lemma}<span className="level-badge">Niveau {lexemeLevel(q.lexeme)}</span></h2>
       {q.lexeme.audio?.file && (
         <button
           className="audio-btn"
