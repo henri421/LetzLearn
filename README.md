@@ -38,9 +38,9 @@ src/
   App.tsx    écran d'accueil (sélecteur de langue, session du jour)
 content-src/ sources brutes : listes de mots, fiches PDF, mini-dialogues
 docs/        plans v1 (pré-audit) et v2 (audité, référence)
-adapters/    adaptateurs de langue Python (hors ligne) — à venir
-packs/       paquets de langue générés (pack.json + audio + LICENSES.json) — à venir
-scripts/     build_pack.py et utilitaires — à venir
+adapters/    adaptateur lb (API LOD, CC0) — scripts/build_pack.py génère le paquet
+scripts/     build_pack.py, build_themes.py, build_parcours.py, build_translations.py
+public/packs/ paquets générés : pack.json (311 lexèmes) + audio/ + themes.json + parcours.json + LICENSES.json
 ```
 
 Le plan de référence est [docs/plan-v2-audite.md](docs/plan-v2-audite.md).

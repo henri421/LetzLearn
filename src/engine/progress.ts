@@ -36,7 +36,7 @@ export function levelRank(level: string): number {
   return i === -1 ? 99 : i;
 }
 
-function currentStreak(timestamps: number[]): number {
+export function currentStreak(timestamps: number[]): number {
   const daySet = new Set(timestamps.map((t) => new Date(t).toDateString()));
   if (daySet.size === 0) return 0;
   const dayMs = 86_400_000;
@@ -57,7 +57,7 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
   const now = Date.now();
   const weekAgo = now - 7 * 86_400_000;
   const cards = await db.cards.where('lang').equals(lang).toArray();
-  const reviewLogs = await db.reviewLogs.toArray();
+  const reviewLogs = (await db.reviewLogs.toArray()).filter((r) => r.cardId.startsWith(`${lang}:`));
   const practiceLogs = await db.practiceLogs.where('lang').equals(lang).toArray();
 
   const byTier: Record<number, { total: number; known: number; mastered: number }> = {};
@@ -109,7 +109,7 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
     }
   }
 
-  const langReviews = reviewLogs.filter((r) => r.cardId.startsWith(`${lang}:`));
+  const langReviews = reviewLogs;
   const weekMs =
     reviewLogs.filter((r) => r.reviewedAt >= weekAgo).reduce((s, r) => s + r.elapsedMs, 0) +
     practiceLogs.filter((p) => p.at >= weekAgo).reduce((s, p) => s + p.elapsedMs, 0);

@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react';
 import type { Pack } from '../schema/pack';
-import { loadPack, audioUrl } from '../engine/packLoader';
+import { loadPack } from '../engine/packLoader';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
+import AudioButton from './AudioButton';
+import { lexemeLevel } from '../engine/levels';
 import { db } from '../db/database';
 
 interface Props {
@@ -16,6 +18,7 @@ export default function Quiz({ lang, onExit }: Props) {
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
+  const [rated, setRated] = useState(false);
   const [score, setScore] = useState(0);
 
   useEffect(() => {
@@ -53,6 +56,20 @@ export default function Quiz({ lang, onExit }: Props) {
     });
   }
 
+  // Volet de notation façon Anki (auto-évaluation, journal de pratique uniquement).
+  async function rate(label: string) {
+    if (rated || !q) return;
+    setRated(true);
+    await db.practiceLogs.add({
+      at: Date.now(),
+      lang,
+      lexemeId: q.lexeme.id,
+      exerciseType: `quiz_vocab_rated:${label}`,
+      success: label !== 'Encore',
+      elapsedMs: 0,
+    });
+  }
+
   if (!pack || questions.length === 0) return <p>Chargement du quiz…</p>;
   if (index >= questions.length) {
     return (
@@ -73,17 +90,13 @@ export default function Quiz({ lang, onExit }: Props) {
       <p className="progress-line">
         Question {index + 1} / {questions.length}
       </p>
-      <h2 className="gloss">{q.lexeme.lemma}</h2>
+      <h2 className="gloss">{q.lexeme.lemma}<span className="level-badge">Niveau {lexemeLevel(q.lexeme)}</span></h2>
       {q.lexeme.audio?.file && (
-        <button
-          className="audio-btn"
-          onClick={() => {
-            const url = audioUrl(pack, q.lexeme.audio?.file ?? null);
-            if (url) new Audio(url).play().catch(() => undefined);
-          }}
-        >
-          🔊 Écouter
-        </button>
+        <AudioButton
+          url={`/packs/${pack.lang}-${pack.source_lang}/audio/${q.lexeme.audio.file}`}
+          label={`Écouter ${q.lexeme.lemma}`}
+          autoPlay={picked !== null}
+        />
       )}
       <div className="options">
         {q.options.map((opt, i) => (
@@ -100,7 +113,27 @@ export default function Quiz({ lang, onExit }: Props) {
         ))}
       </div>
       {picked !== null && (
-        <button className="primary" onClick={() => { setPicked(null); setIndex(index + 1); }}>
+        <div className={picked === q.answerIndex ? 'feedback ok' : 'feedback ko'}>
+          <p>
+            <strong>{q.lexeme.lemma}</strong>
+            <span className="level-badge">Niveau {lexemeLevel(q.lexeme)}</span>
+            {' — '}
+            {q.lexeme.senses[0].gloss_fr}
+          </p>
+          {q.lexeme.examples[0] && <p className="example-line">{q.lexeme.examples[0].text}</p>}
+          {!rated && (
+            <div className="rating-row">
+              {['Encore', 'Difficile', 'Bien', 'Facile'].map((label) => (
+                <button key={label} onClick={() => void rate(label)}>
+                  {label}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+      {picked !== null && (
+        <button className="primary" onClick={() => { setPicked(null); setRated(false); setIndex(index + 1); }}>
           {index + 1 >= questions.length ? 'Voir le score' : 'Suivant'}
         </button>
       )}

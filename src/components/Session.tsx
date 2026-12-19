@@ -3,9 +3,11 @@ import type { Pack } from '../schema/pack';
 import { audioUrl, loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { buildSession, cardId, type SessionItem } from '../engine/session';
+import { loadSettings, type SessionSettings } from '../engine/settings';
 import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
 import { db } from '../db/database';
+import { lexemeLevel } from '../engine/levels';
 
 interface Props {
   lang: string;
@@ -24,18 +26,32 @@ export default function Session({ lang, onExit }: Props) {
   const [diacriticFree, setDiacriticFree] = useState(false);
   const [results, setResults] = useState<{ good: number; again: number }>({ good: 0, again: 0 });
   const [error, setError] = useState<string | null>(null);
+  const [settings, setSettings] = useState<SessionSettings | null>(null);
+  const [rated, setRated] = useState(false);
   const itemStartRef = useRef<number>(Date.now());
 
   useEffect(() => {
     itemStartRef.current = Date.now();
   }, [index]);
 
+  // Plafond de durée de session (plan v2 : 10 min par défaut).
+  useEffect(() => {
+    if (!settings || phase === 'done') return;
+    const t = setInterval(() => {
+      if (Date.now() - sessionStartRef.current > settings.maxMinutes * 60_000) setPhase('done');
+    }, 15_000);
+    return () => clearInterval(t);
+  }, [settings, phase]);
+  const sessionStartRef = useRef(Date.now());
+
   useEffect(() => {
     void (async () => {
       try {
         const p = await loadPack(lang);
         setPack(p);
-        setItems(await buildSession(p, lang));
+        const st = await loadSettings(lang);
+        setSettings(st);
+        setItems(await buildSession(p, lang, { newPerDay: st.newPerDay }));
       } catch (e) {
         setError(e instanceof Error ? e.message : String(e));
       }
@@ -55,7 +71,8 @@ export default function Session({ lang, onExit }: Props) {
 
   const rate = useCallback(
     async (grade: Grade) => {
-      if (!pack || !item) return;
+      if (!pack || !item || rated) return;
+      setRated(true);
       const started = Date.now();
       const elapsedMs = started - itemStartRef.current;
       const id = cardId(item.lexeme.id, item.skill);
@@ -82,18 +99,20 @@ export default function Session({ lang, onExit }: Props) {
         scheduledDays: log.scheduled_days ?? 0,
         elapsedMs,
       });
-      await db.practiceLogs.add({
-        at: started,
-        lang,
-        lexemeId: item.lexeme.id,
-        exerciseType: 'production',
-        success: grade >= 3,
-        elapsedMs,
-      });
       setResults((r) => ({ good: r.good + (grade >= 3 ? 1 : 0), again: r.again + (grade === 1 ? 1 : 0) }));
       setInput('');
+      setRated(false);
       setPhase('answer');
       setCorrect(null);
+      // M3 : une carte notée Again revient dans la session, après ~againDelayMin positions.
+      if (grade === 1 && settings) {
+        const back = Math.max(1, Math.round(settings.againDelayMin / 2));
+        setItems((prev) => {
+          const next = [...prev];
+          next.splice(Math.min(index + 1 + back, next.length), 0, item);
+          return next;
+        });
+      }
       setIndex((i) => i + 1);
       if (index + 1 >= items.length) setPhase('done');
     },
@@ -123,18 +142,18 @@ export default function Session({ lang, onExit }: Props) {
       <p className="progress-line">
         Carte {index + 1} / {items.length} — {item.kind === 'new' ? 'nouveau mot' : 'à revoir'}
       </p>
-      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
-      {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
-      {(() => {
-        const ex = item.lexeme.examples.find((e) => e.fr);
-        return ex ? (
-          <p className="example-line">
-            {ex.text} {ex.fr && <span className="example-fr">— {ex.fr}</span>}
-          </p>
-        ) : null;
-      })()}
-      {item.lexeme.audio?.file && pack && (
-        <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} />
+      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}<span className="level-badge">Niveau {lexemeLevel(item.lexeme)}</span></h2>
+      {phase === 'feedback' && (
+        <>
+          {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
+          {(() => {
+            const ex = item.lexeme.examples.find((e) => e.fr) ?? item.lexeme.examples[0];
+            return ex ? <p className="example-line">{ex.text}{ex.fr && <span className="example-fr"> — {ex.fr}</span>}</p> : null;
+          })()}
+          {item.lexeme.audio?.file && pack && (
+            <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} autoPlay />
+          )}
+        </>
       )}
 
       {phase === 'answer' && (
@@ -144,7 +163,7 @@ export default function Session({ lang, onExit }: Props) {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && input.trim() && submit()}
-            placeholder={`Écris « ${item.lexeme.lemma} » en luxembourgeois`}
+            placeholder="Ta réponse en luxembourgeois"
             autoFocus
           />
           <button className="primary" onClick={submit} disabled={!input.trim()}>

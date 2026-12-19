@@ -5,17 +5,13 @@
  "name": "Lëtzebuergesch",
  "lexemes": [
   {
-   "id": "lb:lod:moien1",
+   "id": "lb:lod:moien2",
    "lang": "lb",
-   "lemma": "Moien",
-   "pos": "SUBST",
+   "lemma": "moien",
+   "pos": "INTERJ",
    "senses": [
     {
-     "gloss_fr": "matin",
-     "register": null
-    },
-    {
-     "gloss_fr": "matinée",
+     "gloss_fr": "bonjour",
      "register": null
     }
    ],
@@ -30,26 +26,20 @@
    "tier": 1,
    "examples": [
     {
-     "text": "mäi Papp mécht all Moien de Baart",
+     "text": "moien , Madamm, wat kann ech fir Iech maachen?",
      "fr": "",
      "fr_status": "draft",
-     "audio": "fe798a824c6166f11c45939611fb8408.ogg"
+     "audio": "9bb3ff56b0168aa51fe1737239761208.ogg"
     },
     {
-     "text": "erwäch mech muer de Moien ëm siwen Auer!",
+     "text": "moien , wéi geet et?",
      "fr": "",
      "fr_status": "draft",
-     "audio": "9bd1640635f4d3031bc70763e5aa8694.ogg"
-    },
-    {
-     "text": "mir haten haut e stressege Moien",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "8d8c4269cbd19364fadefa2526602fb5.ogg"
+     "audio": "f20e0cdaccb6c76c06f8720ac34ac7a9.ogg"
     }
    ],
    "audio": {
-    "file": "moien1.ogg",
+    "file": "moien2.ogg",
     "kind": "native"
    },
    "provenance": {
@@ -57,21 +47,21 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
-   "id": "lb:lod:addi1",
+   "id": "lb:lod:addi2",
    "lang": "lb",
-   "lemma": "Äddi",
-   "pos": "SUBST",
+   "lemma": "äddi",
+   "pos": "INTERJ",
    "senses": [
     {
-     "gloss_fr": "dire au revoir (à)",
+     "gloss_fr": "au revoir",
      "register": null
     }
    ],
    "ipa": "ˈædiː",
-   "cefr": null,
+   "cefr": "A1",
    "forms": [],
    "freq": {
     "rank": 2,
@@ -81,26 +71,20 @@
    "tier": 1,
    "examples": [
     {
-     "text": "hien ass gaangen, ouni Äddi ze soen",
+     "text": "äddi a schéine Weekend!",
      "fr": "",
      "fr_status": "draft",
-     "audio": "999697144fc65416a370c4b60c6eecef.ogg"
+     "audio": "711056cf5afdcf9c066887536c71cd5a.ogg"
     },
     {
-     "text": "ech gi menger Frëndin nach séier Äddi soen, ier mer fueren",
+     "text": "äddi a merci, mir gesinn eis d' nächst Woch erëm!",
      "fr": "",
      "fr_status": "draft",
-     "audio": "a54c331400793c7599b9ae7bab943ddb.ogg"
-    },
-    {
-     "text": "um Begriefnes huet déi ganz Famill dem Bopa eng leschte Kéier Äddi gesot",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "96944ba052cdd92531819decc93e3433.ogg"
+     "audio": "9feb11a9cb92cde6bc9cdba12ab9989a.ogg"
     }
    ],
    "audio": {
-    "file": "addi1.ogg",
+    "file": "addi2.ogg",
     "kind": "native"
    },
    "provenance": {
@@ -108,25 +92,21 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
-   "id": "lb:lod:merci1",
+   "id": "lb:lod:merci2",
    "lang": "lb",
-   "lemma": "Merci",
-   "pos": "SUBST",
+   "lemma": "merci",
+   "pos": "INTERJ",
    "senses": [
     {
-     "gloss_fr": "dire merci (à)",
-     "register": null
-    },
-    {
-     "gloss_fr": "remercier",
+     "gloss_fr": "merci",
      "register": null
     }
    ],
    "ipa": "mˈɛʀsiː",
-   "cefr": null,
+   "cefr": "A1",
    "forms": [],
    "freq": {
     "rank": 3,
@@ -136,26 +116,20 @@
    "tier": 1,
    "examples": [
     {
-     "text": "hien huet d' Geleeënheet ergraff, fir de Leit Merci ze soen",
+     "text": "merci fir Är Hëllef!",
      "fr": "",
      "fr_status": "draft",
-     "audio": "fbe94b5e3c76829d011ed172e74e490e.ogg"
+     "audio": "0b878b053872b39db3502da0892020c0.ogg"
     },
     {
-     "text": "als Merci krut ech e Fräibilljee",
+     "text": "dat ass awer léif, villmools merci !",
      "fr": "",
      "fr_status": "draft",
-     "audio": "37bca85bbfc4926c24becf109920f5b9.ogg"
-    },
-    {
-     "text": "bei deene kritt ee kee Merci !",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "58b84f98a0edb028faa6e0b7094cc5bb.ogg"
+     "audio": "8918867130a9e4a8a0fff4fe6bf73c0d.ogg"
     }
    ],
    "audio": {
-    "file": "merci1.ogg",
+    "file": "merci2.ogg",
     "kind": "native"
    },
    "provenance": {
@@ -163,7 +137,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:jo1",
@@ -218,7 +192,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nee1",
@@ -263,7 +237,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:pardon1",
@@ -314,7 +288,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gar1",
@@ -369,7 +343,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mann1",
@@ -424,7 +398,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fra1",
@@ -479,7 +453,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kand1",
@@ -530,7 +504,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:frend1",
@@ -585,7 +559,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:numm1",
@@ -640,7 +614,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wat1",
@@ -649,11 +623,11 @@
    "pos": "PRON",
    "senses": [
     {
-     "gloss_fr": "qu'est-ce qui",
+     "gloss_fr": "que",
      "register": null
     },
     {
-     "gloss_fr": "que",
+     "gloss_fr": "qu'est-ce qui",
      "register": null
     }
    ],
@@ -695,7 +669,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wien1",
@@ -750,7 +724,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wou1",
@@ -805,7 +779,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:weini1",
@@ -860,7 +834,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:firwat1",
@@ -911,7 +885,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wei3",
@@ -966,7 +940,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sinn1",
@@ -1021,7 +995,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:hunn1",
@@ -1076,7 +1050,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:maachen1",
@@ -1131,7 +1105,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:goen1",
@@ -1140,11 +1114,11 @@
    "pos": "VRB",
    "senses": [
     {
-     "gloss_fr": "marcher",
+     "gloss_fr": "aller",
      "register": null
     },
     {
-     "gloss_fr": "aller",
+     "gloss_fr": "marcher",
      "register": null
     }
    ],
@@ -1186,7 +1160,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kommen1",
@@ -1195,11 +1169,11 @@
    "pos": "VRB",
    "senses": [
     {
-     "gloss_fr": "s'approcher",
+     "gloss_fr": "venir",
      "register": null
     },
     {
-     "gloss_fr": "venir",
+     "gloss_fr": "s'approcher",
      "register": null
     }
    ],
@@ -1241,7 +1215,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schwatzen1",
@@ -1296,7 +1270,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:verstoen1",
@@ -1351,7 +1325,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wessen2",
@@ -1406,7 +1380,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gesinn1",
@@ -1461,7 +1435,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:iessen3",
@@ -1512,7 +1486,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:drenken1",
@@ -1567,7 +1541,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schaffen3",
@@ -1622,7 +1596,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wellen1",
@@ -1677,7 +1651,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kennen1",
@@ -1732,7 +1706,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mussen1",
@@ -1787,7 +1761,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:haus1",
@@ -1838,7 +1812,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:aarbecht1",
@@ -1893,7 +1867,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:waasser2",
@@ -1948,7 +1922,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kaffi1",
@@ -2003,7 +1977,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:brout1",
@@ -2054,7 +2028,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:auto1",
@@ -2109,7 +2083,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:stad1",
@@ -2160,7 +2134,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dag1",
@@ -2215,7 +2189,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nuecht1",
@@ -2270,7 +2244,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:owend1",
@@ -2325,7 +2299,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:haut1",
@@ -2380,7 +2354,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:muer1",
@@ -2431,7 +2405,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:geschter1",
@@ -2476,7 +2450,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:elo1",
@@ -2531,7 +2505,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:woch1",
@@ -2582,7 +2556,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:joer1",
@@ -2637,7 +2611,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:eent2",
@@ -2651,7 +2625,7 @@
     }
    ],
    "ipa": "eːnt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 50,
@@ -2688,7 +2662,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zwee2",
@@ -2702,7 +2676,7 @@
     }
    ],
    "ipa": "tsweː",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 51,
@@ -2739,7 +2713,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:drai1",
@@ -2753,7 +2727,7 @@
     }
    ],
    "ipa": "dʀæːɪ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 52,
@@ -2790,7 +2764,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:veier1",
@@ -2804,7 +2778,7 @@
     }
    ],
    "ipa": "fˈɜɪɐ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 53,
@@ -2835,7 +2809,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fennef1",
@@ -2849,7 +2823,7 @@
     }
    ],
    "ipa": "fˈənəf",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 54,
@@ -2880,7 +2854,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sechs1",
@@ -2894,7 +2868,7 @@
     }
    ],
    "ipa": "zæks",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 55,
@@ -2925,7 +2899,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:siwen1",
@@ -2939,7 +2913,7 @@
     }
    ],
    "ipa": "zˈiːvən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 56,
@@ -2970,7 +2944,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:aacht1",
@@ -2984,7 +2958,7 @@
     }
    ],
    "ipa": "aːχt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 57,
@@ -3015,7 +2989,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:neng1",
@@ -3029,7 +3003,7 @@
     }
    ],
    "ipa": "neŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 58,
@@ -3060,7 +3034,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zeng1",
@@ -3074,7 +3048,7 @@
     }
    ],
    "ipa": "tseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 59,
@@ -3105,7 +3079,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mamm1",
@@ -3156,7 +3130,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:papp1",
@@ -3211,7 +3185,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:brudder1",
@@ -3266,7 +3240,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schwester1",
@@ -3317,7 +3291,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:jong1",
@@ -3372,7 +3346,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:meedchen1",
@@ -3427,66 +3401,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
-  },
-  {
-   "id": "lb:lod:kand1",
-   "lang": "lb",
-   "lemma": "Kand",
-   "pos": "SUBST",
-   "senses": [
-    {
-     "gloss_fr": "enfant",
-     "register": null
-    }
-   ],
-   "ipa": "kɑnt",
-   "cefr": "A1",
-   "forms": [
-    {
-     "form": "Kanner",
-     "features": {
-      "lemma": "Kand",
-      "kind": "inflected"
-     }
-    }
-   ],
-   "freq": {
-    "rank": 66,
-    "zipf": null,
-    "corpus": "projet-manuel"
-   },
-   "tier": 1,
-   "examples": [
-    {
-     "text": "meng Schwëster erwaart hiert drëtt Kand",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "880620d9d5e3b4bcc524e5ca2832b7ed.ogg"
-    },
-    {
-     "text": "eis Noperen hu véier Kanner , zwee Jongen an zwee Meedercher",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "a3961445e7315f7a9c657fb1397e3237.ogg"
-    },
-    {
-     "text": "dee Knaschtert huet senger Sekretärin e Kand gemaach!",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "422f2157d4d7c6c92a3be7daaf568ffc.ogg"
-    }
-   ],
-   "audio": {
-    "file": "kand1.ogg",
-    "kind": "native"
-   },
-   "provenance": {
-    "source": "LOD",
-    "license": "CC0-1.0",
-    "url": "https://lod.lu"
-   },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:grousspapp1",
@@ -3525,7 +3440,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:groussmamm1",
@@ -3564,7 +3479,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:monni1",
@@ -3603,7 +3518,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:tatta1",
@@ -3642,7 +3557,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:cousin1",
@@ -3691,7 +3606,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:noper1",
@@ -3742,7 +3657,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:leit1",
@@ -3797,7 +3712,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:persoun1",
@@ -3852,7 +3767,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mensch1",
@@ -3861,11 +3776,11 @@
    "pos": "SUBST",
    "senses": [
     {
-     "gloss_fr": "homme",
+     "gloss_fr": "personne",
      "register": null
     },
     {
-     "gloss_fr": "personne",
+     "gloss_fr": "homme",
      "register": null
     }
    ],
@@ -3907,7 +3822,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:puppelchen1",
@@ -3962,7 +3877,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kolleeg1",
@@ -3971,11 +3886,11 @@
    "pos": "SUBST",
    "senses": [
     {
-     "gloss_fr": "camarade",
+     "gloss_fr": "collègue (de travail)",
      "register": null
     },
     {
-     "gloss_fr": "ami",
+     "gloss_fr": "camarade",
      "register": null
     }
    ],
@@ -4011,7 +3926,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ginn1",
@@ -4066,7 +3981,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:soen1",
@@ -4121,7 +4036,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:froen1",
@@ -4176,7 +4091,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:antweren1",
@@ -4231,7 +4146,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:denken1",
@@ -4286,7 +4201,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mengen1",
@@ -4341,7 +4256,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:liesen1",
@@ -4392,7 +4307,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schreiwen1",
@@ -4447,7 +4362,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:lauschteren1",
@@ -4498,7 +4413,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kucken1",
@@ -4553,7 +4468,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schlofen1",
@@ -4608,7 +4523,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wunnen1",
@@ -4663,7 +4578,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fueren1",
@@ -4672,11 +4587,11 @@
    "pos": "VRB",
    "senses": [
     {
-     "gloss_fr": "circuler",
+     "gloss_fr": "conduire",
      "register": null
     },
     {
-     "gloss_fr": "traverser",
+     "gloss_fr": "circuler",
      "register": null
     }
    ],
@@ -4718,7 +4633,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:lafen1",
@@ -4773,7 +4688,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kafen1",
@@ -4824,7 +4739,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bezuelen1",
@@ -4875,21 +4790,21 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
-   "id": "lb:lod:leieren1",
+   "id": "lb:lod:leieren2",
    "lang": "lb",
-   "lemma": "leieren",
+   "lemma": "léieren",
    "pos": "VRB",
    "senses": [
     {
-     "gloss_fr": "psalmodier",
+     "gloss_fr": "apprendre (à)",
      "register": null
     }
    ],
-   "ipa": "lˈɑɪəʀən",
-   "cefr": null,
+   "ipa": "lˈɜɪəʀən",
+   "cefr": "A1",
    "forms": [],
    "freq": {
     "rank": 94,
@@ -4899,14 +4814,26 @@
    "tier": 1,
    "examples": [
     {
-     "text": "ech verdroen net, wann d' Kanner beim Liese leieren",
+     "text": "ech sinn an engem Cours, fir Lëtzebuergesch ze léieren",
      "fr": "",
      "fr_status": "draft",
-     "audio": "3267c80817bfe43eb89c6f6cac363b6e.ogg"
+     "audio": "d9bdb5dab947d1ebae3ba6167867c58a.ogg"
+    },
+    {
+     "text": "ech hu wëlles, en Handwierk ze léieren",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "f3486eccd6783481112e47180447c914.ogg"
+    },
+    {
+     "text": "mäin Neveu léiert Piano (spillen)",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "97435ec2d3ae4d9c64ee889888a4e76a.ogg"
     }
    ],
    "audio": {
-    "file": "leieren1.ogg",
+    "file": "leieren2.ogg",
     "kind": "native"
    },
    "provenance": {
@@ -4914,7 +4841,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:hellefen1",
@@ -4969,7 +4896,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:waarden1",
@@ -5024,7 +4951,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sichen1",
@@ -5079,7 +5006,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fannen1",
@@ -5130,7 +5057,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:huelen1",
@@ -5185,7 +5112,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:brengen1",
@@ -5240,7 +5167,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:spillen1",
@@ -5295,62 +5222,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
-  },
-  {
-   "id": "lb:lod:kennen1",
-   "lang": "lb",
-   "lemma": "kënnen",
-   "pos": "VRB",
-   "senses": [
-    {
-     "gloss_fr": "pouvoir",
-     "register": null
-    },
-    {
-     "gloss_fr": "savoir",
-     "register": null
-    }
-   ],
-   "ipa": "kˈənən",
-   "cefr": "A1",
-   "forms": [],
-   "freq": {
-    "rank": 102,
-    "zipf": null,
-    "corpus": "projet-manuel"
-   },
-   "tier": 2,
-   "examples": [
-    {
-     "text": "Äre Bouf ka gutt zeechnen",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "aad915fcb07f84553b1f49c692fc178c.ogg"
-    },
-    {
-     "text": "de Coureur konnt bei där Vitess net mathalen",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "b22e9e91838be64fcc9d1fb4ec955bdf.ogg"
-    },
-    {
-     "text": "ech sinn esou fit, ech kéint zwee Marathonen hannerenee lafen!",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "0d69aa8517e4c4fb2d7bc8cd431b6ca4.ogg"
-    }
-   ],
-   "audio": {
-    "file": "kennen1.ogg",
-    "kind": "native"
-   },
-   "provenance": {
-    "source": "LOD",
-    "license": "CC0-1.0",
-    "url": "https://lod.lu"
-   },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:treffen1",
@@ -5405,7 +5277,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:verleieren1",
@@ -5460,7 +5332,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gewannen1",
@@ -5515,7 +5387,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ufanken1",
@@ -5570,7 +5442,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ophalen1",
@@ -5625,7 +5497,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schecken1",
@@ -5680,7 +5552,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kreien1",
@@ -5694,7 +5566,7 @@
     }
    ],
    "ipa": "kʀˈɜɪən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 109,
@@ -5712,7 +5584,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:glawen1",
@@ -5730,7 +5602,7 @@
     }
    ],
    "ipa": "ɡlˈaːvən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 110,
@@ -5767,7 +5639,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gefalen1",
@@ -5822,7 +5694,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:brauchen1",
@@ -5877,7 +5749,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:probeieren1",
@@ -5932,7 +5804,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:vergiessen1",
@@ -5987,7 +5859,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:erenneren1",
@@ -6042,7 +5914,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:verkafen1",
@@ -6097,7 +5969,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bleiwen1",
@@ -6152,7 +6024,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:opstoen2",
@@ -6207,7 +6079,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:setzen1",
@@ -6262,7 +6134,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:stoen1",
@@ -6317,7 +6189,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:leeen1",
@@ -6372,7 +6244,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zereckkommen1",
@@ -6390,7 +6262,7 @@
     }
    ],
    "ipa": "tsəʀˈekomən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 122,
@@ -6427,7 +6299,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:null1",
@@ -6445,7 +6317,7 @@
     }
    ],
    "ipa": "nul",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 123,
@@ -6482,7 +6354,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:eelef1",
@@ -6496,7 +6368,7 @@
     }
    ],
    "ipa": "ˈeːləf",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 124,
@@ -6527,7 +6399,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zwielef1",
@@ -6541,7 +6413,7 @@
     }
    ],
    "ipa": "tswˈiələf",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 125,
@@ -6578,7 +6450,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:draizeng1",
@@ -6592,7 +6464,7 @@
     }
    ],
    "ipa": "dʀˈæːɪtseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 126,
@@ -6623,7 +6495,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:veierzeng1",
@@ -6637,7 +6509,7 @@
     }
    ],
    "ipa": "fˈɜɪɐtseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 127,
@@ -6668,7 +6540,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fofzeng1",
@@ -6682,7 +6554,7 @@
     }
    ],
    "ipa": "fˈoftseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 128,
@@ -6713,7 +6585,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:siechzeng1",
@@ -6727,7 +6599,7 @@
     }
    ],
    "ipa": "zˈiəɕtseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 129,
@@ -6758,7 +6630,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:siwwenzeng1",
@@ -6772,7 +6644,7 @@
     }
    ],
    "ipa": "zˈivəntseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 130,
@@ -6803,7 +6675,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:uechtzeng1",
@@ -6817,7 +6689,7 @@
     }
    ],
    "ipa": "ˈuəɕtseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 131,
@@ -6848,7 +6720,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nonzeng1",
@@ -6862,7 +6734,7 @@
     }
    ],
    "ipa": "nˈontseŋ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 132,
@@ -6893,7 +6765,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zwanzeg1",
@@ -6907,7 +6779,7 @@
     }
    ],
    "ipa": "tswˈɑntsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 133,
@@ -6938,7 +6810,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dresseg1",
@@ -6952,7 +6824,7 @@
     }
    ],
    "ipa": "dʀˈəsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 134,
@@ -6983,7 +6855,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:veierzeg1",
@@ -6997,7 +6869,7 @@
     }
    ],
    "ipa": "fˈɜɪɐtsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 135,
@@ -7028,7 +6900,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fofzeg1",
@@ -7042,7 +6914,7 @@
     }
    ],
    "ipa": "fˈoftsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 136,
@@ -7073,7 +6945,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sechzeg1",
@@ -7087,7 +6959,7 @@
     }
    ],
    "ipa": "zˈæɕtsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 137,
@@ -7118,7 +6990,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:siwwenzeg1",
@@ -7132,7 +7004,7 @@
     }
    ],
    "ipa": "zˈivəntsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 138,
@@ -7163,7 +7035,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:achtzeg1",
@@ -7177,7 +7049,7 @@
     }
    ],
    "ipa": "ˈɑχtsəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 139,
@@ -7208,7 +7080,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nonzeg1",
@@ -7253,7 +7125,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:honnert1",
@@ -7267,7 +7139,7 @@
     }
    ],
    "ipa": "hˈonɐt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 141,
@@ -7298,7 +7170,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dausend1",
@@ -7312,7 +7184,7 @@
     }
    ],
    "ipa": "dˈɑʊzənt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 142,
@@ -7343,7 +7215,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:meindeg1",
@@ -7394,7 +7266,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:denschdeg1",
@@ -7445,7 +7317,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mettwoch1",
@@ -7496,7 +7368,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:donneschdeg1",
@@ -7551,7 +7423,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:freideg1",
@@ -7602,7 +7474,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:samschdeg1",
@@ -7653,7 +7525,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sonndeg1",
@@ -7704,7 +7576,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:januar1",
@@ -7753,7 +7625,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:februar1",
@@ -7796,7 +7668,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:maerz1",
@@ -7839,7 +7711,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:abrell1",
@@ -7894,7 +7766,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mee1",
@@ -7943,7 +7815,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:juni1",
@@ -7986,7 +7858,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:juli1",
@@ -8029,7 +7901,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:august1",
@@ -8072,7 +7944,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:september1",
@@ -8115,7 +7987,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:oktober1",
@@ -8158,7 +8030,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:november1",
@@ -8201,7 +8073,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dezember1",
@@ -8244,7 +8116,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:stonn1",
@@ -8299,7 +8171,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:minutt1",
@@ -8350,7 +8222,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mount1",
@@ -8405,7 +8277,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:moment1",
@@ -8460,7 +8332,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:metteg1",
@@ -8515,7 +8387,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nometteg1",
@@ -8529,7 +8401,7 @@
     }
    ],
    "ipa": "noːmˈətəɕ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 167,
@@ -8554,7 +8426,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mueren1",
@@ -8572,7 +8444,7 @@
     }
    ],
    "ipa": "mˈuːɐ̯ʀən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 168,
@@ -8609,7 +8481,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:metternuecht1",
@@ -8623,7 +8495,7 @@
     }
    ],
    "ipa": "mˈətɐnuəɕt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 169,
@@ -8648,7 +8520,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:frei1",
@@ -8693,7 +8565,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:speit1",
@@ -8748,7 +8620,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zait1",
@@ -8803,7 +8675,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:tei1",
@@ -8858,7 +8730,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:beier1",
@@ -8913,7 +8785,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wain1",
@@ -8968,7 +8840,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mellech1",
@@ -9013,7 +8885,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:keis1",
@@ -9068,7 +8940,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fleesch1",
@@ -9123,7 +8995,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fesch1",
@@ -9178,7 +9050,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:uebst1",
@@ -9233,7 +9105,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gemeis1",
@@ -9278,7 +9150,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zocker1",
@@ -9333,7 +9205,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:salz1",
@@ -9384,7 +9256,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ee1",
@@ -9435,7 +9307,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zopp1",
@@ -9490,7 +9362,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zalot1",
@@ -9545,7 +9417,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gromper1",
@@ -9600,7 +9472,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:apel1",
@@ -9651,7 +9523,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:banann1",
@@ -9690,7 +9562,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schockela2",
@@ -9745,7 +9617,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:botter1",
@@ -9790,7 +9662,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kuch1",
@@ -9841,7 +9713,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:deegwueren1",
@@ -9855,7 +9727,7 @@
     }
    ],
    "ipa": "dˈeːɕvuːɐ̯ʀən",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 193,
@@ -9880,7 +9752,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fritt1",
@@ -9939,7 +9811,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wunneng1",
@@ -9994,7 +9866,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dier1",
@@ -10049,7 +9921,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fenster1",
@@ -10104,7 +9976,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:desch1",
@@ -10159,7 +10031,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:stull1",
@@ -10214,7 +10086,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bett1",
@@ -10265,7 +10137,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kichen1",
@@ -10316,7 +10188,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:buedzemmer1",
@@ -10355,7 +10227,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zemmer1",
@@ -10410,7 +10282,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:luucht1",
@@ -10465,7 +10337,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:telefon1",
@@ -10520,7 +10392,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:computer1",
@@ -10559,7 +10431,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schlessel1",
@@ -10614,7 +10486,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:buch1",
@@ -10669,7 +10541,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:pabeier1",
@@ -10687,7 +10559,7 @@
     }
    ],
    "ipa": "pɑbˈɑɪɐ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 209,
@@ -10724,7 +10596,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:steft1",
@@ -10742,7 +10614,7 @@
     }
    ],
    "ipa": "ʃtəft",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 210,
@@ -10779,7 +10651,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:auer1",
@@ -10834,7 +10706,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:uewen1",
@@ -10885,7 +10757,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:duerf1",
@@ -10936,7 +10808,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:strooss1",
@@ -10991,7 +10863,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:plaz1",
@@ -11046,7 +10918,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:buttek1",
@@ -11101,7 +10973,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:geschaft1",
@@ -11119,7 +10991,7 @@
     }
    ],
    "ipa": "ɡəʃˈæft",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 217,
@@ -11156,7 +11028,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:restaurant1",
@@ -11195,7 +11067,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:cafe1",
@@ -11246,7 +11118,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bank1",
@@ -11297,7 +11169,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:post1",
@@ -11352,7 +11224,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:spidol1",
@@ -11397,7 +11269,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schoul1",
@@ -11452,7 +11324,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kierch1",
@@ -11507,7 +11379,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gare1",
@@ -11552,7 +11424,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bus1",
@@ -11607,7 +11479,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zuch1",
@@ -11662,7 +11534,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:velo1",
@@ -11717,7 +11589,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:flughafen1",
@@ -11762,7 +11634,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:maart1",
@@ -11813,7 +11685,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:breck1",
@@ -11868,7 +11740,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:land1",
@@ -11923,7 +11795,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:buro1",
@@ -11978,7 +11850,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:chef1",
@@ -12033,7 +11905,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:reunioun1",
@@ -12078,7 +11950,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:projet1",
@@ -12129,7 +12001,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:firma1",
@@ -12178,7 +12050,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:betrib1",
@@ -12196,7 +12068,7 @@
     }
    ],
    "ipa": "bətʀˈiːp",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 238,
@@ -12233,7 +12105,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:su1",
@@ -12296,7 +12168,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:loun1",
@@ -12314,7 +12186,7 @@
     }
    ],
    "ipa": "ləʊn",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 240,
@@ -12351,7 +12223,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:rechnung1",
@@ -12406,7 +12278,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kontrakt1",
@@ -12451,7 +12323,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:client1",
@@ -12502,7 +12374,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:termin1",
@@ -12520,7 +12392,7 @@
     }
    ],
    "ipa": "tɛʀmˈiːn",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 244,
@@ -12551,7 +12423,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dokument1",
@@ -12565,7 +12437,7 @@
     }
    ],
    "ipa": "dokumˈænt",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 245,
@@ -12602,7 +12474,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kapp1",
@@ -12657,7 +12529,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:hand1",
@@ -12712,7 +12584,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:fouss1",
@@ -12767,7 +12639,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:a1",
@@ -12830,7 +12702,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ouer1",
@@ -12881,7 +12753,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nues1",
@@ -12936,7 +12808,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mond1",
@@ -12987,7 +12859,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:haerz1",
@@ -13042,7 +12914,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bauch1",
@@ -13093,7 +12965,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:aarm1",
@@ -13111,7 +12983,7 @@
     }
    ],
    "ipa": "aːm",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 255,
@@ -13148,7 +13020,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:krank1",
@@ -13199,7 +13071,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gesond1",
@@ -13254,7 +13126,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dokter1",
@@ -13305,7 +13177,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schlecht1",
@@ -13360,7 +13232,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:grouss1",
@@ -13409,7 +13281,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kleng1",
@@ -13464,7 +13336,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:nei1",
@@ -13519,7 +13391,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:al1",
@@ -13574,7 +13446,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:jonk1",
@@ -13625,7 +13497,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schein1",
@@ -13680,7 +13552,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:laang1",
@@ -13735,7 +13607,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kuerz1",
@@ -13790,7 +13662,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:seier1",
@@ -13808,7 +13680,7 @@
     }
    ],
    "ipa": "zˈɜɪɐ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 268,
@@ -13845,7 +13717,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:lues1",
@@ -13900,7 +13772,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:waarm1",
@@ -13955,7 +13827,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:kal1",
@@ -14010,7 +13882,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:einfach1",
@@ -14065,7 +13937,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schweier1",
@@ -14120,7 +13992,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:deier1",
@@ -14138,7 +14010,7 @@
     }
    ],
    "ipa": "dˈɜɪɐ",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 274,
@@ -14175,7 +14047,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:belleg1",
@@ -14230,7 +14102,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:raich1",
@@ -14285,62 +14157,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
-  },
-  {
-   "id": "lb:lod:aarm1",
-   "lang": "lb",
-   "lemma": "aarm",
-   "pos": "ADJ",
-   "senses": [
-    {
-     "gloss_fr": "pauvre",
-     "register": null
-    },
-    {
-     "gloss_fr": "maigre",
-     "register": null
-    }
-   ],
-   "ipa": "aːm",
-   "cefr": null,
-   "forms": [],
-   "freq": {
-    "rank": 277,
-    "zipf": null,
-    "corpus": "projet-manuel"
-   },
-   "tier": 2,
-   "examples": [
-    {
-     "text": "vill Kanner aus aarme Famillje gi mueres hongereg an d' Schoul",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "89a092d21a0014cc22b14b80b4adc00a.ogg"
-    },
-    {
-     "text": "um Enn vun hirem Liewe war d' Wittfra aarm ewéi Job",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "b51fdecf13af5a630604b745882643da.ogg"
-    },
-    {
-     "text": "deem aarme Meedche geschéien nëmmen Onglécker",
-     "fr": "",
-     "fr_status": "draft",
-     "audio": "cec731ff491bff32e5c72813efb82ab1.ogg"
-    }
-   ],
-   "audio": {
-    "file": "aarm1.ogg",
-    "kind": "native"
-   },
-   "provenance": {
-    "source": "LOD",
-    "license": "CC0-1.0",
-    "url": "https://lod.lu"
-   },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:midd1",
@@ -14395,7 +14212,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:frou1",
@@ -14450,7 +14267,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:frendlech1",
@@ -14505,7 +14322,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:rout1",
@@ -14560,7 +14377,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:blo1",
@@ -14611,7 +14428,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:greng1",
@@ -14662,7 +14479,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:giel1",
@@ -14713,7 +14530,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schwaarz1",
@@ -14768,7 +14585,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:waiss1",
@@ -14819,7 +14636,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:gro1",
@@ -14874,7 +14691,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:brong1",
@@ -14929,7 +14746,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:orange1",
@@ -14968,7 +14785,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wieder1",
@@ -15023,7 +14840,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:sonn1",
@@ -15074,7 +14891,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:reen1",
@@ -15125,7 +14942,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:schnei1",
@@ -15180,7 +14997,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wand1",
@@ -15235,7 +15052,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wollek1",
@@ -15249,7 +15066,7 @@
     }
    ],
    "ipa": "vˈolek",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 295,
@@ -15286,7 +15103,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:bam1",
@@ -15300,7 +15117,7 @@
     }
    ],
    "ipa": "baːm",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 296,
@@ -15337,7 +15154,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:blumm1",
@@ -15400,7 +15217,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:mier1",
@@ -15451,7 +15268,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:besch1",
@@ -15506,7 +15323,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:an1",
@@ -15520,7 +15337,7 @@
     }
    ],
    "ipa": "aːn",
-   "cefr": null,
+   "cefr": "A2",
    "forms": [],
    "freq": {
     "rank": 300,
@@ -15538,7 +15355,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:oder1",
@@ -15556,7 +15373,7 @@
     }
    ],
    "ipa": "ˈoːdɐ",
-   "cefr": null,
+   "cefr": "B1",
    "forms": [],
    "freq": {
     "rank": 301,
@@ -15593,7 +15410,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:awer1",
@@ -15636,7 +15453,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:well1",
@@ -15654,7 +15471,7 @@
     }
    ],
    "ipa": "vəl",
-   "cefr": null,
+   "cefr": "B1",
    "forms": [],
    "freq": {
     "rank": 303,
@@ -15691,7 +15508,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:wann2",
@@ -15746,7 +15563,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:och1",
@@ -15801,7 +15618,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:net1",
@@ -15856,7 +15673,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ganz1",
@@ -15911,7 +15728,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:hei1",
@@ -15962,7 +15779,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:do1",
@@ -16017,7 +15834,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:vlaicht1",
@@ -16072,7 +15889,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:emmer1",
@@ -16127,7 +15944,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:ni1",
@@ -16176,7 +15993,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:dacks1",
@@ -16231,7 +16048,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   },
   {
    "id": "lb:lod:zesummen1",
@@ -16286,7 +16103,7 @@
     "license": "CC0-1.0",
     "url": "https://lod.lu"
    },
-   "status": "validated"
+   "status": "draft"
   }
  ],
  "normalization": {

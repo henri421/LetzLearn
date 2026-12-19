@@ -1,15 +1,22 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface Props {
   url: string;
   label?: string;
+  autoPlay?: boolean;
 }
 
 // Lecteur audio LOD : lecture, répétition, ralenti (playbackRate).
-export default function AudioButton({ url, label }: Props) {
+export default function AudioButton({ url, label, autoPlay }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [slow, setSlow] = useState(false);
   const [playing, setPlaying] = useState(false);
+
+  // Lecture automatique au chargement (exercice audio : pas de clic parasite).
+  useEffect(() => {
+    if (autoPlay) play();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [url, autoPlay]);
 
   function ensure(): HTMLAudioElement {
     if (!audioRef.current) {

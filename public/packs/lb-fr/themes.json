@@ -75,7 +75,7 @@
      {
       "id": "theme-cafe-n5",
       "speaker": "B",
-      "text_lb": "Wou kénns du hier?",
+      "text_lb": "Wou kënns du hier?",
       "text_fr": "D'où viens-tu ?",
       "choices": null
      }
@@ -196,7 +196,7 @@
      "fr": "Où est la gare, s'il vous plaît ?"
     },
     {
-     "lb": "Émmer riicht eraus, dann lénks.",
+     "lb": "Ëmmer riichtaus, dann lénks.",
      "fr": "Toujours tout droit, puis à gauche."
     }
    ],
@@ -226,7 +226,7 @@
      {
       "id": "theme-chemin-n3",
       "speaker": "B",
-      "text_lb": "Émmer riicht eraus, dann lénks.",
+      "text_lb": "Ëmmer riichtaus, dann lénks.",
       "text_fr": "Toujours tout droit, puis à gauche.",
       "choices": null
      },
@@ -275,7 +275,7 @@
      "fr": "Je ne me sens pas bien."
     },
     {
-     "lb": "Dir musst vill drénken an dech ausrouen.",
+     "lb": "Dir musst vill drénken an ausrouen.",
      "fr": "Vous devez boire beaucoup et vous reposer."
     }
    ],
@@ -326,7 +326,7 @@
      {
       "id": "theme-medecin-n6",
       "speaker": "A",
-      "text_lb": "Dir musst vill drénken an dech ausrouen.",
+      "text_lb": "Dir musst vill drénken an ausrouen.",
       "text_fr": "Vous devez boire beaucoup et vous reposer.",
       "choices": null
      }

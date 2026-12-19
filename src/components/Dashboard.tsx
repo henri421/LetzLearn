@@ -3,6 +3,7 @@ import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { computeStats, levelRank, type LangStats } from '../engine/progress';
 import { db } from '../db/database';
+import { loadSettings, saveSettings, type SessionSettings } from '../engine/settings';
 
 interface Props {
   lang: string;
@@ -17,7 +18,7 @@ const WIDGETS = [
   { id: 'known', label: 'Mots connus', value: (s: LangStats) => String(s.known) },
   { id: 'mastered', label: 'Mots maîtrisés', value: (s: LangStats) => String(s.mastered) },
   { id: 'streak', label: 'Série (jours)', value: (s: LangStats) => String(s.streakDays) },
-  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => `${s.weekMinutes} min` },
+  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => String(s.weekMinutes), unit: 'min' },
   { id: 'reviews', label: 'Révisions totales', value: (s: LangStats) => String(s.totalReviews) },
   { id: 'success', label: 'Taux de réussite', value: (s: LangStats) => (s.successRate === null ? '—' : `${s.successRate} %`) },
 ] as const;
@@ -28,6 +29,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
   const [parcoursProgress, setParcoursProgress] = useState<string | null>(null);
+  const [sessionSettings, setSessionSettings] = useState<SessionSettings | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
@@ -42,6 +44,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       if (saved && Array.isArray(saved.value)) {
         setVisible(saved.value as WidgetId[]);
       }
+      setSessionSettings(await loadSettings(lang));
       const res = await fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`);
       if (res.ok) {
         const p = (await res.json()) as { units: unknown[] };
@@ -64,6 +67,38 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
     const next = visible.includes(id) ? visible.filter((w) => w !== id) : [...visible, id];
     setVisible(next);
     await db.meta.put({ key: `dashboard:widgets:${lang}`, value: next });
+  }
+
+  async function updateSettings(patch: Partial<SessionSettings>) {
+    if (!sessionSettings) return;
+    const next = { ...sessionSettings, ...patch };
+    setSessionSettings(next);
+    await saveSettings(lang, patch);
+  }
+
+  const [offlineProgress, setOfflineProgress] = useState<string | null>(null);
+
+  // M1 : précharger tous les audios du palier 1 dans le cache (usage hors ligne).
+  async function downloadOffline() {
+    if (!pack || !('caches' in window)) return;
+    setOfflineProgress('Préparation…');
+    const urls = new Set<string>();
+    for (const l of pack.lexemes.filter((l) => l.tier === 1)) {
+      if (l.audio?.file) urls.add(`${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${l.audio.file}`);
+      for (const ex of l.examples) if (ex.audio) urls.add(`${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${ex.audio}`);
+    }
+    const cache = await caches.open('letzlearn-audio');
+    const list = [...urls];
+    let done = 0;
+    for (const u of list) {
+      const hit = await cache.match(u);
+      if (!hit) {
+        await fetch(u).then((r) => cache.put(u, r)).catch(() => undefined);
+      }
+      done += 1;
+      if (done % 25 === 0) setOfflineProgress(`${done}/${list.length} audios`);
+    }
+    setOfflineProgress(`${done}/${list.length} audios en cache — palier 1 hors ligne ✓`);
   }
 
   async function exportJson() {
@@ -90,6 +125,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       const data = JSON.parse(await file.text()) as Record<string, unknown>;
       if (!data || typeof data !== 'object' || !Array.isArray(data.cards)) {
         throw new Error('Format non reconnu.');
+      }
+      if (!window.confirm('Importer ce fichier ? Tes données actuelles seront remplacées.')) {
+        setMessage('Import annulé.');
+        return;
       }
       await db.transaction('rw', db.cards, db.reviewLogs, db.practiceLogs, db.meta, async () => {
         await db.cards.clear();
@@ -146,7 +185,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       <div className="stat-grid">
         {WIDGETS.filter((w) => visible.includes(w.id)).map((w) => (
           <div key={w.id} className="stat">
-            <span className="stat-value">{w.value(stats)}</span>
+            <span className="stat-value">
+              {w.value(stats)}
+              {'unit' in w && w.unit && <span className="stat-unit">{w.unit}</span>}
+            </span>
             <span className="stat-label">{w.label}</span>
           </div>
         ))}
@@ -184,6 +226,58 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         </div>
       ))}
 
+      {sessionSettings && (
+        <div className="settings-panel">
+          <h3 className="section-title">Révision</h3>
+          <div className="setting-row">
+            <span>Nouvelles cartes / jour</span>
+            <div className="segmented">
+              {[5, 10, 15, 20].map((n) => (
+                <button
+                  key={n}
+                  className={sessionSettings.newPerDay === n ? 'active' : ''}
+                  onClick={() => void updateSettings({ newPerDay: n })}
+                >
+                  {n}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="setting-row">
+            <span>Carte ratée revient après (min)</span>
+            <div className="segmented">
+              {[1, 5, 10, 30].map((n) => (
+                <button
+                  key={n}
+                  className={sessionSettings.againDelayMin === n ? 'active' : ''}
+                  onClick={() => void updateSettings({ againDelayMin: n })}
+                >
+                  {n}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="setting-row">
+            <span>Durée max de session (min)</span>
+            <div className="segmented">
+              {[5, 10, 15, 30].map((n) => (
+                <button
+                  key={n}
+                  className={sessionSettings.maxMinutes === n ? 'active' : ''}
+                  onClick={() => void updateSettings({ maxMinutes: n })}
+                >
+                  {n}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      <div className="io-row">
+        <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
+      </div>
+      {offlineProgress && <p className="info">{offlineProgress}</p>}
       <div className="io-row">
         <button onClick={() => void exportJson()}>Exporter mes données (JSON)</button>
         <button onClick={() => fileRef.current?.click()}>Importer un JSON</button>
