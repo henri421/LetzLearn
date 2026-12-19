@@ -37,6 +37,20 @@ LB_NORMALIZATION = {
 TIER_SIZES = {1: 100, 2: 250}  # palier 1 = 100 premiers, palier 2 = 250 suivants
 
 # Formes fléchies fréquentes dont le lemme diffère : on rattachera la forme au lemme.
+# B2 : sens corrects vérifiés (audit) — (lod_id, sous-chaîne de la glose préférée)
+SENSE_OVERRIDES = {
+    "moien": ("MOIEN2", "bonjour"),
+    "äddi": ("ADDI2", "au revoir"),
+    "merci": ("MERCI2", "merci"),
+    "goen": ("GOEN1", "aller"),
+    "kommen": ("KOMMEN1", "venir"),
+    "leieren": ("LEIEREN2", "apprendre"),
+    "fueren": ("FUEREN1", "conduire"),
+    "mënsch": ("MENSCH1", "personne"),
+    "kolleeg": ("KOLLEEG1", "collègue"),
+    "wat": ("WAT1", "que"),
+}
+
 FORM_LEMMA = {
     "kanner": "Kand",
     "aen": "A",
@@ -63,6 +77,19 @@ def tier_of(rank: int) -> int:
     return 1 if rank <= TIER_SIZES[1] else 2
 
 
+def cefr_from_rank(rank: int) -> str:
+    """Niveau CECR estimé par fréquence quand le LOD n'a pas de catégorie GWS."""
+    if rank <= 300:
+        return "A2"
+    if rank <= 1000:
+        return "B1"
+    if rank <= 3000:
+        return "B2"
+    if rank <= 8000:
+        return "C1"
+    return "C2"
+
+
 def download(url: str, dest: Path, timeout: int = 20) -> bool:
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "letzlearn-pipeline/0.1"})
@@ -73,8 +100,34 @@ def download(url: str, dest: Path, timeout: int = 20) -> bool:
         return False
 
 
+def fetch_entry_by_id(lod_id: str):
+    import urllib.request, json as _json
+    req = urllib.request.Request(f"https://lod.lu/api/fr/entry/{lod_id}", headers={"User-Agent": "letzlearn-pipeline/0.1"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        from lb import _parse_entry
+        return _parse_entry(_json.loads(resp.read().decode("utf-8")).get("entry", {}))
+
+
+def _strip_accents(t: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
+
 def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
-    entry = fetch_entry(word, pos)
+    override = SENSE_OVERRIDES.get(_strip_accents(word.lower())) or next(
+        (v for k, v in SENSE_OVERRIDES.items() if _strip_accents(k) == _strip_accents(word.lower())),
+        None,
+    )
+    if override:
+        lod_id, want = override
+        entry = fetch_entry_by_id(lod_id)
+        if entry:
+            if want and any(want in g for g in entry.glosses_fr):
+                entry.glosses_fr = [next(g for g in entry.glosses_fr if want in g)] + [
+                    g for g in entry.glosses_fr if want not in g
+                ]
+    else:
+        entry = fetch_entry(word, pos)
     inflected_form = None
     if entry is None:
         lemma = FORM_LEMMA.get(word.lower())
@@ -108,14 +161,14 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         } else "PART",
         "senses": senses,
         "ipa": entry.ipa,
-        "cefr": entry.cefr,
+        "cefr": entry.cefr or cefr_from_rank(rank),
         "forms": ([{"form": inflected_form, "features": {"lemma": entry.lemma, "kind": "inflected"}}] if inflected_form else []),
         "freq": {"rank": rank, "zipf": None, "corpus": "projet-manuel"},
         "tier": tier_of(rank),
         "examples": examples,
         "audio": {"file": entry.audio_ogg, "kind": "native"} if entry.audio_ogg else None,
         "provenance": {"source": SOURCE, "license": LICENSE, "url": SOURCE_URL},
-        "status": "validated",
+        "status": "draft",
     }
 
 
@@ -140,6 +193,7 @@ def main() -> int:
     print(f"{len(words)} mots à traiter...")
 
     lexemes: list[dict] = []
+    seen_ids: set[str] = set()
     missing: list[str] = []
     with cf.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
         futures = {ex.submit(build_lexeme, w, p, r): (w, r) for w, p, r in words}
@@ -152,7 +206,10 @@ def main() -> int:
                 print(f"  ! erreur pour {w}: {exc}", file=sys.stderr)
             if lex is None:
                 missing.append(w)
+            elif lex["id"] in seen_ids:
+                print(f"  ! doublon ignoré : {lex['id']} ({w})")
             else:
+                seen_ids.add(lex["id"])
                 lexemes.append(lex)
             if i % 25 == 0:
                 print(f"  {i}/{len(words)} traités, {len(lexemes)} retenus, {len(missing)} introuvables")

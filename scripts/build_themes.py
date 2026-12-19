@@ -36,7 +36,7 @@ SCENES = [
                 ("Ech kommen aus Frankräich.", "Je viens de France."),
                 ("Ech kommen aus Lëtzebuerg.", "Je viens du Luxembourg."),
             ]),
-            ("B", "Wou kénns du hier?", "D'où viens-tu ?"),
+            ("B", "Wou kënns du hier?", "D'où viens-tu ?"),
         ],
     ),
     (
@@ -67,12 +67,12 @@ SCENES = [
         "Tu cherches la gare dans une ville que tu ne connais pas.",
         ["pardon", "hëllefen", "gare", "wo", "wäit", "minutt"],
         [("Wou ass d'Gare, wann ech gelift?", "Où est la gare, s'il vous plaît ?"),
-         ("Émmer riicht eraus, dann lénks.", "Toujours tout droit, puis à gauche.")],
+         ("Ëmmer riichtaus, dann lénks.", "Toujours tout droit, puis à gauche.")],
         [
             ("A", "Pardon, kënnt dir mir hëllefen?", "Pardon, pouvez-vous m'aider ?"),
             ("B", "Jo, natierlech.", "Oui, bien sûr."),
             ("A", "Wou ass d'Gare, wann ech gelift?", "Où est la gare, s'il vous plaît ?"),
-            ("B", "Émmer riicht eraus, dann lénks.", "Toujours tout droit, puis à gauche."),
+            ("B", "Ëmmer riichtaus, dann lénks.", "Toujours tout droit, puis à gauche."),
             ("A", "Ass et wäit?", "Est-ce loin ?"),
             ("B", "Nee, fënnef Minutten zu Fouss.", "Non, cinq minutes à pied."),
             ("A", "Merci villmols!", "Merci beaucoup !"),
@@ -85,7 +85,7 @@ SCENES = [
         "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
         ["problem", "fillen", "wéi", "zënter", "drénken", "ausrouen"],
         [("Ech fille mech net gutt.", "Je ne me sens pas bien."),
-         ("Dir musst vill drénken an dech ausrouen.", "Vous devez boire beaucoup et vous reposer.")],
+         ("Dir musst vill drénken an ausrouen.", "Vous devez boire beaucoup et vous reposer.")],
         [
             ("A", "Moien, wat ass de Problem?", "Bonjour, quel est le problème ?"),
             ("B", "Ech fille mech net gutt.", "Je ne me sens pas bien."),
@@ -93,7 +93,7 @@ SCENES = [
             ("B", "Ech hu Kappwéi a sinn midd.", "J'ai mal à la tête et je suis fatigué."),
             ("A", "Zënter wéini?", "Depuis quand ?"),
             ("B", "Zënter gëschter.", "Depuis hier."),
-            ("A", "Dir musst vill drénken an dech ausrouen.", "Vous devez boire beaucoup et vous reposer."),
+            ("A", "Dir musst vill drénken an ausrouen.", "Vous devez boire beaucoup et vous reposer."),
         ],
     ),
     (

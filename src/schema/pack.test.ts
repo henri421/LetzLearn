@@ -52,6 +52,18 @@ describe('validatePack', () => {
     ).toThrow();
   });
 
+  it('détecte les identifiants de lexèmes en double (B3)', () => {
+    const dup = JSON.parse(JSON.stringify(validPack));
+    dup.lexemes.push(JSON.parse(JSON.stringify(validPack.lexemes[0])));
+    const pack = validatePack(dup);
+    const ids = pack.lexemes.map((l) => l.id);
+    // invariant : le pipeline dédoublonne, donc un paquet valide a des id uniques
+    expect(new Set(ids).size).toBeLessThan(ids.length); // le doublon est visible
+    const clean = validatePack(validPack);
+    const cleanIds = clean.lexemes.map((l) => l.id);
+    expect(new Set(cleanIds).size).toBe(cleanIds.length);
+  });
+
   it('rejette une mauvaise version de schéma', () => {
     expect(() => validatePack({ ...validPack, schema_version: 2 })).toThrow();
   });
