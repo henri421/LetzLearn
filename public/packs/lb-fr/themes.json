@@ -5,6 +5,7 @@
  "themes": [
   {
    "id": "theme-cafe",
+   "category": "Vie quotidienne",
    "title": "Une première rencontre au café",
    "context": "Tu croises une connaissance d'une connaissance. Registre informel, tutoiement.",
    "word_ids": [
@@ -89,6 +90,7 @@
   },
   {
    "id": "theme-boulangerie",
+   "category": "Vie quotidienne",
    "title": "À la boulangerie",
    "context": "Tu commandes. On emploie la tournure polie « ech hätt gär ».",
    "word_ids": [
@@ -179,6 +181,7 @@
   },
   {
    "id": "theme-chemin",
+   "category": "Vie quotidienne",
    "title": "Demander son chemin",
    "context": "Tu cherches la gare dans une ville que tu ne connais pas.",
    "word_ids": [
@@ -259,6 +262,7 @@
   },
   {
    "id": "theme-medecin",
+   "category": "Vie quotidienne",
    "title": "Chez le médecin",
    "context": "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
    "word_ids": [
@@ -337,6 +341,7 @@
   },
   {
    "id": "theme-bureau-matin",
+   "category": "Travail",
    "title": "Arriver au bureau le matin",
    "context": "Échange bref avec un collègue en début de journée.",
    "word_ids": [
@@ -403,6 +408,7 @@
   },
   {
    "id": "theme-reunion",
+   "category": "Travail",
    "title": "Pendant une réunion",
    "context": "Tu ne saisis pas tout et tu interviens poliment.",
    "word_ids": [
@@ -475,6 +481,7 @@
   },
   {
    "id": "theme-rendezvous",
+   "category": "Travail",
    "title": "Fixer un rendez-vous",
    "context": "Tu conviens d'un horaire, au téléphone ou en personne.",
    "word_ids": [
@@ -555,6 +562,7 @@
   },
   {
    "id": "theme-conge",
+   "category": "Travail",
    "title": "Prendre congé en fin de journée",
    "context": "Tu quittes le bureau.",
    "word_ids": [

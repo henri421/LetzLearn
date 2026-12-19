@@ -3,11 +3,12 @@ import { db } from './db/database';
 import Session from './components/Session';
 import Themes from './components/Themes';
 import Practice from './components/Practice';
+import Parcours from './components/Parcours';
 import Dashboard from './components/Dashboard';
 
 const AVAILABLE_LANGS = [{ code: 'lb', name: 'Lëtzebuergesch' }] as const;
 
-type View = 'dashboard' | 'session' | 'themes' | 'practice';
+type View = 'dashboard' | 'session' | 'themes' | 'practice' | 'parcours';
 
 // Maximum 4 onglets en bas, options limitées en haut (sélecteur de langue uniquement).
 const TABS: { id: View; label: string }[] = [
@@ -20,6 +21,7 @@ const TABS: { id: View; label: string }[] = [
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
+  const [themeFromParcours, setThemeFromParcours] = useState<string | null>(null);
 
   useEffect(() => {
     void db.meta.get('activeLang').then((entry) => {
@@ -52,11 +54,30 @@ export default function App() {
       {!activeLang && <p className="tagline">Choisis une langue pour commencer.</p>}
 
       {activeLang && view === 'dashboard' && (
-        <Dashboard lang={activeLang} onStartSession={() => setView('session')} />
+        <Dashboard lang={activeLang} onStartSession={() => setView('session')} onOpenParcours={() => setView('parcours')} />
       )}
       {activeLang && view === 'session' && <Session lang={activeLang} onExit={() => setView('dashboard')} />}
-      {activeLang && view === 'themes' && <Themes lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'themes' && (
+        <Themes
+          lang={activeLang}
+          initialThemeId={themeFromParcours}
+          onExit={() => {
+            setThemeFromParcours(null);
+            setView('dashboard');
+          }}
+        />
+      )}
       {activeLang && view === 'practice' && <Practice lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'parcours' && (
+        <Parcours
+          lang={activeLang}
+          onBack={() => setView('dashboard')}
+          onOpenTheme={(id) => {
+            setThemeFromParcours(id);
+            setView('themes');
+          }}
+        />
+      )}
 
       {activeLang && (
         <nav className="tabbar">

@@ -21,6 +21,7 @@ REPO = Path(__file__).resolve().parent.parent
 SCENES = [
     (
         "theme-cafe",
+        "Vie quotidienne",
         "Une première rencontre au café",
         "Tu croises une connaissance d'une connaissance. Registre informel, tutoiement.",
         ["moien", "gutt", "heeschen", "kommen", "freet"],
@@ -40,6 +41,7 @@ SCENES = [
     ),
     (
         "theme-boulangerie",
+        "Vie quotidienne",
         "À la boulangerie",
         "Tu commandes. On emploie la tournure polie « ech hätt gär ».",
         ["moien", "brout", "kaffi", "hunn", "kascht", "merci"],
@@ -60,6 +62,7 @@ SCENES = [
     ),
     (
         "theme-chemin",
+        "Vie quotidienne",
         "Demander son chemin",
         "Tu cherches la gare dans une ville que tu ne connais pas.",
         ["pardon", "hëllefen", "gare", "wo", "wäit", "minutt"],
@@ -77,6 +80,7 @@ SCENES = [
     ),
     (
         "theme-medecin",
+        "Vie quotidienne",
         "Chez le médecin",
         "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
         ["problem", "fillen", "wéi", "zënter", "drénken", "ausrouen"],
@@ -94,6 +98,7 @@ SCENES = [
     ),
     (
         "theme-bureau-matin",
+        "Travail",
         "Arriver au bureau le matin",
         "Échange bref avec un collègue en début de journée.",
         ["moien", "arbesch", "schaffen", "rapport", "reunioun", "mussen"],
@@ -109,6 +114,7 @@ SCENES = [
     ),
     (
         "theme-reunion",
+        "Travail",
         "Pendant une réunion",
         "Tu ne saisis pas tout et tu interviens poliment.",
         ["verstinn", "widderhuelen", "luess", "froen", "erklären"],
@@ -127,6 +133,7 @@ SCENES = [
     ),
     (
         "theme-rendezvous",
+        "Travail",
         "Fixer un rendez-vous",
         "Tu conviens d'un horaire, au téléphone ou en personne.",
         ["termin", "hätt", "wéi", "auer", "schécken", "confirmatioun"],
@@ -144,6 +151,7 @@ SCENES = [
     ),
     (
         "theme-conge",
+        "Travail",
         "Prendre congé en fin de journée",
         "Tu quittes le bureau.",
         ["goen", "elo", "mussen", "oend", "muer", "schéinen"],
@@ -175,7 +183,7 @@ def main() -> int:
 
     pack = json.loads(Path(args.pack).read_text(encoding="utf-8"))
     themes = []
-    for tid, title, context, lemmas, key_phrases, steps in SCENES:
+    for tid, category, title, context, lemmas, key_phrases, steps in SCENES:
         nodes = []
         for i, step in enumerate(steps):
             speaker, lb, fr = step[0], step[1], step[2]
@@ -199,6 +207,7 @@ def main() -> int:
         themes.append(
             {
                 "id": tid,
+                "category": category,
                 "title": title,
                 "context": context,
                 "word_ids": resolve_words(pack, lemmas),
