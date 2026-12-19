@@ -794,3 +794,10 @@ h2 {
   border-top: 1px solid var(--border);
   padding-top: 0.5rem;
 }
+
+.stat-unit {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-left: 0.25rem;
+}

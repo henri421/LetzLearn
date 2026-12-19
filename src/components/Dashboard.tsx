@@ -18,7 +18,7 @@ const WIDGETS = [
   { id: 'known', label: 'Mots connus', value: (s: LangStats) => String(s.known) },
   { id: 'mastered', label: 'Mots maîtrisés', value: (s: LangStats) => String(s.mastered) },
   { id: 'streak', label: 'Série (jours)', value: (s: LangStats) => String(s.streakDays) },
-  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => `${s.weekMinutes} min` },
+  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => String(s.weekMinutes), unit: 'min' },
   { id: 'reviews', label: 'Révisions totales', value: (s: LangStats) => String(s.totalReviews) },
   { id: 'success', label: 'Taux de réussite', value: (s: LangStats) => (s.successRate === null ? '—' : `${s.successRate} %`) },
 ] as const;
@@ -185,7 +185,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       <div className="stat-grid">
         {WIDGETS.filter((w) => visible.includes(w.id)).map((w) => (
           <div key={w.id} className="stat">
-            <span className="stat-value">{w.value(stats)}</span>
+            <span className="stat-value">
+              {w.value(stats)}
+              {'unit' in w && w.unit && <span className="stat-unit">{w.unit}</span>}
+            </span>
             <span className="stat-label">{w.label}</span>
           </div>
         ))}
