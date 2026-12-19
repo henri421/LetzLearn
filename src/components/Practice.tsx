@@ -3,13 +3,14 @@ import Quiz from './Quiz';
 import Phrases from './Phrases';
 import Listening from './Listening';
 import ListeningPhrases from './ListeningPhrases';
+import Pronunciation from './Pronunciation';
 
 interface Props {
   lang: string;
   onExit: () => void;
 }
 
-type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases';
+type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pronunciation';
 
 export default function Practice({ lang, onExit }: Props) {
   const [sub, setSub] = useState<Sub>('menu');
@@ -18,6 +19,7 @@ export default function Practice({ lang, onExit }: Props) {
   if (sub === 'phrases') return <Phrases lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'listening') return <Listening lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'listeningPhrases') return <ListeningPhrases lang={lang} onExit={() => setSub('menu')} />;
+  if (sub === 'pronunciation') return <Pronunciation lang={lang} onExit={() => setSub('menu')} />;
 
   return (
     <section className="panel">
@@ -34,6 +36,10 @@ export default function Practice({ lang, onExit }: Props) {
         <button className="menu-card" onClick={() => setSub('listeningPhrases')}>
           <strong>Écoute de phrases</strong>
           <span>Écoute une phrase et choisis sa traduction</span>
+        </button>
+        <button className="menu-card" onClick={() => setSub('pronunciation')}>
+          <strong>Prononciation</strong>
+          <span>Écoute le modèle, enregistre-toi, auto-évalue</span>
         </button>
         <button className="menu-card" onClick={() => setSub('phrases')}>
           <strong>Exercices de phrases</strong>
