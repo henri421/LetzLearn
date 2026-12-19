@@ -4,6 +4,7 @@ import { loadPack, audioUrl } from '../engine/packLoader';
 import type { Pack } from '../schema/pack';
 import { db } from '../db/database';
 import { themeLevel } from '../engine/levels';
+import AudioButton from './AudioButton';
 
 interface Props {
   lang: string;
@@ -214,12 +215,19 @@ function ThemeDetail({
       {theme.key_phrases.length > 0 && (
         <div className="key-phrases">
           <h3>Phrases clés</h3>
-          {theme.key_phrases.map((kp) => (
-            <div key={kp.lb} className="key-phrase">
-              <span className="lb">{kp.lb}</span>
-              <span className="fr">{kp.fr}</span>
-            </div>
-          ))}
+          {theme.key_phrases.map((kp) => {
+            const match = pack.lexemes
+              .flatMap((l) => l.examples.map((e) => ({ lex: l, ex: e })))
+              .find(({ ex }) => ex.text.trim().toLowerCase().includes(kp.lb.trim().toLowerCase().slice(0, 12)) && ex.audio);
+            const url = match ? audioUrl(pack, match.ex.audio) : null;
+            return (
+              <div key={kp.lb} className="key-phrase">
+                <span className="lb">{kp.lb}</span>
+                <span className="fr">{kp.fr}</span>
+                {url && <AudioButton url={url} label="Écouter la phrase" />}
+              </div>
+            );
+          })}
         </div>
       )}
 
