@@ -341,9 +341,9 @@ button.link {
 }
 
 .stat-value {
-  font-size: 1.6rem;
+  font-size: 1.8rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--ink);
   line-height: 1.2;
 }
 
@@ -414,15 +414,36 @@ button.link {
 
 .theme-card {
   display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
   text-align: left;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1rem 1.1rem;
+  padding: 0.9rem 1rem;
   cursor: pointer;
   color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.theme-icon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.theme-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
 }
 
 .theme-context {
@@ -618,7 +639,7 @@ h2 {
 .check-circle {
   width: 1.4rem;
   height: 1.4rem;
-  border-radius: 50%;
+  border-radius: 0.4rem;
   border: 2px solid #c9c5ba;
   background: var(--surface);
   display: inline-flex;
@@ -628,8 +649,8 @@ h2 {
 }
 
 .check-circle.filled {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: #2563eb;
+  border-color: #2563eb;
 }
 
 .check-mark {
@@ -668,10 +689,10 @@ h2 {
 }
 
 .unit-state {
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 2rem;
+  height: 2rem;
   border-radius: 50%;
-  background: var(--accent);
+  background: #2563eb;
   color: #fff;
   display: inline-flex;
   align-items: center;

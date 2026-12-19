@@ -22,6 +22,7 @@ export const keyPhraseSchema = z.object({
 
 export const themeSchema = z.object({
   id: z.string().min(1),
+  category: z.string().min(1),
   title: z.string().min(1),
   context: z.string(),
   word_ids: z.array(z.string()),

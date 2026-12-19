@@ -1,0 +1,26 @@
+import { z } from 'zod';
+
+// Schéma du parcours guidé (unités ordonnées, déblocage progressif).
+
+export const unitSchema = z.object({
+  id: z.string().min(1),
+  kind: z.enum(['lesson', 'themes']),
+  title: z.string().min(1),
+  subtitle: z.string(),
+  points: z.array(z.string()).optional(),
+  theme_category: z.string().optional(),
+});
+
+export const parcoursSchema = z.object({
+  schema_version: z.literal(1),
+  lang: z.string().regex(/^[a-z]{2,3}$/),
+  source_lang: z.string().regex(/^[a-z]{2,3}$/),
+  units: z.array(unitSchema),
+});
+
+export type Parcours = z.infer<typeof parcoursSchema>;
+export type Unit = z.infer<typeof unitSchema>;
+
+export function validateParcours(data: unknown): Parcours {
+  return parcoursSchema.parse(data);
+}

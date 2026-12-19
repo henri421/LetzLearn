@@ -7,6 +7,7 @@ import { db } from '../db/database';
 interface Props {
   lang: string;
   onExit: () => void;
+  initialThemeId?: string | null;
 }
 
 const BASE = import.meta.env.BASE_URL;
@@ -17,12 +18,13 @@ async function loadThemes(lang: string, sourceLang = 'fr') {
   return themePackSchema.parse(await res.json());
 }
 
-export default function Themes({ lang, onExit }: Props) {
+export default function Themes({ lang, onExit, initialThemeId }: Props) {
   const [themes, setThemes] = useState<Theme[] | null>(null);
   const [pack, setPack] = useState<Pack | null>(null);
   const [selected, setSelected] = useState<Theme | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [progress, setProgress] = useState<Record<string, number>>({});
+  const [openCategory, setOpenCategory] = useState<string | null>(null);
 
   useEffect(() => {
     void (async () => {
@@ -30,6 +32,10 @@ export default function Themes({ lang, onExit }: Props) {
         const [t, p] = await Promise.all([loadThemes(lang), loadPack(lang)]);
         setThemes(t.themes);
         setPack(p);
+        if (initialThemeId) {
+          const found = t.themes.find((th) => th.id === initialThemeId);
+          if (found) setSelected(found);
+        }
         const meta = await db.meta.toArray();
         const prog: Record<string, number> = {};
         for (const m of meta) {
@@ -76,17 +82,48 @@ export default function Themes({ lang, onExit }: Props) {
       <h2>Thèmes & discussions</h2>
       <p className="info">Des mises en situation réelles pour pratiquer.</p>
       <div className="theme-list">
-        {themes.map((t) => {
-          const total = t.dialogue.nodes.length;
-          const done = progress[t.id] ?? 0;
+        {Object.entries(
+          themes.reduce<Record<string, Theme[]>>((acc, t) => {
+            (acc[t.category] ??= []).push(t);
+            return acc;
+          }, {}),
+        ).map(([category, subs]) => {
+          const open = openCategory === category;
+          const doneCount = subs.filter((t) => (progress[t.id] ?? 0) > 0).length;
           return (
-            <button key={t.id} className="theme-card" onClick={() => setSelected(t)}>
-              <strong>{t.title}</strong>
-              <span className="theme-context">{t.context}</span>
-              <span className="theme-progress">
-                {done > 0 ? `Rejoué ${done}/${total} étapes` : `${total} étapes de dialogue`}
-              </span>
-            </button>
+            <div key={category} className="category-block">
+              <button
+                className={open ? 'category-card open' : 'category-card'}
+                onClick={() => setOpenCategory(open ? null : category)}
+                aria-expanded={open}
+              >
+                <strong>{category}</strong>
+                <span className="theme-progress">
+                  {subs.length} sous-thèmes{doneCount > 0 ? ` · ${doneCount} joué${doneCount > 1 ? 's' : ''}` : ''}
+                </span>
+                <span className="chevron">{open ? '−' : '+'}</span>
+              </button>
+              {open && (
+                <div className="subtheme-list">
+                  {subs.map((t) => {
+                    const total = t.dialogue.nodes.length;
+                    const done = progress[t.id] ?? 0;
+                    return (
+                      <button key={t.id} className="theme-card" onClick={() => setSelected(t)}>
+                        <span className="theme-icon">{t.title.charAt(0)}</span>
+                        <span className="theme-body">
+                          <strong>{t.title}</strong>
+                          <span className="theme-context">{t.context}</span>
+                          <span className="theme-progress">
+                            {done > 0 ? `Rejoué ${done}/${total} étapes` : `${total} étapes de dialogue`}
+                          </span>
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           );
         })}
       </div>

@@ -7,6 +7,7 @@ import { db } from '../db/database';
 interface Props {
   lang: string;
   onStartSession: () => void;
+  onOpenParcours: () => void;
 }
 
 const EXPORT_MAX_BYTES = 5 * 1024 * 1024;
@@ -23,9 +24,10 @@ const WIDGETS = [
 
 type WidgetId = (typeof WIDGETS)[number]['id'];
 
-export default function Dashboard({ lang, onStartSession }: Props) {
+export default function Dashboard({ lang, onStartSession, onOpenParcours }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
+  const [parcoursProgress, setParcoursProgress] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
@@ -39,6 +41,13 @@ export default function Dashboard({ lang, onStartSession }: Props) {
       const saved = await db.meta.get(`dashboard:widgets:${lang}`);
       if (saved && Array.isArray(saved.value)) {
         setVisible(saved.value as WidgetId[]);
+      }
+      const res = await fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`);
+      if (res.ok) {
+        const p = (await res.json()) as { units: unknown[] };
+        const doneMeta = await db.meta.get(`parcours:done:${lang}`);
+        const doneCount = Array.isArray(doneMeta?.value) ? (doneMeta.value as string[]).length : 0;
+        setParcoursProgress(`${doneCount}/${p.units.length} unités`);
       }
     })();
   }, [lang]);
@@ -112,6 +121,11 @@ export default function Dashboard({ lang, onStartSession }: Props) {
 
       <button className="primary pill" onClick={onStartSession}>
         Commencer la session ({stats.due} dues)
+      </button>
+
+      <button className="menu-card parcours-card" onClick={onOpenParcours}>
+        <strong>Ton parcours</strong>
+        <span>{parcoursProgress ? `Unités terminées : ${parcoursProgress}` : 'Unités ordonnées, déblocage progressif'}</span>
       </button>
 
       {editing && (

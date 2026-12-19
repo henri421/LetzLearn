@@ -8,6 +8,7 @@ const doc = {
   themes: [
     {
       id: 'theme-cafe',
+      category: 'Vie quotidienne',
       title: 'Une première rencontre au café',
       context: 'Tu croises une connaissance.',
       word_ids: ['lb:lod:moien1'],
