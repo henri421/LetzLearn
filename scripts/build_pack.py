@@ -34,7 +34,7 @@ LB_NORMALIZATION = {
     "accepted_without_diacritics": True,
 }
 
-TIER_SIZES = {1: 100, 2: 250}  # palier 1 = 100 premiers, palier 2 = 250 suivants
+TIER_SIZES = {1: 100, 2: 250, 3: 500, 4: 1000}  # paliers de fréquence
 
 # Formes fléchies fréquentes dont le lemme diffère : on rattachera la forme au lemme.
 # B2 : sens corrects vérifiés (audit) — (lod_id, sous-chaîne de la glose préférée)
@@ -74,7 +74,10 @@ def read_words(paths: list[str]) -> list[tuple[str, str | None, int]]:
 
 
 def tier_of(rank: int) -> int:
-    return 1 if rank <= TIER_SIZES[1] else 2
+    if rank <= TIER_SIZES[1]: return 1
+    if rank <= TIER_SIZES[2]: return 2
+    if rank <= TIER_SIZES[3]: return 3
+    return 4
 
 
 def cefr_from_rank(rank: int) -> str:
@@ -163,7 +166,7 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         "ipa": entry.ipa,
         "cefr": entry.cefr or cefr_from_rank(rank),
         "forms": ([{"form": inflected_form, "features": {"lemma": entry.lemma, "kind": "inflected"}}] if inflected_form else []),
-        "freq": {"rank": rank, "zipf": None, "corpus": "projet-manuel"},
+        "freq": {"rank": rank, "zipf": None, "corpus": "wordfrequency-info-lb"},
         "tier": tier_of(rank),
         "examples": examples,
         "audio": {"file": entry.audio_ogg, "kind": "native"} if entry.audio_ogg else None,
@@ -177,9 +180,10 @@ def main() -> int:
     ap.add_argument("--words", nargs="+", default=[
         str(REPO / "content-src/words/mots_base.txt"),
         str(REPO / "content-src/words/mots_250.txt"),
+        str(REPO / "content-src/words/mots_1000.txt"),
     ])
     ap.add_argument("--out", default=str(REPO / "public/packs/lb-fr"))
-    ap.add_argument("--max-workers", type=int, default=8)
+    ap.add_argument("--max-workers", type=int, default=12)
     ap.add_argument("--max-lexemes", type=int, default=0, help="0 = tout")
     args = ap.parse_args()
 
