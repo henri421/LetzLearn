@@ -30,3 +30,11 @@ describe('isDiacriticFreeMatch', () => {
     expect(isDiacriticFreeMatch('moien', 'Moien', lb)).toBe(false);
   });
 });
+
+describe('casse (majuscules)', () => {
+  it('accepte une réponse sans majuscule (nom luxembourgeois)', () => {
+    expect(answersMatch('hunn', 'Hunn', lb)).toBe(true);
+    expect(answersMatch('moien', 'Moien', lb)).toBe(true);
+    expect(answersMatch('kaffi', 'Kaffi', lb)).toBe(true);
+  });
+});
