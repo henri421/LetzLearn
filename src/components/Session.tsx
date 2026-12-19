@@ -36,7 +36,9 @@ export default function Session({ lang, onExit }: Props) {
       try {
         const p = await loadPack(lang);
         setPack(p);
-        setItems(await buildSession(p, lang));
+        const settings = await db.meta.get(`settings:${lang}`);
+        const newPerDay = (settings?.value as { newPerDay?: number } | undefined)?.newPerDay ?? 10;
+        setItems(await buildSession(p, lang, { newPerDay }));
       } catch (e) {
         setError(e instanceof Error ? e.message : String(e));
       }

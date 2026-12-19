@@ -28,6 +28,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
   const [parcoursProgress, setParcoursProgress] = useState<string | null>(null);
+  const [newPerDay, setNewPerDay] = useState(10);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
@@ -41,6 +42,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       const saved = await db.meta.get(`dashboard:widgets:${lang}`);
       if (saved && Array.isArray(saved.value)) {
         setVisible(saved.value as WidgetId[]);
+      }
+      const settings = await db.meta.get(`settings:${lang}`);
+      if (settings && typeof (settings.value as { newPerDay?: number }).newPerDay === 'number') {
+        setNewPerDay((settings.value as { newPerDay: number }).newPerDay);
       }
       const res = await fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`);
       if (res.ok) {
@@ -183,6 +188,24 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
           </div>
         </div>
       ))}
+
+      <div className="setting-row">
+        <span>Nouvelles cartes par jour</span>
+        <div className="segmented">
+          {[5, 10, 15, 20].map((n) => (
+            <button
+              key={n}
+              className={newPerDay === n ? 'active' : ''}
+              onClick={async () => {
+                setNewPerDay(n);
+                await db.meta.put({ key: `settings:${lang}`, value: { newPerDay: n } });
+              }}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+      </div>
 
       <div className="io-row">
         <button onClick={() => void exportJson()}>Exporter mes données (JSON)</button>

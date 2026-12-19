@@ -5,7 +5,6 @@ import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import AudioButton from './AudioButton';
 import { lexemeLevel } from '../engine/levels';
 import { db } from '../db/database';
-import { lexemeLevel } from '../engine/levels';
 
 interface Props {
   lang: string;
