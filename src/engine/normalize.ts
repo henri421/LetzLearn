@@ -43,3 +43,7 @@ export function isDiacriticFreeMatch(input: string, expected: string, norm: Norm
   return lightNormalize(input, norm) === normalizeInput(expected, norm) &&
     lightNormalize(expected, norm) !== normalizeInput(expected, norm);
 }
+
+export function answersMatchAny(input: string, accepted: string[], norm: Normalization): boolean {
+  return accepted.some((a) => answersMatch(input, a, norm));
+}

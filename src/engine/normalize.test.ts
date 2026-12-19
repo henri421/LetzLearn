@@ -38,3 +38,12 @@ describe('casse (majuscules)', () => {
     expect(answersMatch('kaffi', 'Kaffi', lb)).toBe(true);
   });
 });
+
+describe('answersMatchAny', () => {
+  it('accepte les réponses alternatives (synonymes)', async () => {
+    const { answersMatchAny } = await import('./normalize');
+    expect(answersMatchAny('hunn', ['hunn', 'hunn'], lb)).toBe(true);
+    expect(answersMatchAny('besoin', ['hunn'], lb)).toBe(false);
+    expect(answersMatchAny('hunn', ['sinn', 'hunn'], lb)).toBe(true);
+  });
+});

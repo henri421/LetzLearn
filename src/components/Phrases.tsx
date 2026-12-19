@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { makeCloze, makeWordOrder, type ClozeExercise, type WordOrderExercise } from '../engine/exercises';
-import { answersMatch } from '../engine/normalize';
+import { answersMatchAny } from '../engine/normalize';
 import { db } from '../db/database';
 
 interface Props {
@@ -61,7 +61,7 @@ export default function Phrases({ lang, onExit }: Props) {
 
   function checkCloze() {
     if (!pack || !cloze) return;
-    const ok = answersMatch(input, cloze.answer, pack.normalization);
+    const ok = answersMatchAny(input, [cloze.answer, ...(cloze.lexeme.accepted_answers ?? [])], pack.normalization);
     setChecked(ok);
     void log('cloze', ok, cloze.lexeme.id);
     if (ok) setDone((d) => d + 1);

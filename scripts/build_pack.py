@@ -167,6 +167,7 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         "tier": tier_of(rank),
         "examples": examples,
         "audio": {"file": entry.audio_ogg, "kind": "native"} if entry.audio_ogg else None,
+        "accepted_answers": [w for w in entry.synonyms if w.lower() != entry.lemma.lower()][:5],
         "provenance": {"source": SOURCE, "license": LICENSE, "url": SOURCE_URL},
         "status": "draft",
     }

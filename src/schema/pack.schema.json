@@ -77,10 +77,12 @@
               "text": { "type": "string", "description": "Phrase en langue cible" },
               "fr": { "type": "string", "description": "Traduction en langue source" },
               "fr_status": { "enum": ["draft", "validated"] },
-              "audio": { "type": ["string", "null"], "description": "Fichier audio relatif au paquet, même origine" }
+              "accepted_answers": { "type": "array", "items": { "type": "string" }, "description": "Réponses alternatives acceptées (synonymes) pour la saisie." },
+        "audio": { "type": ["string", "null"], "description": "Fichier audio relatif au paquet, même origine" }
             }
           }
         },
+        "accepted_answers": { "type": "array", "items": { "type": "string" }, "description": "Réponses alternatives acceptées (synonymes) pour la saisie." },
         "audio": {
           "type": ["object", "null"],
           "required": ["file", "kind"],

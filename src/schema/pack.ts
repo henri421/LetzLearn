@@ -63,6 +63,7 @@ export const lexemeSchema = z.object({
   freq: freqSchema,
   tier: z.number().int().min(1),
   examples: z.array(exampleSchema),
+  accepted_answers: z.array(z.string()).default([]),
   audio: audioSchema.nullable(),
   provenance: provenanceSchema,
   status: z.enum(['draft', 'validated']),

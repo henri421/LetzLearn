@@ -50,6 +50,7 @@ class LodEntry:
     audio_ogg: str | None = None
     register: str | None = None
     cefr: str | None = None
+    synonyms: list[str] = field(default_factory=list)
 
 
 def _get(url: str, timeout: int = 15) -> dict | None:
@@ -124,6 +125,7 @@ def _parse_entry(e: dict) -> LodEntry | None:
         return None
     glosses: list[str] = []
     examples: list[dict] = []
+    synonyms: list[str] = []
     registers: set[str] = set()
     for ms in e.get("microStructures", []):
         for gu in ms.get("grammaticalUnits", []):
@@ -133,6 +135,18 @@ def _parse_entry(e: dict) -> LodEntry | None:
                 for part in fr.get("parts", []):
                     if part.get("type") == "translation" and part.get("content"):
                         glosses.append(part["content"].strip())
+                for syn_group in (m.get("synonyms") or []):
+                    if isinstance(syn_group, str):
+                        synonyms.append(syn_group)
+                        continue
+                    if not isinstance(syn_group, dict):
+                        continue
+                    for key in ("toSynonyms", "fromTerms"):
+                        for syn in syn_group.get(key, []) or []:
+                            if isinstance(syn, dict) and syn.get("syn"):
+                                synonyms.append(syn["syn"])
+                            elif isinstance(syn, str):
+                                synonyms.append(syn)
                 for ex in m.get("examples", []) or []:
                     text = _text_of_parts(ex.get("parts", []))
                     if not text:

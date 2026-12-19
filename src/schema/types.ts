@@ -64,6 +64,7 @@ export interface Lexeme {
   freq: Frequency;
   tier: number;
   examples: Example[];
+  accepted_answers: string[];
   audio: LexemeAudio | null;
   provenance: Provenance;
   status: LexemeStatus;
