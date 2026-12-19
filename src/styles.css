@@ -524,3 +524,179 @@ h2 {
 .example-fr {
   color: var(--ink);
 }
+/* --- cartes menu (S'entraîner, parcours) --- */
+.menu {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.menu-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.parcours-card {
+  margin-top: 0.75rem;
+  width: 100%;
+}
+
+/* --- volets thèmes (catégories -> sous-thèmes) --- */
+.category-card {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  text-align: left;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.category-card.open {
+  border-color: var(--accent);
+}
+
+.category-card .chevron {
+  margin-left: auto;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.subtheme-list {
+  display: grid;
+  gap: 0.6rem;
+  padding-left: 0.75rem;
+}
+
+/* --- personnalisation dashboard : lignes pleine largeur avec rond à cocher --- */
+.widget-picker {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.widget-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.widget-row.selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.check-circle {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  border: 2px solid #c9c5ba;
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.check-circle.filled {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.check-mark {
+  color: #ffffff;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+/* --- parcours : unités --- */
+.unit-card {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.unit-card.current {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.unit-card.done {
+  opacity: 0.75;
+}
+
+.unit-card.locked {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.unit-state {
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.unit-card.done .unit-state {
+  background: var(--ok);
+}
+
+.unit-card.locked .unit-state {
+  background: #c9c5ba;
+}
+
+.unit-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson-point {
+  background: #f6f4ee;
+  border-radius: 0.9rem;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}

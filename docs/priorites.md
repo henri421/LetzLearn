@@ -1,5 +1,10 @@
 # Ordre de priorité général (décidé avec Henri, 19 déc. 2026)
 
+Note de Henri : **la difficulté de l'app, c'est l'audio et l'UI — le reste est simple.**
+Donc concentrer l'effort et le soin sur : la chaîne audio (chargement, cache hors ligne,
+lecture, puis voix libre et prononciation) et la qualité de l'interface (finitions,
+dark mode). Le moteur FSRS / données / parcours sont de la mécanique éprouvée.
+
 Tout est ouvert, pas de blocage. Ordre indicatif de ce qui compte le plus :
 
 1. **Faire fonctionner l'app au quotidien** — session FSRS fiable sur téléphone,
