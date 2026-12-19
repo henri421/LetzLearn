@@ -14,11 +14,6 @@ export interface LangStats {
   byTier: Record<number, { total: number; known: number; mastered: number }>;
 }
 
-function distinctDays(timestamps: number[]): number[] {
-  const days = new Set(timestamps.map((t) => new Date(t).toDateString()));
-  return [...days].sort();
-}
-
 function currentStreak(timestamps: number[]): number {
   const daySet = new Set(timestamps.map((t) => new Date(t).toDateString()));
   if (daySet.size === 0) return 0;
