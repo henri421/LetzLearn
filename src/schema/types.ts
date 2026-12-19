@@ -59,6 +59,7 @@ export interface Lexeme {
   pos: Pos;
   senses: Sense[];
   ipa: string | null;
+  cefr: string | null;
   forms: LexemeForm[];
   freq: Frequency;
   tier: number;

@@ -14,6 +14,7 @@ const validPack = {
       pos: 'INTERJ',
       senses: [{ gloss_fr: 'bonjour (jusqu\u2019au soir), salut', register: null }],
       ipa: 'ˈmɔɪ̯ən',
+      cefr: 'A1',
       forms: [],
       freq: { rank: 12, zipf: 6.1, corpus: 'leipzig-ltz' },
       tier: 1,

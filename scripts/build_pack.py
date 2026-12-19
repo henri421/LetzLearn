@@ -92,6 +92,7 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         } else "PART",
         "senses": senses,
         "ipa": entry.ipa,
+        "cefr": entry.cefr,
         "forms": [],
         "freq": {"rank": rank, "zipf": None, "corpus": "projet-manuel"},
         "tier": tier_of(rank),

@@ -58,6 +58,7 @@ export const lexemeSchema = z.object({
   pos: posSchema,
   senses: z.array(senseSchema).min(1),
   ipa: z.string().nullable(),
+  cefr: z.string().nullable(),
   forms: z.array(formSchema),
   freq: freqSchema,
   tier: z.number().int().min(1),

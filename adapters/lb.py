@@ -49,6 +49,7 @@ class LodEntry:
     examples: list[dict] = field(default_factory=list)  # {text, audio}
     audio_ogg: str | None = None
     register: str | None = None
+    cefr: str | None = None
 
 
 def _get(url: str, timeout: int = 15) -> dict | None:
@@ -146,7 +147,14 @@ def _parse_entry(e: dict) -> LodEntry | None:
     if af.get("ogg"):
         audio_ogg = af["ogg"].rsplit("/", 1)[-1]
     register = next(iter(registers), None)
+    cefr = None
+    for c in e.get("categories", []):
+        m = re.match(r"GWS\s+([ABC][12])", str(c.get("code", "")))
+        if m:
+            cefr = m.group(1)  # niveau le plus bas du lexique (GWS)
+            break
     return LodEntry(
+        cefr=cefr,
         lod_id=lod_id,
         lemma=lemma,
         pos=pos,

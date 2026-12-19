@@ -10,6 +10,7 @@ function lexeme(partial: Partial<Lexeme>): Lexeme {
     pos: 'VRB',
     senses: [{ gloss_fr: 'avoir', register: null }],
     ipa: null,
+    cefr: 'A1',
     forms: [],
     freq: { rank: 1, zipf: null, corpus: 'test' },
     tier: 1,

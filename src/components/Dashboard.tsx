@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
-import { computeStats, type LangStats } from '../engine/progress';
+import { computeStats, levelRank, type LangStats } from '../engine/progress';
 import { db } from '../db/database';
 
 interface Props {
@@ -137,6 +137,24 @@ export default function Dashboard({ lang, onStartSession }: Props) {
           </div>
         ))}
       </div>
+
+      <h3 className="section-title">Niveaux (CECR)</h3>
+      <p className="info">Tous les niveaux sont visibles, quel que soit ton niveau actuel.</p>
+      {Object.entries(stats.byLevel)
+        .sort(([a], [b]) => levelRank(a) - levelRank(b))
+        .map(([level, s]) => (
+          <div key={level} className="tier-row">
+            <div className="tier-head">
+              <span>Niveau {level}</span>
+              <span>
+                {s.known}/{s.total} connus
+              </span>
+            </div>
+            <div className="bar">
+              <div className="bar-fill" style={{ width: `${Math.round((s.known / s.total) * 100)}%` }} />
+            </div>
+          </div>
+        ))}
 
       {Object.entries(stats.byTier).map(([tier, s]) => (
         <div key={tier} className="tier-row">
