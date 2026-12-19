@@ -1,0 +1,81 @@
+# Vocabulaire de base luxembourgeois — niveau débutant
+# Un mot (ou une forme) par ligne. Les lignes commençant par # sont ignorées.
+# Objectif : premières interactions orales. Adapte librement.
+#
+# Homographes : ajouter « | POS » pour choisir l'entrée voulue.
+#   POS possibles : SUBST (nom), VRB (verbe), ADJ, ADV, PRON, CONJ, PREP,
+#   NB (numéral), INTERJ, PART, ART.
+#   Exemple : « wéi | PRON » donne l'interrogatif, pas l'adjectif « douloureux ».
+
+# Salutations et politesse
+Moien
+Äddi
+Merci
+jo
+nee
+pardon
+gär | ADV
+
+# Personnes
+Mann
+Fra
+Kand
+Frënd
+Numm
+
+# Questions et mots outils
+wat
+wien
+wou
+wéini
+firwat
+wéi | PRON
+
+# Verbes essentiels
+sinn
+hunn
+maachen
+goen
+kommen
+schwätzen
+verstoen
+wëssen | VRB
+gesinn
+iessen | VRB
+drénken
+schaffen | VRB
+wëllen
+kënnen
+mussen
+
+# Vie quotidienne
+Haus
+Aarbecht
+Waasser
+Kaffi
+Brout
+Auto
+Stad
+Dag
+Nuecht
+Owend
+
+# Temps
+haut
+muer
+gëschter
+elo
+Woch
+Joer
+
+# Nombres 1 à 10
+eent | NB
+zwee | NB
+dräi
+véier
+fënnef
+sechs
+siwen
+aacht
+néng
+zéng

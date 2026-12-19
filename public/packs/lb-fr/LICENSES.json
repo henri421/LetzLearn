@@ -1,0 +1,11 @@
+{
+ "pack": "lb-fr",
+ "sources": [
+  {
+   "name": "LOD",
+   "license": "CC0-1.0",
+   "url": "https://lod.lu",
+   "content": "lexemes, IPA, exemples, audios"
+  }
+ ]
+}

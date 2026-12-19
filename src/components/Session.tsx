@@ -1,0 +1,176 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import type { Pack } from '../schema/pack';
+import { audioUrl, loadPack } from '../engine/packLoader';
+import { buildSession, cardId, type SessionItem } from '../engine/session';
+import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
+import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
+import { db } from '../db/database';
+
+interface Props {
+  lang: string;
+  onExit: () => void;
+}
+
+type Phase = 'answer' | 'feedback' | 'done';
+
+export default function Session({ lang, onExit }: Props) {
+  const [pack, setPack] = useState<Pack | null>(null);
+  const [items, setItems] = useState<SessionItem[]>([]);
+  const [index, setIndex] = useState(0);
+  const [input, setInput] = useState('');
+  const [phase, setPhase] = useState<Phase>('answer');
+  const [correct, setCorrect] = useState<boolean | null>(null);
+  const [diacriticFree, setDiacriticFree] = useState(false);
+  const [results, setResults] = useState<{ good: number; again: number }>({ good: 0, again: 0 });
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    void (async () => {
+      try {
+        const p = await loadPack(lang);
+        setPack(p);
+        setItems(await buildSession(p, lang));
+      } catch (e) {
+        setError(e instanceof Error ? e.message : String(e));
+      }
+    })();
+  }, [lang]);
+
+  const item = items[index];
+
+  const playAudio = useCallback(() => {
+    if (pack && item) {
+      const url = audioUrl(pack, item.lexeme.audio?.file ?? null);
+      if (url) new Audio(url).play().catch(() => undefined);
+    }
+  }, [pack, item]);
+
+  const submit = useCallback(() => {
+    if (!pack || !item) return;
+    const ok = answersMatch(input, item.lexeme.lemma, pack.normalization);
+    const df = isDiacriticFreeMatch(input, item.lexeme.lemma, pack.normalization);
+    setCorrect(ok);
+    setDiacriticFree(df);
+    setPhase('feedback');
+  }, [pack, item, input]);
+
+  const rate = useCallback(
+    async (grade: Grade) => {
+      if (!pack || !item) return;
+      const started = Date.now();
+      const id = cardId(item.lexeme.id, item.skill);
+      const existing = await db.cards.get(id);
+      const prev = (existing?.fsrs as Card | undefined) ?? newCard();
+      const { card, log } = schedule(prev, grade);
+      const state = {
+        cardId: id,
+        lexemeId: item.lexeme.id,
+        skill: item.skill,
+        lang,
+        fsrs: card,
+        due: card.due.getTime(),
+        lastRating: grade,
+        updatedAt: started,
+      };
+      await db.cards.put(state);
+      await db.reviewLogs.add({
+        cardId: id,
+        reviewedAt: started,
+        rating: grade,
+        stateBefore: String(log.state),
+        stateAfter: String(card.state),
+        scheduledDays: log.scheduled_days ?? 0,
+        elapsedMs: 0,
+      });
+      await db.practiceLogs.add({
+        at: started,
+        lang,
+        lexemeId: item.lexeme.id,
+        exerciseType: 'production',
+        success: grade >= 3,
+        elapsedMs: 0,
+      });
+      setResults((r) => ({ good: r.good + (grade >= 3 ? 1 : 0), again: r.again + (grade === 1 ? 1 : 0) }));
+      setInput('');
+      setPhase('answer');
+      setCorrect(null);
+      setIndex((i) => i + 1);
+      if (index + 1 >= items.length) setPhase('done');
+    },
+    [pack, item, items.length, index, lang],
+  );
+
+  const done = useMemo(() => phase === 'done', [phase]);
+
+  if (error) return <p className="error">{error}</p>;
+  if (!pack || items.length === 0 && !done) return <p>Chargement de la session…</p>;
+  if (done || !item) {
+    return (
+      <section className="panel">
+        <h2>Session terminée</h2>
+        <p>
+          {results.good} réussite{results.good > 1 ? 's' : ''}, {results.again} à revoir.
+        </p>
+        <button className="primary" onClick={onExit}>
+          Retour
+        </button>
+      </section>
+    );
+  }
+
+  return (
+    <section className="panel">
+      <p className="progress-line">
+        Carte {index + 1} / {items.length} — {item.kind === 'new' ? 'nouveau mot' : 'à revoir'}
+      </p>
+      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
+      {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
+      {item.lexeme.audio?.file && (
+        <button className="audio-btn" onClick={playAudio} aria-label="Écouter">
+          🔊 Écouter
+        </button>
+      )}
+
+      {phase === 'answer' && (
+        <>
+          <input
+            className="answer-input"
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            onKeyDown={(e) => e.key === 'Enter' && input.trim() && submit()}
+            placeholder={`Écris « ${item.lexeme.lemma} » en luxembourgeois`}
+            autoFocus
+          />
+          <button className="primary" onClick={submit} disabled={!input.trim()}>
+            Vérifier
+          </button>
+        </>
+      )}
+
+      {phase === 'feedback' && (
+        <div className={correct ? 'feedback ok' : 'feedback ko'}>
+          <p>
+            {correct
+              ? diacriticFree
+                ? 'Correct sans les diacritiques — note Hard.'
+                : 'Correct !'
+              : `La bonne réponse : ${item.lexeme.lemma}`}
+          </p>
+          {correct ? (
+            <div className="rating-row">
+              <button onClick={() => void rate(diacriticFree ? 2 : 3)}>{diacriticFree ? 'Hard' : 'Good'}</button>
+              <button onClick={() => void rate(4)}>Easy</button>
+            </div>
+          ) : (
+            <div className="rating-row">
+              <button onClick={() => void rate(1)}>Encore (Again)</button>
+            </div>
+          )}
+        </div>
+      )}
+      <button className="link" onClick={onExit}>
+        Quitter la session
+      </button>
+    </section>
+  );
+}
