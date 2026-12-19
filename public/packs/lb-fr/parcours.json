@@ -32,10 +32,47 @@
    "title": "sinn et hunn",
    "subtitle": "Les deux verbes les plus fréquents",
    "points": [
-    "sinn : ech sinn, du bass, hien/si/hatt ass, mir sinn, dir sidd, si sinn.",
-    "hunn : ech hunn, du hues, hien/si/hatt huet, mir hunn, dir hutt, si hunn.",
     "Phrases modèles : Ech sinn midd. Mir hunn Zäit. Hatt huet en Hond."
-   ]
+   ],
+   "table": {
+    "headers": [
+     "",
+     "sinn (être)",
+     "hunn (avoir)"
+    ],
+    "rows": [
+     [
+      "ech",
+      "sinn",
+      "hunn"
+     ],
+     [
+      "du",
+      "bass",
+      "hues"
+     ],
+     [
+      "hien/si/hatt",
+      "ass",
+      "huet"
+     ],
+     [
+      "mir",
+      "sinn",
+      "hunn"
+     ],
+     [
+      "dir",
+      "sidd",
+      "hutt"
+     ],
+     [
+      "si",
+      "sinn",
+      "hunn"
+     ]
+    ]
+   }
   },
   {
    "id": "u4-present",
@@ -43,10 +80,41 @@
    "title": "Le présent des verbes réguliers",
    "subtitle": "Une régularité remarquable",
    "points": [
-    "Radical = infinitif moins -en ; ech, mir, si = infinitif (kucken).",
-    "du kucks, hien/si/hatt kuckt, dir kuckt.",
+    "Radical = infinitif moins -en ; ech, mir, si = infinitif.",
     "Quelques verbes changent de voyelle à du/hien : du känns (kommen), du gees (goen)."
-   ]
+   ],
+   "table": {
+    "headers": [
+     "",
+     "kucken (regarder)"
+    ],
+    "rows": [
+     [
+      "ech",
+      "kucken"
+     ],
+     [
+      "du",
+      "kucks"
+     ],
+     [
+      "hien/si/hatt",
+      "kuckt"
+     ],
+     [
+      "mir",
+      "kucken"
+     ],
+     [
+      "dir",
+      "kuckt"
+     ],
+     [
+      "si",
+      "kucken"
+     ]
+    ]
+   }
   },
   {
    "id": "u5-questions",
@@ -87,10 +155,55 @@
    "title": "Les verbes modaux",
    "subtitle": "kënnen, mussen, wëllen, däerfen, sollen, wäerten",
    "points": [
-    "Deux formes par modal : singulier (ech kann, du kanns) et pluriel = infinitif (mir kënnen).",
     "Infinitif du verbe principal rejeté en fin : Ech kann Lëtzebuergesch schwätzen.",
     "Demande polie : Kënnt dir mir hëllefen? ; Ech hätt gär e Kaffi (plus poli que wëllen)."
-   ]
+   ],
+   "table": {
+    "headers": [
+     "",
+     "kënnen",
+     "mussen",
+     "wëllen"
+    ],
+    "rows": [
+     [
+      "ech",
+      "kann",
+      "muss",
+      "wëll"
+     ],
+     [
+      "du",
+      "kanns",
+      "muss",
+      "wëlls"
+     ],
+     [
+      "hien/si/hatt",
+      "kann",
+      "muss",
+      "wëllt"
+     ],
+     [
+      "mir",
+      "kënnen",
+      "mussen",
+      "wëllen"
+     ],
+     [
+      "dir",
+      "kënnt",
+      "musst",
+      "wëllt"
+     ],
+     [
+      "si",
+      "kënnen",
+      "mussen",
+      "wëllen"
+     ]
+    ]
+   }
   },
   {
    "id": "u9-travail",
