@@ -28,8 +28,24 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,json,ogg,mp3}'],
+        // Les audios (packs) sont nombreux : cache runtime à la demande, pas en precache.
+        globPatterns: ['**/*.{js,css,html,svg,json}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        runtimeCaching: [
+          {
+            urlPattern: /\/packs\/.*\.ogg$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'letzlearn-audio',
+              expiration: { maxEntries: 2000, maxAgeSeconds: 60 * 60 * 24 * 30 },
+            },
+          },
+          {
+            urlPattern: /\/packs\/.*\.json$/,
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'letzlearn-packs' },
+          },
+        ],
       },
     }),
   ],

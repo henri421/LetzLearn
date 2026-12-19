@@ -1,28 +1,30 @@
 import { useEffect, useState } from 'react';
 import { db } from './db/database';
+import Session from './components/Session';
+import Quiz from './components/Quiz';
+import Phrases from './components/Phrases';
+import Dashboard from './components/Dashboard';
 
 const AVAILABLE_LANGS = [{ code: 'lb', name: 'Lëtzebuergesch' }] as const;
 
+type View = 'dashboard' | 'session' | 'quiz' | 'phrases';
+
+const TABS: { id: View; label: string }[] = [
+  { id: 'dashboard', label: 'Accueil' },
+  { id: 'session', label: 'Session' },
+  { id: 'quiz', label: 'Quiz' },
+  { id: 'phrases', label: 'Phrases' },
+];
+
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
-  const [dueCount, setDueCount] = useState<number>(0);
+  const [view, setView] = useState<View>('dashboard');
 
   useEffect(() => {
     void db.meta.get('activeLang').then((entry) => {
       if (entry && typeof entry.value === 'string') setActiveLang(entry.value);
     });
   }, []);
-
-  useEffect(() => {
-    if (!activeLang) return;
-    const now = Date.now();
-    void db.cards
-      .where('lang')
-      .equals(activeLang)
-      .and((c) => c.due <= now)
-      .count()
-      .then(setDueCount);
-  }, [activeLang]);
 
   async function selectLang(code: string) {
     setActiveLang(code);
@@ -33,35 +35,38 @@ export default function App() {
     <main className="app">
       <header className="app-header">
         <h1>LetzLearn</h1>
-        <p className="tagline">Apprends les langues, hors ligne.</p>
-      </header>
-
-      <section className="lang-picker">
-        <h2>Langue</h2>
         <div className="lang-list">
           {AVAILABLE_LANGS.map((l) => (
             <button
               key={l.code}
-              className={activeLang === l.code ? 'lang-card active' : 'lang-card'}
+              className={activeLang === l.code ? 'lang-chip active' : 'lang-chip'}
               onClick={() => void selectLang(l.code)}
             >
               {l.name}
             </button>
           ))}
         </div>
-      </section>
+      </header>
+
+      {!activeLang && <p className="tagline">Choisis une langue pour commencer.</p>}
+
+      {activeLang && view === 'dashboard' && <Dashboard lang={activeLang} onStartSession={() => setView('session')} />}
+      {activeLang && view === 'session' && <Session lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'quiz' && <Quiz lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'phrases' && <Phrases lang={activeLang} onExit={() => setView('dashboard')} />}
 
       {activeLang && (
-        <section className="session">
-          <p>
-            {dueCount > 0
-              ? `${dueCount} carte${dueCount > 1 ? 's' : ''} à revoir aujourd'hui.`
-              : 'Aucune carte à revoir pour le moment.'}
-          </p>
-          <button className="primary" disabled={dueCount === 0}>
-            Commencer la session
-          </button>
-        </section>
+        <nav className="tabbar">
+          {TABS.map((t) => (
+            <button
+              key={t.id}
+              className={view === t.id ? 'tab active' : 'tab'}
+              onClick={() => setView(t.id)}
+            >
+              {t.label}
+            </button>
+          ))}
+        </nav>
       )}
     </main>
   );

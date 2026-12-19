@@ -35,7 +35,7 @@ const freqSchema = z.object({
 
 const exampleSchema = z.object({
   text: z.string().min(1),
-  fr: z.string().min(1),
+  fr: z.string(), // vide tant que la traduction n'est pas relue (fr_status = draft)
   fr_status: z.enum(['draft', 'validated']),
   audio: z.string().nullable(),
 });
@@ -86,6 +86,8 @@ export const packSchema = z.object({
 
 export type PackInput = z.input<typeof packSchema>;
 export type PackValidated = z.infer<typeof packSchema>;
+export type Pack = PackValidated;
+export type Lexeme = z.infer<typeof lexemeSchema>;
 
 export function validatePack(data: unknown): PackValidated {
   return packSchema.parse(data);
