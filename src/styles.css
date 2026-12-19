@@ -700,3 +700,19 @@ h2 {
   margin: 0.5rem 0;
   overflow-wrap: anywhere;
 }
+
+.audio-controls {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.audio-btn.small {
+  padding: 0.5rem 0.7rem;
+}
+
+.audio-btn.small.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
