@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "lang": "lb",
+ "source_lang": "fr",
+ "units": [
+  {
+   "id": "u1-salutations",
+   "kind": "lesson",
+   "title": "Salutations et présentation",
+   "subtitle": "Les premières phrases utilisables",
+   "points": [
+    "Moien = bonjour (toute la journée) ; Äddi = au revoir ; Merci ; wann ech gelift ; Pardon.",
+    "Wéi geet et? / Gutt, merci. An dir?",
+    "Ech heeschen ... / Wéi heescht dir? / Ech kommen aus ...",
+    "Vouvoiement : dir (comme l'allemand ihr, mais aussi politesse)."
+   ]
+  },
+  {
+   "id": "u2-prononciation",
+   "kind": "lesson",
+   "title": "Prononciation et orthographe",
+   "subtitle": "ë, é, ä, ch, sch, w",
+   "points": [
+    "ë = voyelle centrale (ech, Frënd, fënnef) ; é = é fermé (Kéis) ; ä = è ouvert (Äddi, Mäerz).",
+    "ch = guttural allemand (ech, Nuecht) ; sch = ch français (schaffen, schéin).",
+    "w se prononce v (Waasser = « vaasser »)."
+   ]
+  },
+  {
+   "id": "u3-sinn-hunn",
+   "kind": "lesson",
+   "title": "sinn et hunn",
+   "subtitle": "Les deux verbes les plus fréquents",
+   "points": [
+    "sinn : ech sinn, du bass, hien/si/hatt ass, mir sinn, dir sidd, si sinn.",
+    "hunn : ech hunn, du hues, hien/si/hatt huet, mir hunn, dir hutt, si hunn.",
+    "Phrases modèles : Ech sinn midd. Mir hunn Zäit. Hatt huet en Hond."
+   ]
+  },
+  {
+   "id": "u4-present",
+   "kind": "lesson",
+   "title": "Le présent des verbes réguliers",
+   "subtitle": "Une régularité remarquable",
+   "points": [
+    "Radical = infinitif moins -en ; ech, mir, si = infinitif (kucken).",
+    "du kucks, hien/si/hatt kuckt, dir kuckt.",
+    "Quelques verbes changent de voyelle à du/hien : du känns (kommen), du gees (goen)."
+   ]
+  },
+  {
+   "id": "u5-questions",
+   "kind": "lesson",
+   "title": "Poser des questions",
+   "subtitle": "Verbe en 2e position, inversion",
+   "points": [
+    "wat, wien, wou, wéini, wéi, firwat en tête, puis le verbe : Wat maachs du?",
+    "Question oui/non : inversion sujet-verbe (Schaffs du haut?).",
+    "Négation : net après le verbe (Ech verstinn net) ; keen/keng pour nier un nom."
+   ]
+  },
+  {
+   "id": "u6-articles",
+   "kind": "lesson",
+   "title": "Articles, genre et règle de l'Eifel",
+   "subtitle": "Trois genres, une règle propre au luxembourgeois",
+   "points": [
+    "Défini : de/den (masculin), d' (féminin et neutre) : de Mann, d'Fra, d'Kand.",
+    "Indéfini : en (masc.), eng (fém.), en (neutre).",
+    "Règle de l'Eifel : le -n final tombe devant la plupart des consonnes (den Auto → de Bus)."
+   ]
+  },
+  {
+   "id": "u7-nombres",
+   "kind": "lesson",
+   "title": "Nombres, jours et heure",
+   "subtitle": "Compter jusqu'à dix, dire l'heure",
+   "points": [
+    "eent, zwee, dräi, véier, fënnef, sechs, siwen, aacht, néng, zéng ; eelef, zwielef ; zwanzeg, drësseg.",
+    "Jours : Méindeg, Dënschdeg, Mëttwoch, Donneschdeg, Freideg, Samschdeg, Sonndeg.",
+    "Wéi vill Auer ass et? → Et ass dräi Auer."
+   ]
+  },
+  {
+   "id": "u8-modaux",
+   "kind": "lesson",
+   "title": "Les verbes modaux",
+   "subtitle": "kënnen, mussen, wëllen, däerfen, sollen, wäerten",
+   "points": [
+    "Deux formes par modal : singulier (ech kann, du kanns) et pluriel = infinitif (mir kënnen).",
+    "Infinitif du verbe principal rejeté en fin : Ech kann Lëtzebuergesch schwätzen.",
+    "Demande polie : Kënnt dir mir hëllefen? ; Ech hätt gär e Kaffi (plus poli que wëllen)."
+   ]
+  },
+  {
+   "id": "u9-travail",
+   "kind": "lesson",
+   "title": "Phrases utiles au travail",
+   "subtitle": "Des blocs directement mobilisables",
+   "points": [
+    "Ech schaffen op engem Projet. / Ech hunn eng Fro. / Mir hunn haut eng Reunioun.",
+    "Kënnt dir mir dat erklären? / Kënnt dir dat widderhuelen, wann ech gelift?",
+    "Ech verstinn dat net ganz. / Wéini ass den Termin? / Kee Problem."
+   ]
+  },
+  {
+   "id": "u10-particules",
+   "kind": "lesson",
+   "title": "Verbes à particule séparable",
+   "subtitle": "La particule saute en fin de phrase",
+   "points": [
+    "ufänken → Ech fänken um aacht Auer un. ; opstoen → Ech stinn fréi op.",
+    "ophalen → Ech halen elo op. ; zeréckkommen → Ech kommen muer zeréck.",
+    "Avec un modal, le verbe reste à l'infinitif (soudé) : Ech muss fréi opstoen."
+   ]
+  },
+  {
+   "id": "u11-futur",
+   "kind": "lesson",
+   "title": "Parler du futur",
+   "subtitle": "Pas de futur obligatoire",
+   "points": [
+    "Le présent + un mot de temps suffit : Ech schaffen muer.",
+    "Intention immédiate : ginn + infinitif (Ech ginn elo schaffen).",
+    "Futur explicite : wäerten + infinitif (Ech wäert muer do sinn)."
+   ]
+  },
+  {
+   "id": "u12-themes-quotidien",
+   "kind": "themes",
+   "title": "Scènes de la vie quotidienne",
+   "subtitle": "Café, boulangerie, chemin, médecin",
+   "theme_category": "Vie quotidienne"
+  },
+  {
+   "id": "u13-themes-travail",
+   "kind": "themes",
+   "title": "Scènes au travail",
+   "subtitle": "Bureau, réunion, rendez-vous, congé",
+   "theme_category": "Travail"
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import { db } from '../db/database';
 interface Props {
   lang: string;
   onExit: () => void;
+  initialThemeId?: string | null;
 }
 
 const BASE = import.meta.env.BASE_URL;
@@ -17,7 +18,7 @@ async function loadThemes(lang: string, sourceLang = 'fr') {
   return themePackSchema.parse(await res.json());
 }
 
-export default function Themes({ lang, onExit }: Props) {
+export default function Themes({ lang, onExit, initialThemeId }: Props) {
   const [themes, setThemes] = useState<Theme[] | null>(null);
   const [pack, setPack] = useState<Pack | null>(null);
   const [selected, setSelected] = useState<Theme | null>(null);
@@ -31,6 +32,10 @@ export default function Themes({ lang, onExit }: Props) {
         const [t, p] = await Promise.all([loadThemes(lang), loadPack(lang)]);
         setThemes(t.themes);
         setPack(p);
+        if (initialThemeId) {
+          const found = t.themes.find((th) => th.id === initialThemeId);
+          if (found) setSelected(found);
+        }
         const meta = await db.meta.toArray();
         const prog: Record<string, number> = {};
         for (const m of meta) {
