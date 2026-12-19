@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  // Déploiement GitHub Pages : https://henri421.github.io/LetzLearn/
+  base: '/LetzLearn/',
   plugins: [
     react(),
     VitePWA({
