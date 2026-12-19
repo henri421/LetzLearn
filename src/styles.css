@@ -29,7 +29,7 @@ body {
 .app {
   max-width: 34rem;
   margin: 0 auto;
-  padding: 1.5rem 1rem 5.5rem;
+  padding: 1.5rem 1rem 7rem;
 }
 
 .app-header {
@@ -530,6 +530,7 @@ button.link {
 h2 {
   font-size: 1.1rem;
   margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
 }
 
 .section-title {
@@ -606,7 +607,13 @@ h2 {
 .subtheme-list {
   display: grid;
   gap: 0.6rem;
-  padding-left: 0.75rem;
+  margin-top: 0.6rem;
+  padding-left: 0.9rem;
+  padding-bottom: 0.25rem;
+}
+
+.category-block {
+  margin-bottom: 0.35rem;
 }
 
 /* --- personnalisation dashboard : lignes pleine largeur avec rond à cocher --- */
