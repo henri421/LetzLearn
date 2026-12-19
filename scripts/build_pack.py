@@ -164,7 +164,7 @@ def main() -> int:
         "schema_version": 1,
         "lang": "lb",
         "source_lang": "fr",
-        "name": "Lëtzebuergesch (FR)",
+        "name": "Lëtzebuergesch",
         "lexemes": lexemes,
         "normalization": LB_NORMALIZATION,
     }

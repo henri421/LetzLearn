@@ -88,12 +88,15 @@ button.primary {
   color: var(--accent-ink);
   border: none;
   border-radius: 999px;
-  padding: 0.9rem 1.5rem;
-  font-size: 1.05rem;
+  padding: 0.9rem 1.25rem;
+  font-size: clamp(0.9rem, 4.2vw, 1.05rem);
   font-weight: 600;
   cursor: pointer;
   width: 100%;
   margin-top: 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 button.primary.pill {
@@ -156,6 +159,7 @@ button.link {
 .gloss {
   font-size: 1.4rem;
   margin: 0.5rem 0;
+  overflow-wrap: anywhere;
 }
 
 .ipa {
@@ -168,6 +172,7 @@ button.link {
   background: #f6f4ee;
   border-radius: 0.9rem;
   padding: 1rem;
+  overflow-wrap: anywhere;
 }
 
 .audio-btn {
@@ -230,6 +235,7 @@ button.link {
   padding: 0.85rem 1rem;
   font-size: 1rem;
   cursor: pointer;
+  overflow-wrap: anywhere;
 }
 
 .option.correct {
@@ -288,6 +294,34 @@ button.link {
   margin-top: 0;
 }
 
+.dashboard-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-head .link {
+  margin-top: 0;
+}
+
+.widget-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.9rem;
+  padding: 0.75rem 1rem;
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.widget-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
 .stat-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -301,12 +335,16 @@ button.link {
   padding: 0.9rem;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  justify-content: flex-start;
 }
 
 .stat-value {
   font-size: 1.6rem;
   font-weight: 700;
   color: var(--accent);
+  line-height: 1.2;
 }
 
 .stat-label {
@@ -315,15 +353,20 @@ button.link {
 }
 
 .tier-row {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin: 0.5rem 0;
+  margin: 0.9rem 0;
   font-size: 0.9rem;
 }
 
+.tier-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+}
+
 .bar {
-  flex: 1;
+  width: 100%;
   height: 0.6rem;
   background: #efede6;
   border-radius: 999px;
@@ -346,8 +389,12 @@ button.link {
   border: 1px solid var(--border);
   background: var(--surface);
   border-radius: 0.9rem;
-  padding: 0.7rem;
+  padding: 0.7rem 0.4rem;
   cursor: pointer;
+  font-size: clamp(0.75rem, 3.4vw, 0.95rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .info {
