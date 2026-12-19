@@ -1,3 +1,10 @@
+# Feuille de route — parcours guidé (à la manière de Duolingo)
+
+Note enregistrée le 19 déc. 2026 (à compte de Henri) : prévoir un **parcours structuré**
+(unités ordonnées, progression avec déblocage, comme Duolingo), en complément du mode
+libre (session FSRS + thèmes). Source de séquencement : fiches semaines 1–2
+(`content-src/fiches/`) + thèmes. À concevoir après les thèmes interactifs.
+
 # Feuille de route — UI
 
 Note enregistrée le 19 déc. 2026 (à compte de Henri) :

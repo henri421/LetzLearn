@@ -1,0 +1,623 @@
+{
+ "schema_version": 1,
+ "lang": "lb",
+ "source_lang": "fr",
+ "themes": [
+  {
+   "id": "theme-cafe",
+   "title": "Une première rencontre au café",
+   "context": "Tu croises une connaissance d'une connaissance. Registre informel, tutoiement.",
+   "word_ids": [
+    "lb:lod:moien1",
+    "lb:lod:kommen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéi geet et?",
+     "fr": "Comment ça va ?"
+    },
+    {
+     "lb": "Ech kommen aus ...",
+     "fr": "Je viens de ..."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-cafe-n0",
+      "speaker": "A",
+      "text_lb": "Moien! Wéi geet et?",
+      "text_fr": "Salut ! Comment ça va ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n1",
+      "speaker": "B",
+      "text_lb": "Gutt, merci, an dir?",
+      "text_fr": "Bien, merci, et toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n2",
+      "speaker": "A",
+      "text_lb": "Och gutt. Wéi heeschs du?",
+      "text_fr": "Bien aussi. Comment tu t'appelles ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n3",
+      "speaker": "B",
+      "text_lb": "Ech heeschen Tom. An du?",
+      "text_fr": "Je m'appelle Tom. Et toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n4",
+      "speaker": "A",
+      "text_lb": "Ech sinn d'Anne. Et freet mech.",
+      "text_fr": "Moi c'est Anne. Enchantée.",
+      "choices": [
+       {
+        "text_lb": "Ech kommen aus der Belsch.",
+        "text_fr": "Je viens de Belgique."
+       },
+       {
+        "text_lb": "Ech kommen aus Frankräich.",
+        "text_fr": "Je viens de France."
+       },
+       {
+        "text_lb": "Ech kommen aus Lëtzebuerg.",
+        "text_fr": "Je viens du Luxembourg."
+       }
+      ]
+     },
+     {
+      "id": "theme-cafe-n5",
+      "speaker": "B",
+      "text_lb": "Wou kénns du hier?",
+      "text_fr": "D'où viens-tu ?",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-boulangerie",
+   "title": "À la boulangerie",
+   "context": "Tu commandes. On emploie la tournure polie « ech hätt gär ».",
+   "word_ids": [
+    "lb:lod:moien1",
+    "lb:lod:brout1",
+    "lb:lod:kaffi1",
+    "lb:lod:hunn1",
+    "lb:lod:merci1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech hätt gär e Brout, wann ech gelift.",
+     "fr": "Je voudrais un pain, s'il vous plaît."
+    },
+    {
+     "lb": "Wéi vill kascht dat?",
+     "fr": "Combien ça coûte ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-boulangerie-n0",
+      "speaker": "A",
+      "text_lb": "Moien, wat hätt dir gär?",
+      "text_fr": "Bonjour, que désirez-vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-boulangerie-n1",
+      "speaker": "B",
+      "text_lb": "Ech hätt gär e Brout, wann ech gelift.",
+      "text_fr": "Je voudrais un pain, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "Ech hätt gär e Kaffi, wann ech gelift.",
+        "text_fr": "Je voudrais un café, s'il vous plaît."
+       },
+       {
+        "text_lb": "Ech hätt gär eng Zopp, wann ech gelift.",
+        "text_fr": "Je voudrais une soupe, s'il vous plaît."
+       }
+      ]
+     },
+     {
+      "id": "theme-boulangerie-n2",
+      "speaker": "A",
+      "text_lb": "Soss nach eppes?",
+      "text_fr": "Autre chose ?",
+      "choices": null
+     },
+     {
+      "id": "theme-boulangerie-n3",
+      "speaker": "B",
+      "text_lb": "Jo, zwee Kaffien. Wéi vill kascht dat?",
+      "text_fr": "Oui, deux cafés. Combien ça coûte ?",
+      "choices": null
+     },
+     {
+      "id": "theme-boulangerie-n4",
+      "speaker": "A",
+      "text_lb": "Dat mécht fënnef Euro.",
+      "text_fr": "Cela fait cinq euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-boulangerie-n5",
+      "speaker": "B",
+      "text_lb": "Hei, wann ech gelift. Merci villmols.",
+      "text_fr": "Voici, s'il vous plaît. Merci beaucoup.",
+      "choices": null
+     },
+     {
+      "id": "theme-boulangerie-n6",
+      "speaker": "A",
+      "text_lb": "Gär geschitt. Schéinen Dag nach!",
+      "text_fr": "De rien. Bonne journée !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-chemin",
+   "title": "Demander son chemin",
+   "context": "Tu cherches la gare dans une ville que tu ne connais pas.",
+   "word_ids": [
+    "lb:lod:pardon1",
+    "lb:lod:hellefen1",
+    "lb:lod:gare1",
+    "lb:lod:minutt1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wou ass d'Gare, wann ech gelift?",
+     "fr": "Où est la gare, s'il vous plaît ?"
+    },
+    {
+     "lb": "Émmer riicht eraus, dann lénks.",
+     "fr": "Toujours tout droit, puis à gauche."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-chemin-n0",
+      "speaker": "A",
+      "text_lb": "Pardon, kënnt dir mir hëllefen?",
+      "text_fr": "Pardon, pouvez-vous m'aider ?",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n1",
+      "speaker": "B",
+      "text_lb": "Jo, natierlech.",
+      "text_fr": "Oui, bien sûr.",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n2",
+      "speaker": "A",
+      "text_lb": "Wou ass d'Gare, wann ech gelift?",
+      "text_fr": "Où est la gare, s'il vous plaît ?",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n3",
+      "speaker": "B",
+      "text_lb": "Émmer riicht eraus, dann lénks.",
+      "text_fr": "Toujours tout droit, puis à gauche.",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n4",
+      "speaker": "A",
+      "text_lb": "Ass et wäit?",
+      "text_fr": "Est-ce loin ?",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n5",
+      "speaker": "B",
+      "text_lb": "Nee, fënnef Minutten zu Fouss.",
+      "text_fr": "Non, cinq minutes à pied.",
+      "choices": null
+     },
+     {
+      "id": "theme-chemin-n6",
+      "speaker": "A",
+      "text_lb": "Merci villmols!",
+      "text_fr": "Merci beaucoup !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-medecin",
+   "title": "Chez le médecin",
+   "context": "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
+   "word_ids": [
+    "lb:lod:wei3",
+    "lb:lod:drenken1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech fille mech net gutt.",
+     "fr": "Je ne me sens pas bien."
+    },
+    {
+     "lb": "Dir musst vill drénken an dech ausrouen.",
+     "fr": "Vous devez boire beaucoup et vous reposer."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-medecin-n0",
+      "speaker": "A",
+      "text_lb": "Moien, wat ass de Problem?",
+      "text_fr": "Bonjour, quel est le problème ?",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n1",
+      "speaker": "B",
+      "text_lb": "Ech fille mech net gutt.",
+      "text_fr": "Je ne me sens pas bien.",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n2",
+      "speaker": "A",
+      "text_lb": "Wat hutt dir genee?",
+      "text_fr": "Qu'avez-vous exactement ?",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n3",
+      "speaker": "B",
+      "text_lb": "Ech hu Kappwéi a sinn midd.",
+      "text_fr": "J'ai mal à la tête et je suis fatigué.",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n4",
+      "speaker": "A",
+      "text_lb": "Zënter wéini?",
+      "text_fr": "Depuis quand ?",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n5",
+      "speaker": "B",
+      "text_lb": "Zënter gëschter.",
+      "text_fr": "Depuis hier.",
+      "choices": null
+     },
+     {
+      "id": "theme-medecin-n6",
+      "speaker": "A",
+      "text_lb": "Dir musst vill drénken an dech ausrouen.",
+      "text_fr": "Vous devez boire beaucoup et vous reposer.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-bureau-matin",
+   "title": "Arriver au bureau le matin",
+   "context": "Échange bref avec un collègue en début de journée.",
+   "word_ids": [
+    "lb:lod:moien1",
+    "lb:lod:schaffen3",
+    "lb:lod:reunioun1",
+    "lb:lod:mussen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech muss e Rapport schreiwen.",
+     "fr": "Je dois écrire un rapport."
+    },
+    {
+     "lb": "Mir hunn haut eng Reunioun.",
+     "fr": "Nous avons une réunion aujourd'hui."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-bureau-matin-n0",
+      "speaker": "A",
+      "text_lb": "Moien! Alles gutt?",
+      "text_fr": "Salut ! Tout va bien ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bureau-matin-n1",
+      "speaker": "B",
+      "text_lb": "Jo, merci. Vill Aarbecht haut?",
+      "text_fr": "Oui, merci. Beaucoup de travail aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bureau-matin-n2",
+      "speaker": "A",
+      "text_lb": "E bëssen. Ech muss e Rapport schreiwen.",
+      "text_fr": "Un peu. Je dois écrire un rapport.",
+      "choices": null
+     },
+     {
+      "id": "theme-bureau-matin-n3",
+      "speaker": "B",
+      "text_lb": "A mir hunn um zéng eng Reunioun.",
+      "text_fr": "Et nous avons une réunion à dix heures.",
+      "choices": null
+     },
+     {
+      "id": "theme-bureau-matin-n4",
+      "speaker": "A",
+      "text_lb": "Richteg. Bis herno!",
+      "text_fr": "C'est vrai. À tout à l'heure !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-reunion",
+   "title": "Pendant une réunion",
+   "context": "Tu ne saisis pas tout et tu interviens poliment.",
+   "word_ids": [
+    "lb:lod:froen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech verstinn dat net ganz.",
+     "fr": "Je ne comprends pas tout à fait."
+    },
+    {
+     "lb": "Kënnt dir dat widderhuelen, wann ech gelift?",
+     "fr": "Pouvez-vous répéter, s'il vous plaît ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-reunion-n0",
+      "speaker": "A",
+      "text_lb": "Also, mir fänken un.",
+      "text_fr": "Bon, nous commençons.",
+      "choices": null
+     },
+     {
+      "id": "theme-reunion-n1",
+      "speaker": "B",
+      "text_lb": "Pardon, ech verstinn dat net ganz.",
+      "text_fr": "Pardon, je ne comprends pas tout à fait.",
+      "choices": null
+     },
+     {
+      "id": "theme-reunion-n2",
+      "speaker": "A",
+      "text_lb": "Kee Problem. Ech erklären et nach eng Kéier.",
+      "text_fr": "Pas de problème. Je l'explique encore une fois.",
+      "choices": [
+       {
+        "text_lb": "Kënnt dir méi lues schwätzen, wann ech gelift?",
+        "text_fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?"
+       },
+       {
+        "text_lb": "Kënnt dir dat widderhuelen, wann ech gelift?",
+        "text_fr": "Pouvez-vous répéter, s'il vous plaît ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-reunion-n3",
+      "speaker": "B",
+      "text_lb": "Natierlech. Ass et elo méi kloer?",
+      "text_fr": "Bien sûr. Est-ce plus clair maintenant ?",
+      "choices": null
+     },
+     {
+      "id": "theme-reunion-n4",
+      "speaker": "A",
+      "text_lb": "Jo, merci. Ech hunn nach eng Fro.",
+      "text_fr": "Oui, merci. J'ai encore une question.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-rendezvous",
+   "title": "Fixer un rendez-vous",
+   "context": "Tu conviens d'un horaire, au téléphone ou en personne.",
+   "word_ids": [
+    "lb:lod:termin1",
+    "lb:lod:wei3",
+    "lb:lod:auer1",
+    "lb:lod:schecken1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech hätt gär en Termin d'nächst Woch.",
+     "fr": "Je voudrais un rendez-vous la semaine prochaine."
+    },
+    {
+     "lb": "Geet dat?",
+     "fr": "Ça convient ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-rendezvous-n0",
+      "speaker": "A",
+      "text_lb": "Moien, hei ass den Tom.",
+      "text_fr": "Bonjour, c'est Tom.",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n1",
+      "speaker": "B",
+      "text_lb": "Moien Tom, wat kann ech fir dech maachen?",
+      "text_fr": "Bonjour Tom, que puis-je faire pour toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n2",
+      "speaker": "A",
+      "text_lb": "Ech hätt gär en Termin d'nächst Woch.",
+      "text_fr": "Je voudrais un rendez-vous la semaine prochaine.",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n3",
+      "speaker": "B",
+      "text_lb": "Méindeg um néng Auer, geet dat?",
+      "text_fr": "Lundi à neuf heures, ça convient ?",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n4",
+      "speaker": "A",
+      "text_lb": "Jo, dat passt gutt.",
+      "text_fr": "Oui, cela convient bien.",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n5",
+      "speaker": "B",
+      "text_lb": "Perfekt. Ech schécken dir eng Confirmatioun.",
+      "text_fr": "Parfait. Je t'envoie une confirmation.",
+      "choices": null
+     },
+     {
+      "id": "theme-rendezvous-n6",
+      "speaker": "A",
+      "text_lb": "Merci. Bis Méindeg!",
+      "text_fr": "Merci. À lundi !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-conge",
+   "title": "Prendre congé en fin de journée",
+   "context": "Tu quittes le bureau.",
+   "word_ids": [
+    "lb:lod:goen1",
+    "lb:lod:elo1",
+    "lb:lod:mussen1",
+    "lb:lod:muer1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech muss elo goen.",
+     "fr": "Je dois partir maintenant."
+    },
+    {
+     "lb": "Schéinen Owend!",
+     "fr": "Bonne soirée !"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-conge-n0",
+      "speaker": "A",
+      "text_lb": "Esou, ech muss elo goen.",
+      "text_fr": "Voilà, je dois partir maintenant.",
+      "choices": null
+     },
+     {
+      "id": "theme-conge-n1",
+      "speaker": "B",
+      "text_lb": "Schonn? Et ass eréischt fënnef Auer.",
+      "text_fr": "Déjà ? Il n'est que cinq heures.",
+      "choices": null
+     },
+     {
+      "id": "theme-conge-n2",
+      "speaker": "A",
+      "text_lb": "Jo, ech hunn nach eppes ze maachen.",
+      "text_fr": "Oui, j'ai encore quelque chose à faire.",
+      "choices": null
+     },
+     {
+      "id": "theme-conge-n3",
+      "speaker": "B",
+      "text_lb": "Kee Problem. Schéinen Owend!",
+      "text_fr": "Pas de problème. Bonne soirée !",
+      "choices": null
+     },
+     {
+      "id": "theme-conge-n4",
+      "speaker": "A",
+      "text_lb": "Merci, dir och. Bis muer!",
+      "text_fr": "Merci, à toi aussi. À demain !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  }
+ ]
+}

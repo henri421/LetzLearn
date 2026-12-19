@@ -406,6 +406,106 @@ button.link {
   color: var(--ko);
 }
 
+.theme-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.theme-context {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.theme-progress {
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.dialogue-step {
+  margin: 1rem 0;
+}
+
+.speaker {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.sentence.lb {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.sentence.fr {
+  color: var(--muted);
+}
+
+.choice-fr {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.key-phrases {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+.key-phrases h3 {
+  font-size: 0.95rem;
+  margin: 0 0 0.5rem;
+}
+
+.key-phrase {
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem 0;
+}
+
+.key-phrase .lb {
+  font-weight: 600;
+}
+
+.key-phrase .fr {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.word-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--border);
+  background: #f6f4ee;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.95rem;
+}
+
+.mini-audio {
+  border: none;
+  background: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 0;
+}
+
 h2 {
   font-size: 1.1rem;
   margin: 0 0 0.75rem;
