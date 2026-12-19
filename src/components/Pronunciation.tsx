@@ -3,6 +3,8 @@ import type { Pack, Lexeme } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { lexemeLevel } from '../engine/levels';
+import { asrAvailable, transcribe } from '../engine/asr';
+import { scorePronunciation, type PronunciationVerdict } from '../engine/pronunciationScore';
 import { db } from '../db/database';
 
 interface Props {
@@ -23,6 +25,9 @@ export default function Pronunciation({ lang, onExit }: Props) {
   const [isRecording, setIsRecording] = useState(false);
   const [done, setDone] = useState(0);
   const [error, setError] = useState<string | null>(null);
+  const [verifying, setVerifying] = useState(false);
+  const [verdict, setVerdict] = useState<PronunciationVerdict | null>(null);
+  const [transcript, setTranscript] = useState('');
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
 
@@ -46,6 +51,8 @@ export default function Pronunciation({ lang, onExit }: Props) {
   async function startRecording() {
     setError(null);
     setRecording(null);
+    setVerdict(null);
+    setTranscript('');
     if (recordingUrl) URL.revokeObjectURL(recordingUrl);
     setRecordingUrl(null);
     try {
@@ -60,6 +67,8 @@ export default function Pronunciation({ lang, onExit }: Props) {
         setRecording(blob);
         setRecordingUrl(URL.createObjectURL(blob));
         stream.getTracks().forEach((t) => t.stop());
+        // Vérification automatique directe après l'enregistrement.
+        void verify(blob);
       };
       mediaRecorderRef.current = rec;
       rec.start();
@@ -74,24 +83,23 @@ export default function Pronunciation({ lang, onExit }: Props) {
     setIsRecording(false);
   }
 
-  async function selfRate(good: boolean) {
-    const w = words[index];
-    if (w) {
-      await db.practiceLogs.add({
-        at: Date.now(),
-        lang,
-        lexemeId: w.id,
-        exerciseType: 'pronunciation',
-        success: good,
-        elapsedMs: 0,
-      });
+  async function verify(blob: Blob) {
+    if (!pack || !asrAvailable()) return;
+    setVerifying(true);
+    setVerdict(null);
+    setTranscript('');
+    try {
+      const text = await transcribe(blob);
+      setTranscript(text);
+      const w = words[index];
+      setVerdict(scorePronunciation(text, w.lemma, pack.normalization));
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Reconnaissance indisponible (hors ligne ?).');
+    } finally {
+      setVerifying(false);
     }
-    if (good) setDone((d) => d + 1);
-    setRecording(null);
-    if (recordingUrl) URL.revokeObjectURL(recordingUrl);
-    setRecordingUrl(null);
-    setIndex(index + 1);
   }
+
 
   if (!pack || words.length === 0) return <p>Chargement…</p>;
   if (index >= words.length) {
@@ -102,6 +110,27 @@ export default function Pronunciation({ lang, onExit }: Props) {
         <button className="primary" onClick={onExit}>Retour</button>
       </section>
     );
+  }
+
+  async function next() {
+    const w = words[index];
+    if (w && verdict) {
+      await db.practiceLogs.add({
+        at: Date.now(),
+        lang,
+        lexemeId: w.id,
+        exerciseType: 'pronunciation',
+        success: verdict !== 'miss',
+        elapsedMs: 0,
+      });
+      if (verdict === 'exact') setDone((d) => d + 1);
+    }
+    setRecording(null);
+    if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+    setRecordingUrl(null);
+    setVerdict(null);
+    setTranscript('');
+    setIndex(index + 1);
   }
 
   const w = words[index];
@@ -132,11 +161,22 @@ export default function Pronunciation({ lang, onExit }: Props) {
       {error && <p className="error">{error}</p>}
       {recording && <p className="info">Enregistrement en mémoire uniquement, jamais stocké.</p>}
 
-      {recording && (
-        <div className="rating-row">
-          <button onClick={() => void selfRate(false)}>À répéter</button>
-          <button onClick={() => void selfRate(true)}>Bien dit ✓</button>
+      {verifying && <p className="info">Reconnaissance vocale en cours…</p>}
+      {verdict && (
+        <div className={verdict === 'miss' ? 'feedback ko' : 'feedback ok'}>
+          <p>
+            {verdict === 'exact' && '✓ Parfait !'}
+            {verdict === 'close' && '≈ Presque — écoute le modèle et réessaie.'}
+            {verdict === 'miss' && '✗ Pas reconnu — réécoute le modèle.'}
+          </p>
+          {transcript && <p className="info">Transcription : « {transcript} »</p>}
         </div>
+      )}
+
+      {verdict && !verifying && (
+        <button className="primary" onClick={() => void next()}>
+          Suivant
+        </button>
       )}
 
       <button className="link" onClick={onExit}>Quitter</button>
