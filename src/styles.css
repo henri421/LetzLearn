@@ -87,7 +87,7 @@ button.primary {
   background: var(--accent);
   color: var(--accent-ink);
   border: none;
-  border-radius: 999px;
+  border-radius: 0.65rem;
   padding: 0.9rem 1.25rem;
   font-size: clamp(0.9rem, 4.2vw, 1.05rem);
   font-weight: 600;
