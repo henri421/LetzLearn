@@ -36,6 +36,15 @@ LB_NORMALIZATION = {
 
 TIER_SIZES = {1: 100, 2: 250}  # palier 1 = 100 premiers, palier 2 = 250 suivants
 
+# Formes fléchies fréquentes dont le lemme diffère : on rattachera la forme au lemme.
+FORM_LEMMA = {
+    "kanner": "Kand",
+    "aen": "A",
+    "blummen": "Blumm",
+    "suen": "Su",
+    "fritten": "Fritt",
+}
+
 
 def read_words(paths: list[str]) -> list[tuple[str, str | None, int]]:
     """Retourne [(mot, pos, rang)] ; le rang cumulé donne le palier."""
@@ -66,8 +75,15 @@ def download(url: str, dest: Path, timeout: int = 20) -> bool:
 
 def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
     entry = fetch_entry(word, pos)
+    inflected_form = None
     if entry is None:
-        return None
+        lemma = FORM_LEMMA.get(word.lower())
+        if not lemma:
+            return None
+        entry = fetch_entry(lemma, pos)
+        if entry is None:
+            return None
+        inflected_form = word
     if entry.register in ("FAM", "VULG"):
         return None  # mots vulgaires exclus du paquet (plan v2)
     senses = [{"gloss_fr": g, "register": entry.register} for g in entry.glosses_fr[:2]]
@@ -93,7 +109,7 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         "senses": senses,
         "ipa": entry.ipa,
         "cefr": entry.cefr,
-        "forms": [],
+        "forms": ([{"form": inflected_form, "features": {"lemma": entry.lemma, "kind": "inflected"}}] if inflected_form else []),
         "freq": {"rank": rank, "zipf": None, "corpus": "projet-manuel"},
         "tier": tier_of(rank),
         "examples": examples,

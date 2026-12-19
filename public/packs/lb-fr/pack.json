@@ -3430,6 +3430,65 @@
    "status": "validated"
   },
   {
+   "id": "lb:lod:kand1",
+   "lang": "lb",
+   "lemma": "Kand",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "enfant",
+     "register": null
+    }
+   ],
+   "ipa": "kɑnt",
+   "cefr": "A1",
+   "forms": [
+    {
+     "form": "Kanner",
+     "features": {
+      "lemma": "Kand",
+      "kind": "inflected"
+     }
+    }
+   ],
+   "freq": {
+    "rank": 66,
+    "zipf": null,
+    "corpus": "projet-manuel"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "meng Schwëster erwaart hiert drëtt Kand",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "880620d9d5e3b4bcc524e5ca2832b7ed.ogg"
+    },
+    {
+     "text": "eis Noperen hu véier Kanner , zwee Jongen an zwee Meedercher",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "a3961445e7315f7a9c657fb1397e3237.ogg"
+    },
+    {
+     "text": "dee Knaschtert huet senger Sekretärin e Kand gemaach!",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "422f2157d4d7c6c92a3be7daaf568ffc.ogg"
+    }
+   ],
+   "audio": {
+    "file": "kand1.ogg",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "LOD",
+    "license": "CC0-1.0",
+    "url": "https://lod.lu"
+   },
+   "status": "validated"
+  },
+  {
    "id": "lb:lod:grousspapp1",
    "lang": "lb",
    "lemma": "Grousspapp",
@@ -9824,6 +9883,65 @@
    "status": "validated"
   },
   {
+   "id": "lb:lod:fritt1",
+   "lang": "lb",
+   "lemma": "Fritt",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "frite",
+     "register": null
+    }
+   ],
+   "ipa": "fʀit",
+   "cefr": "A1",
+   "forms": [
+    {
+     "form": "Fritten",
+     "features": {
+      "lemma": "Fritt",
+      "kind": "inflected"
+     }
+    }
+   ],
+   "freq": {
+    "rank": 194,
+    "zipf": null,
+    "corpus": "projet-manuel"
+   },
+   "tier": 2,
+   "examples": [
+    {
+     "text": "deng Dëschnopesch huet der grad eng Fritt vum Teller geklaut!",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "96331578089e14d1b1b803bc3ebb5b6f.ogg"
+    },
+    {
+     "text": "um Begriefnes gouf et Ham, Fritten an Zalot",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "eb6ef14a54be61f64a861f688963a0c1.ogg"
+    },
+    {
+     "text": "géi sich eis eng Mettwurscht, eng Kotlett an eng Fritt !",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "fritt1.ogg",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "LOD",
+    "license": "CC0-1.0",
+    "url": "https://lod.lu"
+   },
+   "status": "validated"
+  },
+  {
    "id": "lb:lod:wunneng1",
    "lang": "lb",
    "lemma": "Wunneng",
@@ -12118,6 +12236,69 @@
    "status": "validated"
   },
   {
+   "id": "lb:lod:su1",
+   "lang": "lb",
+   "lemma": "Su",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "argent",
+     "register": null
+    },
+    {
+     "gloss_fr": "pièce (de monnaie)",
+     "register": null
+    }
+   ],
+   "ipa": "zuː",
+   "cefr": "A2",
+   "forms": [
+    {
+     "form": "Suen",
+     "features": {
+      "lemma": "Su",
+      "kind": "inflected"
+     }
+    }
+   ],
+   "freq": {
+    "rank": 239,
+    "zipf": null,
+    "corpus": "projet-manuel"
+   },
+   "tier": 2,
+   "examples": [
+    {
+     "text": "d' Sue sinn net dat Wichtegst am Liewen",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "sinn ech dir nach Sue schëlleg?",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "1ccd2817b03c3311204ce816b4e748db.ogg"
+    },
+    {
+     "text": "et muss ee vill Suen hunn, fir sech esou en Haus kënnen ze leeschten",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "1acb365bd3cb298887cfa93b4e8dd4ad.ogg"
+    }
+   ],
+   "audio": {
+    "file": "su1.ogg",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "LOD",
+    "license": "CC0-1.0",
+    "url": "https://lod.lu"
+   },
+   "status": "validated"
+  },
+  {
    "id": "lb:lod:loun1",
    "lang": "lb",
    "lemma": "Loun",
@@ -12579,6 +12760,69 @@
    ],
    "audio": {
     "file": "fouss1.ogg",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "LOD",
+    "license": "CC0-1.0",
+    "url": "https://lod.lu"
+   },
+   "status": "validated"
+  },
+  {
+   "id": "lb:lod:a1",
+   "lang": "lb",
+   "lemma": "A",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "œil",
+     "register": null
+    },
+    {
+     "gloss_fr": "œil au beurre noir",
+     "register": null
+    }
+   ],
+   "ipa": "aː",
+   "cefr": "A1",
+   "forms": [
+    {
+     "form": "Aen",
+     "features": {
+      "lemma": "A",
+      "kind": "inflected"
+     }
+    }
+   ],
+   "freq": {
+    "rank": 249,
+    "zipf": null,
+    "corpus": "projet-manuel"
+   },
+   "tier": 2,
+   "examples": [
+    {
+     "text": "déi Blus passt gutt bei deng blo Aen",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "mir ass eng Méck an d' A geflunn",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "ech hunn hie riicht an d' Ae gekuckt",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "a1.ogg",
     "kind": "native"
    },
    "provenance": {
@@ -15086,6 +15330,69 @@
    ],
    "audio": {
     "file": "bam1.ogg",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "LOD",
+    "license": "CC0-1.0",
+    "url": "https://lod.lu"
+   },
+   "status": "validated"
+  },
+  {
+   "id": "lb:lod:blumm1",
+   "lang": "lb",
+   "lemma": "Blumm",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "fleur",
+     "register": null
+    },
+    {
+     "gloss_fr": "bouquet",
+     "register": null
+    }
+   ],
+   "ipa": "blum",
+   "cefr": "A2",
+   "forms": [
+    {
+     "form": "Blummen",
+     "features": {
+      "lemma": "Blumm",
+      "kind": "inflected"
+     }
+    }
+   ],
+   "freq": {
+    "rank": 297,
+    "zipf": null,
+    "corpus": "projet-manuel"
+   },
+   "tier": 2,
+   "examples": [
+    {
+     "text": "d' Kanner hunn eng wonnerschéi Blumm am Park gesinn",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "91013b30248af015e5c67fe9edce3d18.ogg"
+    },
+    {
+     "text": "eise Kolleeg schenkt senger Fra ëmmer e Bouquet Blumme fir de Gebuertsdag",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "7c347f7d07c4a70754aafe696f8e170d.ogg"
+    },
+    {
+     "text": "meng Cheffin versteet meeschtens net, wann een eppes duerch d' Blumm seet",
+     "fr": "",
+     "fr_status": "draft",
+     "audio": "4e387e19af874f17f93393bedf8da18f.ogg"
+    }
+   ],
+   "audio": {
+    "file": "blumm1.ogg",
     "kind": "native"
    },
    "provenance": {

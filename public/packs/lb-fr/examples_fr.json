@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "lang": "lb",
+ "status": "draft",
+ "examples_fr": {
+  "lb:lod:auer1": {
+   "wéi vill Auer ass et?": {
+    "fr": "Quelle heure est-il ?",
+    "status": "draft"
+   }
+  }
+ }
+}
