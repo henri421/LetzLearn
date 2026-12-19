@@ -305,21 +305,52 @@ button.link {
 }
 
 .widget-picker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  border: 1px dashed var(--border);
-  border-radius: 0.9rem;
-  padding: 0.75rem 1rem;
+  display: grid;
+  gap: 0.6rem;
   margin-top: 0.9rem;
-  font-size: 0.9rem;
 }
 
-.widget-toggle {
+.widget-row {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.8rem;
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  color: var(--ink);
   cursor: pointer;
+}
+
+.widget-row.selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.check-circle {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  border: 2px solid #c9c5ba;
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.check-circle.filled {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.check-mark {
+  color: #ffffff;
+  font-size: 0.85rem;
+  line-height: 1;
 }
 
 .stat-grid {

@@ -116,16 +116,22 @@ export default function Dashboard({ lang, onStartSession }: Props) {
 
       {editing && (
         <div className="widget-picker">
-          {WIDGETS.map((w) => (
-            <label key={w.id} className="widget-toggle">
-              <input
-                type="checkbox"
-                checked={visible.includes(w.id)}
-                onChange={() => void toggleWidget(w.id)}
-              />
-              {w.label}
-            </label>
-          ))}
+          {WIDGETS.map((w) => {
+            const on = visible.includes(w.id);
+            return (
+              <button
+                key={w.id}
+                className={on ? 'widget-row selected' : 'widget-row'}
+                onClick={() => void toggleWidget(w.id)}
+                aria-pressed={on}
+              >
+                <span className={on ? 'check-circle filled' : 'check-circle'}>
+                  {on && <span className="check-mark">✓</span>}
+                </span>
+                <span>{w.label}</span>
+              </button>
+            );
+          })}
         </div>
       )}
 
