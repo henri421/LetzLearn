@@ -1,19 +1,21 @@
 import { useState } from 'react';
 import Quiz from './Quiz';
 import Phrases from './Phrases';
+import Listening from './Listening';
 
 interface Props {
   lang: string;
   onExit: () => void;
 }
 
-type Sub = 'menu' | 'quiz' | 'phrases';
+type Sub = 'menu' | 'quiz' | 'phrases' | 'listening';
 
 export default function Practice({ lang, onExit }: Props) {
   const [sub, setSub] = useState<Sub>('menu');
 
   if (sub === 'quiz') return <Quiz lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'phrases') return <Phrases lang={lang} onExit={() => setSub('menu')} />;
+  if (sub === 'listening') return <Listening lang={lang} onExit={() => setSub('menu')} />;
 
   return (
     <section className="panel">
@@ -22,6 +24,10 @@ export default function Practice({ lang, onExit }: Props) {
         <button className="menu-card" onClick={() => setSub('quiz')}>
           <strong>Quiz vocabulaire</strong>
           <span>Devine le sens d'un mot (QCM)</span>
+        </button>
+        <button className="menu-card" onClick={() => setSub('listening')}>
+          <strong>Écoute</strong>
+          <span>Écoute l'audio et devine le sens</span>
         </button>
         <button className="menu-card" onClick={() => setSub('phrases')}>
           <strong>Exercices de phrases</strong>

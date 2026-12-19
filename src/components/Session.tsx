@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { audioUrl, loadPack } from '../engine/packLoader';
+import AudioButton from './AudioButton';
 import { buildSession, cardId, type SessionItem } from '../engine/session';
 import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
@@ -42,13 +43,6 @@ export default function Session({ lang, onExit }: Props) {
   }, [lang]);
 
   const item = items[index];
-
-  const playAudio = useCallback(() => {
-    if (pack && item) {
-      const url = audioUrl(pack, item.lexeme.audio?.file ?? null);
-      if (url) new Audio(url).play().catch(() => undefined);
-    }
-  }, [pack, item]);
 
   const submit = useCallback(() => {
     if (!pack || !item) return;
@@ -139,10 +133,8 @@ export default function Session({ lang, onExit }: Props) {
           </p>
         ) : null;
       })()}
-      {item.lexeme.audio?.file && (
-        <button className="audio-btn" onClick={playAudio} aria-label="Écouter">
-          🔊 Écouter
-        </button>
+      {item.lexeme.audio?.file && pack && (
+        <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} />
       )}
 
       {phase === 'answer' && (
