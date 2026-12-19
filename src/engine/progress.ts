@@ -36,7 +36,7 @@ export function levelRank(level: string): number {
   return i === -1 ? 99 : i;
 }
 
-function currentStreak(timestamps: number[]): number {
+export function currentStreak(timestamps: number[]): number {
   const daySet = new Set(timestamps.map((t) => new Date(t).toDateString()));
   if (daySet.size === 0) return 0;
   const dayMs = 86_400_000;

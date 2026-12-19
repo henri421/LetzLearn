@@ -126,6 +126,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       if (!data || typeof data !== 'object' || !Array.isArray(data.cards)) {
         throw new Error('Format non reconnu.');
       }
+      if (!window.confirm('Importer ce fichier ? Tes données actuelles seront remplacées.')) {
+        setMessage('Import annulé.');
+        return;
+      }
       await db.transaction('rw', db.cards, db.reviewLogs, db.practiceLogs, db.meta, async () => {
         await db.cards.clear();
         await db.reviewLogs.clear();
