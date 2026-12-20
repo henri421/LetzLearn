@@ -2,7 +2,7 @@
   --bg: #ffffff;
   --surface: #ffffff;
   --ink: #1c2420;
-  --muted: #7a8781;
+  --muted: #6b7771;
   --accent: #2f5d50;
   --accent-soft: #e8f0ed;
   --accent-ink: #ffffff;
@@ -320,6 +320,59 @@ button.link {
   align-items: center;
   gap: 0.4rem;
   cursor: pointer;
+}
+
+.week-recap {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 0.9rem 0.6rem;
+}
+
+.week-bars {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.5rem;
+  align-items: end;
+  height: 5.25rem;
+}
+
+.week-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  height: 100%;
+}
+
+.week-bar {
+  width: 100%;
+  border-radius: 0.4rem;
+  background: var(--accent);
+}
+
+.week-bar.empty {
+  background: #efede6;
+}
+
+.week-bar.today {
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+}
+
+.week-label {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: var(--muted);
+}
+
+.week-label.today {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.week-recap .info {
+  margin: 0.5rem 0 0;
 }
 
 .stat-grid {

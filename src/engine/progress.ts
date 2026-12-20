@@ -2,6 +2,12 @@ import type { Pack } from '../schema/pack';
 import { db } from '../db/database';
 import { isKnown, isMastered, type Card } from './fsrs';
 
+export interface WeekDayStats {
+  label: string;
+  minutes: number;
+  isToday: boolean;
+}
+
 export interface LangStats {
   due: number;
   total: number;
@@ -9,9 +15,40 @@ export interface LangStats {
   mastered: number;
   streakDays: number;
   weekMinutes: number;
+  weekByDay: WeekDayStats[];
   totalReviews: number;
   successRate: number | null;
   byTier: Record<number, { total: number; known: number; mastered: number }>;
+}
+
+const DAY_LABELS = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+const DAY_MS = 86_400_000;
+
+function calendarDay(date: Date): number {
+  return Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+}
+
+export function minutesByWeekday(
+  timestamps: { at: number; elapsedMs: number }[],
+  now: Date = new Date(),
+): WeekDayStats[] {
+  const monday = new Date(now);
+  monday.setHours(0, 0, 0, 0);
+  const offset = (monday.getDay() + 6) % 7;
+  monday.setDate(monday.getDate() - offset);
+  const mondayDay = calendarDay(monday);
+  const ms = new Array<number>(7).fill(0);
+
+  for (const t of timestamps) {
+    const idx = (calendarDay(new Date(t.at)) - mondayDay) / DAY_MS;
+    if (idx >= 0 && idx < 7) ms[idx] += t.elapsedMs;
+  }
+
+  return ms.map((value, i) => ({
+    label: DAY_LABELS[i],
+    minutes: Math.round(value / 60_000),
+    isToday: i === offset,
+  }));
 }
 
 export function currentStreak(timestamps: number[]): number {
@@ -33,7 +70,6 @@ export function currentStreak(timestamps: number[]): number {
 
 export async function computeStats(pack: Pack, lang: string): Promise<LangStats> {
   const now = Date.now();
-  const weekAgo = now - 7 * 86_400_000;
   const cards = await db.cards.where('lang').equals(lang).toArray();
   const reviewLogs = (await db.reviewLogs.toArray()).filter((r) => r.cardId.startsWith(`${lang}:`));
   const practiceLogs = await db.practiceLogs.where('lang').equals(lang).toArray();
@@ -65,9 +101,13 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
   }
 
   const langReviews = reviewLogs;
-  const weekMs =
-    reviewLogs.filter((r) => r.reviewedAt >= weekAgo).reduce((s, r) => s + r.elapsedMs, 0) +
-    practiceLogs.filter((p) => p.at >= weekAgo).reduce((s, p) => s + p.elapsedMs, 0);
+  const weekByDay = minutesByWeekday(
+    [
+      ...reviewLogs.map((r) => ({ at: r.reviewedAt, elapsedMs: r.elapsedMs })),
+      ...practiceLogs.map((p) => ({ at: p.at, elapsedMs: p.elapsedMs })),
+    ],
+    new Date(now),
+  );
   const totalPractice = practiceLogs.length;
   const successCount = practiceLogs.filter((p) => p.success).length;
 
@@ -77,7 +117,8 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
     known,
     mastered,
     streakDays: currentStreak(langReviews.map((r) => r.reviewedAt)),
-    weekMinutes: Math.round(weekMs / 60_000),
+    weekMinutes: weekByDay.reduce((total, day) => total + day.minutes, 0),
+    weekByDay,
     totalReviews: langReviews.length,
     successRate: totalPractice > 0 ? Math.round((successCount / totalPractice) * 100) : null,
     byTier,

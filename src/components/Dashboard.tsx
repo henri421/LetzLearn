@@ -170,6 +170,25 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         <span>{parcoursProgress ? `Unités terminées : ${parcoursProgress}` : 'Unités ordonnées, déblocage progressif'}</span>
       </button>
 
+      <h3 className="section-title">Cette semaine</h3>
+      <div className="week-recap" role="group" aria-label="Minutes de pratique par jour cette semaine">
+        <div className="week-bars">
+          {stats.weekByDay.map((day, i) => (
+            <div key={i} className="week-day">
+              <div
+                className={day.isToday ? 'week-bar today' : day.minutes === 0 ? 'week-bar empty' : 'week-bar'}
+                style={{ height: `${day.minutes === 0 ? 4 : Math.min(64, 10 + day.minutes * 3)}px` }}
+                role="img"
+                aria-label={`Jour ${i + 1} : ${day.minutes} min`}
+                title={`${day.minutes} min`}
+              />
+              <span className={day.isToday ? 'week-label today' : 'week-label'}>{day.label}</span>
+            </div>
+          ))}
+        </div>
+        <p className="info">{stats.weekMinutes} min cette semaine, série de {stats.streakDays} jours</p>
+      </div>
+
       {editing && (
         <div className="widget-picker">
           {WIDGETS.map((w) => (
