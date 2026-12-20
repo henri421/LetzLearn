@@ -265,6 +265,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       <div className="io-row">
         <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
       </div>
+      <p className="info">
+        Le palier 1 = les 100 mots les plus fréquents, avec leurs audios. Une fois téléchargé, ils
+        restent disponibles sans connexion Internet.
+      </p>
       {offlineProgress && <p className="info">{offlineProgress}</p>}
       <div className="io-row">
         <button onClick={() => void exportJson()}>Exporter mes données (JSON)</button>

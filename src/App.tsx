@@ -26,6 +26,7 @@ const TABS: { id: View; label: string }[] = [
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
+  const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [updateAvailable, setUpdateAvailable] = useState(false);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
 
@@ -78,6 +79,7 @@ export default function App() {
 
   async function selectLang(code: string) {
     setActiveLang(code);
+    setView('dashboard');
     await db.meta.put({ key: 'activeLang', value: code });
   }
 
@@ -85,6 +87,35 @@ export default function App() {
     <main className="app" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <header className="app-header">
         <h1>LetzLearn</h1>
+        <div className="lang-select">
+          <button
+            className="lang-btn"
+            onClick={() => setLangMenuOpen((o) => !o)}
+            aria-haspopup="listbox"
+            aria-expanded={langMenuOpen}
+          >
+            {activeLang ? (AVAILABLE_LANGS.find((l) => l.code === activeLang)?.name ?? activeLang) : 'Langue'}
+            <span aria-hidden="true"> ▾</span>
+          </button>
+          {langMenuOpen && (
+            <div className="lang-menu" role="listbox">
+              {AVAILABLE_LANGS.map((l) => (
+                <button
+                  key={l.code}
+                  role="option"
+                  aria-selected={activeLang === l.code}
+                  className={activeLang === l.code ? 'lang-menu-item active' : 'lang-menu-item'}
+                  onClick={() => {
+                    void selectLang(l.code);
+                    setLangMenuOpen(false);
+                  }}
+                >
+                  {l.name}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
         <button
           className="gear-btn"
           onClick={() => setView(view === 'options' ? 'dashboard' : 'options')}
@@ -96,17 +127,6 @@ export default function App() {
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
           </svg>
         </button>
-        <div className="lang-list">
-          {AVAILABLE_LANGS.map((l) => (
-            <button
-              key={l.code}
-              className={activeLang === l.code ? 'lang-chip active' : 'lang-chip'}
-              onClick={() => void selectLang(l.code)}
-            >
-              {l.name}
-            </button>
-          ))}
-        </div>
       </header>
 
       {!activeLang && <p className="tagline">Choisis une langue pour commencer.</p>}

@@ -7,6 +7,8 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 - [x] Max 4 onglets en bas (Accueil, Session, Thèmes, S'entraîner)
 - [x] Swipe horizontal entre onglets sur mobile (gauche = suivant, droite = précédent)
 - [x] Page Paramètres dédiée, accessible par un bouton engrenage en haut à droite
+- [x] Sélecteur de langue : un seul bouton (nom de la langue en cours) entre le titre et l'engrenage, volet déroulant au clic ; plus de choix de langue ailleurs
+- [x] Session : le clavier ne s'ouvre plus automatiquement à l'arrivée sur l'onglet
 - [x] Bouton « Commencer la session » en rectangle arrondi (plus de pilule)
 - [x] Rectangles arrondis partout, aucun ovale (badges CEFR en rectangle aussi)
 - [x] Thèmes : plus de rond à première lettre ; badge CEFR aligné à droite, centré verticalement

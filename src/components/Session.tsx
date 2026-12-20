@@ -204,7 +204,6 @@ export default function Session({ lang, onExit }: Props) {
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && input.trim() && submit()}
             placeholder="Ta réponse en luxembourgeois"
-            autoFocus
           />
           <button className="primary" onClick={submit} disabled={!input.trim()}>
             Vérifier
