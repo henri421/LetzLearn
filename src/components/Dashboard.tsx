@@ -25,6 +25,9 @@ const WIDGETS = [
 
 type WidgetId = (typeof WIDGETS)[number]['id'];
 
+// Libellés des paliers de fréquence (le palier N = les N premiers mots les plus fréquents).
+const TIER_LABELS: Record<number, number> = { 1: 100, 2: 250, 3: 500, 4: 1000 };
+
 export default function Dashboard({ lang, onStartSession, onOpenParcours }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
@@ -212,10 +215,12 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
           </div>
         ))}
 
+      <h3 className="section-title">Mots les plus fréquents</h3>
+      <p className="info">Par fréquence d'usage, pas par niveau CECR.</p>
       {Object.entries(stats.byTier).map(([tier, s]) => (
         <div key={tier} className="tier-row">
           <div className="tier-head">
-            <span>Palier {tier}</span>
+            <span>Top {TIER_LABELS[Number(tier)] ?? Number(tier) * 100} mots</span>
             <span>
               {s.known}/{s.total} connus
             </span>
