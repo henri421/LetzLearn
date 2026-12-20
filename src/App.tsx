@@ -11,6 +11,7 @@ import { dismissUpdate, fetchRemoteVersion, isNewerVersionAvailable } from './en
 const AVAILABLE_LANGS = [
   { code: 'lb', name: 'Lëtzebuergesch' },
   { code: 'en', name: 'English' },
+  { code: 'de', name: 'Deutsch' },
 ] as const;
 
 type View = 'dashboard' | 'session' | 'themes' | 'practice' | 'parcours' | 'options';

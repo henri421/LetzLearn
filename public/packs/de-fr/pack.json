@@ -1,0 +1,4047 @@
+{
+ "schema_version": 1,
+ "lang": "de",
+ "source_lang": "fr",
+ "name": "Deutsch",
+ "lexemes": [
+  {
+   "id": "de:wikt:hallo",
+   "lang": "de",
+   "lemma": "hallo",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "allô",
+     "register": null
+    },
+    {
+     "gloss_fr": "salut",
+     "register": null
+    }
+   ],
+   "ipa": "ˈhalo",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 1,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hallo.",
+     "fr": "Bonjour.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hallo?",
+     "fr": "Allô ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hallo!",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Lifebeginner-Hallo.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:danke",
+   "lang": "de",
+   "lemma": "danke",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "merci",
+     "register": null
+    }
+   ],
+   "ipa": "ˈdaŋkə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 2,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Danke.",
+     "fr": "Merci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Danke!",
+     "fr": "Merci !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "„Willkommen!“ „Danke.“",
+     "fr": "« Bienvenue ! » « Merci. »",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:bitte",
+   "lang": "de",
+   "lemma": "bitte",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "s’il vous plaît",
+     "register": null
+    },
+    {
+     "gloss_fr": "s’il te plaît",
+     "register": null
+    }
+   ],
+   "ipa": "ˈbɪtə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 3,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Bitte?",
+     "fr": "Comment ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Bitte...",
+     "fr": "Je vous en prie.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Bitte!",
+     "fr": "S'il te plaît !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-bitte.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:ja",
+   "lang": "de",
+   "lemma": "ja",
+   "pos": "PART",
+   "senses": [
+    {
+     "gloss_fr": "Oui",
+     "register": null
+    }
+   ],
+   "ipa": "jaː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 4,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ja?",
+     "fr": "Oui ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ja!",
+     "fr": "Entendu !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ja.",
+     "fr": "Oui.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-ja.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:nein",
+   "lang": "de",
+   "lemma": "nein",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "Non",
+     "register": null
+    }
+   ],
+   "ipa": "naɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 5,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nein?",
+     "fr": "N'est-ce pas ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nein!",
+     "fr": "Non !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nein.",
+     "fr": "Non.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-nein.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:entschuldigung",
+   "lang": "de",
+   "lemma": "entschuldigung",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "excuse",
+     "register": null
+    },
+    {
+     "gloss_fr": "pardon",
+     "register": null
+    }
+   ],
+   "ipa": "ɛntˈʃʊldɪɡʊŋ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 7,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Entschuldigung?",
+     "fr": "Pardon ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Entschuldigung.",
+     "fr": "Excuse-moi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Entschuldigung!",
+     "fr": "Pardon !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sorry",
+   "lang": "de",
+   "lemma": "sorry",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "désolé, pardon",
+     "register": null
+    }
+   ],
+   "ipa": "ˈzɔʁi",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 7,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Sorry, aber der Stundenplan meines Chefs ist voll.",
+     "fr": "Désolé, mais l'emploi du temps de mon chef est plein.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:der",
+   "lang": "de",
+   "lemma": "der",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "le",
+     "register": null
+    },
+    {
+     "gloss_fr": "la",
+     "register": null
+    }
+   ],
+   "ipa": "deːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 8,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Beantwortet das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Beantworte das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Tu das.",
+     "fr": "Fais-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:die",
+   "lang": "de",
+   "lemma": "die",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "la",
+     "register": null
+    },
+    {
+     "gloss_fr": "l’",
+     "register": null
+    }
+   ],
+   "ipa": "diː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 9,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Beantwortet das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Beantworte das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Tu das.",
+     "fr": "Fais-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:ein",
+   "lang": "de",
+   "lemma": "ein",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "un",
+     "register": null
+    }
+   ],
+   "ipa": "aɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 11,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Einen Apfel?",
+     "fr": "Tu veux une pomme ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Einen Moment!",
+     "fr": "Un moment !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Eine Minute!",
+     "fr": "Un moment !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:das",
+   "lang": "de",
+   "lemma": "das",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "le, la, ce, cela",
+     "register": null
+    }
+   ],
+   "ipa": "das",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 11,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Beantwortet das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Beantworte das!",
+     "fr": "Réponds à ceci.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Tu das.",
+     "fr": "Fais-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:eine",
+   "lang": "de",
+   "lemma": "eine",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "une",
+     "register": null
+    }
+   ],
+   "ipa": "ˈaɪ̯nə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 12,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Einen Apfel?",
+     "fr": "Tu veux une pomme ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Einen Moment!",
+     "fr": "Un moment !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Eine Minute!",
+     "fr": "Un moment !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:ich",
+   "lang": "de",
+   "lemma": "ich",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "je",
+     "register": null
+    },
+    {
+     "gloss_fr": "moi",
+     "register": null
+    }
+   ],
+   "ipa": "ɪç",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 13,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-ich.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:du",
+   "lang": "de",
+   "lemma": "du",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "tu",
+     "register": null
+    },
+    {
+     "gloss_fr": "toi",
+     "register": null
+    }
+   ],
+   "ipa": "duː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 14,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Uu12345xy-du.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:er",
+   "lang": "de",
+   "lemma": "er",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "il",
+     "register": null
+    },
+    {
+     "gloss_fr": "lui",
+     "register": null
+    }
+   ],
+   "ipa": "eːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 15,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-er.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sie",
+   "lang": "de",
+   "lemma": "sie",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "elle",
+     "register": null
+    },
+    {
+     "gloss_fr": "la",
+     "register": null
+    }
+   ],
+   "ipa": "ziː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 16,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-sie.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:es",
+   "lang": "de",
+   "lemma": "es",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "Pronom personnel de la troisième personne du singulier neutre au nominatif, pour faire référence à nom commun (personne, animal, objet, concept) grammaticalement neutre ou à une proposition : , , ,",
+     "register": null
+    },
+    {
+     "gloss_fr": "'Es' (File:De-Wo ist das Buch. Es liegt auf dem Tisch..ogg)",
+     "register": null
+    }
+   ],
+   "ipa": "ɛs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 17,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-es.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wir",
+   "lang": "de",
+   "lemma": "wir",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "nous",
+     "register": null
+    }
+   ],
+   "ipa": "viːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 18,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-wir.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:ihr",
+   "lang": "de",
+   "lemma": "ihr",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "vous",
+     "register": null
+    }
+   ],
+   "ipa": "iːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 19,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Uu12345xy-ihr.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:mich",
+   "lang": "de",
+   "lemma": "mich",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "me",
+     "register": null
+    }
+   ],
+   "ipa": "mɪç",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 21,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-mich.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:mir",
+   "lang": "de",
+   "lemma": "mir",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "me",
+     "register": null
+    },
+    {
+     "gloss_fr": "moi",
+     "register": null
+    }
+   ],
+   "ipa": "miːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 22,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-mir.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:mein",
+   "lang": "de",
+   "lemma": "mein",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "mon",
+     "register": null
+    }
+   ],
+   "ipa": "maɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 23,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Meins.",
+     "fr": "Preum's.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Meine Schuld.",
+     "fr": "Au temps pour moi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Mein Herzblättchen!",
+     "fr": "Chéri !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-mein.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:dein",
+   "lang": "de",
+   "lemma": "dein",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "ton",
+     "register": null
+    }
+   ],
+   "ipa": "daɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 24,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Wasch deine Hände!",
+     "fr": "Lave tes mains !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Funktioniert dein Kühlschrank?",
+     "fr": "Ton réfrigérateur marche ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Öffne deinen Mund!",
+     "fr": "Ouvre la bouche !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-dein.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sein",
+   "lang": "de",
+   "lemma": "sein",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "être",
+     "register": null
+    },
+    {
+     "gloss_fr": "avoir",
+     "register": null
+    }
+   ],
+   "ipa": "zaɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 25,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Seid realistisch!",
+     "fr": "Sois réaliste !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sei kreativ.",
+     "fr": "Soyez créatives !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sei diskret.",
+     "fr": "Sois discret !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:unser",
+   "lang": "de",
+   "lemma": "unser",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "notre",
+     "register": null
+    }
+   ],
+   "ipa": "ˈʊnzɐ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 27,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich!",
+     "fr": "Moi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Helfen Sie!",
+     "fr": "Au secours !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-unser.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:und",
+   "lang": "de",
+   "lemma": "und",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "et",
+     "register": null
+    }
+   ],
+   "ipa": "ʊnt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 28,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Und?",
+     "fr": "Et alors ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Und ihr?",
+     "fr": "Et vous ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Und Portugal?",
+     "fr": "Et le Portugal ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-und.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:aber",
+   "lang": "de",
+   "lemma": "aber",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "mais",
+     "register": null
+    },
+    {
+     "gloss_fr": "pourtant",
+     "register": null
+    }
+   ],
+   "ipa": "ˈaːbɐ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 29,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Kein Aber!",
+     "fr": "Il n'y a pas de mais !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Aber teilen!",
+     "fr": "Mais partagez donc !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Aber natürlich!",
+     "fr": "Bien sûr que oui.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-aber.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:oder",
+   "lang": "de",
+   "lemma": "oder",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "ou",
+     "register": null
+    },
+    {
+     "gloss_fr": "ou bien",
+     "register": null
+    }
+   ],
+   "ipa": "ˈoːdɐ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 30,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Oder?",
+     "fr": "N'est-ce pas ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Chic, oder?",
+     "fr": "Il est chic, non ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Komisch, oder?",
+     "fr": "Curieux, non ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:nicht",
+   "lang": "de",
+   "lemma": "nicht",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "ne … pas",
+     "register": null
+    },
+    {
+     "gloss_fr": "pas",
+     "register": null
+    }
+   ],
+   "ipa": "nɪçt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 31,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nicht.",
+     "fr": "Non.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nicht?",
+     "fr": "N'est-ce pas ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Weine nicht.",
+     "fr": "Ne pleure pas.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-nicht.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:weil",
+   "lang": "de",
+   "lemma": "weil",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "car",
+     "register": null
+    },
+    {
+     "gloss_fr": "parce que",
+     "register": null
+    }
+   ],
+   "ipa": "vaɪ̯l",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 33,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "\"Warum?\" \"Weil halt.\"",
+     "fr": "« Pourquoi ? » « Juste comme ça. »",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Warte eine Weile.",
+     "fr": "Attends un peu.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Eile mit Weile.",
+     "fr": "Hâte-toi lentement.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-weil.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wenn",
+   "lang": "de",
+   "lemma": "wenn",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "quand",
+     "register": null
+    },
+    {
+     "gloss_fr": "lorsque",
+     "register": null
+    }
+   ],
+   "ipa": "vɛn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 33,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Und wenn?",
+     "fr": "Et après ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wenn ich wüsste...",
+     "fr": "Si je savais...",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wenn du willst.",
+     "fr": "Si tu veux.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-wenn.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wie",
+   "lang": "de",
+   "lemma": "wie",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "comment",
+     "register": null
+    },
+    {
+     "gloss_fr": "comme",
+     "register": null
+    }
+   ],
+   "ipa": "viː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 35,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Wie?",
+     "fr": "Comment ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wie nervig!",
+     "fr": "C'est bien embêtant !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wie abscheulich!",
+     "fr": "Comme c'est abominable !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Uu12345xy-wie.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:dass",
+   "lang": "de",
+   "lemma": "dass",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "que",
+     "register": null
+    }
+   ],
+   "ipa": "das",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 35,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ich habe bemerkt, dass ...",
+     "fr": "J’ai remarqué que…",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nicht dass ich wüsste.",
+     "fr": "Pas autant que je sache.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Beweise, dass Tom existiert!",
+     "fr": "Prouve que Tom existe.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-dass.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:was",
+   "lang": "de",
+   "lemma": "was",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "qu’est-ce que",
+     "register": null
+    },
+    {
+     "gloss_fr": "quoi",
+     "register": null
+    }
+   ],
+   "ipa": "vas",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 36,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Was?!",
+     "fr": "Quoi ?!",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Was?",
+     "fr": "Quoi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Was sagst?",
+     "fr": "Vous dites ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Uu12345xy-was.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wer",
+   "lang": "de",
+   "lemma": "wer",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "qui",
+     "register": null
+    }
+   ],
+   "ipa": "veːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 37,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Wem?",
+     "fr": "À qui ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wen?",
+     "fr": "Qui ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wer?",
+     "fr": "Qui ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Djknusper-wer.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wo",
+   "lang": "de",
+   "lemma": "wo",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "où",
+     "register": null
+    }
+   ],
+   "ipa": "voː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 38,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Wo?",
+     "fr": "Où ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wo sonst?",
+     "fr": "Où d'autre ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Schön. Wo?",
+     "fr": "Bien. Où ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-CamelCaseNick-wo.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wann",
+   "lang": "de",
+   "lemma": "wann",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "quand",
+     "register": null
+    }
+   ],
+   "ipa": "van",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 39,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Wann?",
+     "fr": "Quand ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "„Wann?“ – „Niemals.“",
+     "fr": "« Lorsque ? » « Jamais. »",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Seit wann?",
+     "fr": "À partir de quand ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Uu12345xy-wann.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:warum",
+   "lang": "de",
+   "lemma": "warum",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "pourquoi",
+     "register": null
+    }
+   ],
+   "ipa": "vaˈʁʊm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 40,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Warum?",
+     "fr": "Pourquoi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "„Warum?“ — „Darum.“",
+     "fr": "« Pourquoi ? » « Juste comme ça. »",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "„Warum?“ – „Darum!“",
+     "fr": "« Pourquoi ? » « Parce que ! »",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-warum.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:haben",
+   "lang": "de",
+   "lemma": "haben",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "avoir",
+     "register": null
+    },
+    {
+     "gloss_fr": "contenir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈhaːbn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 42,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Habt Selbstvertrauen!",
+     "fr": "Ayez confiance en vous.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Habe Selbstvertrauen!",
+     "fr": "Ayez confiance en vous.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Habt Vertrauen!",
+     "fr": "Soyez confiants !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-haben.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:werden",
+   "lang": "de",
+   "lemma": "werden",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "devenir",
+     "register": null
+    },
+    {
+     "gloss_fr": "advenir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈveːɐ̯dn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 43,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Werd erwachsen!",
+     "fr": "Grandis !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Werde kraftvoll!",
+     "fr": "Sois puissant !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Werde erwachsen!",
+     "fr": "Il te faut grandir.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-werden.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:machen",
+   "lang": "de",
+   "lemma": "machen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "faire",
+     "register": null
+    },
+    {
+     "gloss_fr": "effectuer",
+     "register": null
+    }
+   ],
+   "ipa": "ˈmaxn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 44,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Mach!",
+     "fr": "Action !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Mach das.",
+     "fr": "Fais-le !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Macht Platz!",
+     "fr": "Faites de la place !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-machen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:gehen",
+   "lang": "de",
+   "lemma": "gehen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "aller",
+     "register": null
+    },
+    {
+     "gloss_fr": "partir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈɡeːən",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 45,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Geh.",
+     "fr": "Marche.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Geh!",
+     "fr": "Marche.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Geht zurück!",
+     "fr": "Retournez !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:kommen",
+   "lang": "de",
+   "lemma": "kommen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "venir",
+     "register": null
+    },
+    {
+     "gloss_fr": "arriver",
+     "register": null
+    }
+   ],
+   "ipa": "ˈkɔmən",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 46,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Kommt.",
+     "fr": "Viens.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Komm.",
+     "fr": "Viens.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Kommt!",
+     "fr": "Venez !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sagen",
+   "lang": "de",
+   "lemma": "sagen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "dire",
+     "register": null
+    },
+    {
+     "gloss_fr": "opposer",
+     "register": null
+    }
+   ],
+   "ipa": "ˈzaːɡn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 47,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Sag!",
+     "fr": "Raconte !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sag's!",
+     "fr": "Dites-le.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sag es!",
+     "fr": "Dites-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Djknusper-sagen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wissen",
+   "lang": "de",
+   "lemma": "wissen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "savoir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈvɪsn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 48,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Weiß nicht.",
+     "fr": "Je ne sais pas.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Gott weiß.",
+     "fr": "Dieu sait.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich weiß!",
+     "fr": "Je sais !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-wissen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sehen",
+   "lang": "de",
+   "lemma": "sehen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "suivre",
+     "register": null
+    },
+    {
+     "gloss_fr": "voir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈzeːən",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 49,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Seht!",
+     "fr": "Tiens !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sieh!",
+     "fr": "Vois !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sehen Sie?",
+     "fr": "Vous voyez ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-CamelCaseNick-sehen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:nehmen",
+   "lang": "de",
+   "lemma": "nehmen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "prendre",
+     "register": null
+    },
+    {
+     "gloss_fr": "emporter",
+     "register": null
+    }
+   ],
+   "ipa": "ˈneːmən",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 50,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nehmt!",
+     "fr": "Prenez !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nimm!",
+     "fr": "Prends !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nehmt.",
+     "fr": "Tenez.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-nehmen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:finden",
+   "lang": "de",
+   "lemma": "finden",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "trouver",
+     "register": null
+    }
+   ],
+   "ipa": "ˈfɪndn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 51,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Finde.",
+     "fr": "Trouve.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Finde ihn!",
+     "fr": "Trouve-le.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Findet ihn!",
+     "fr": "Trouvez-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-finden.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:geben",
+   "lang": "de",
+   "lemma": "geben",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "donner",
+     "register": null
+    },
+    {
+     "gloss_fr": "y avoir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈɡeːbn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 52,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Gib Patschhand!",
+     "fr": "Donne-moi ta petite main !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Gebt Beispiele!",
+     "fr": "Fournissez des exemples !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Gib Beispiele!",
+     "fr": "Fournissez des exemples !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-geben.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:brauchen",
+   "lang": "de",
+   "lemma": "brauchen",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "avoir besoin de",
+     "register": null
+    },
+    {
+     "gloss_fr": "nécessiter",
+     "register": null
+    }
+   ],
+   "ipa": "ˈbʁaʊ̯xn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 53,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Alle brauchen Geld.",
+     "fr": "Tout le monde a besoin d'argent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich brauchte Geld.",
+     "fr": "J'avais besoin d'argent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sie brauchen Hoffnung.",
+     "fr": "Il leur faut de l'espoir.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-brauchen.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:arbeiten",
+   "lang": "de",
+   "lemma": "arbeiten",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "travailler",
+     "register": null
+    }
+   ],
+   "ipa": "ˈaʁbaɪ̯tn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 54,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Arbeitet!",
+     "fr": "Travaille !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Arbeite!",
+     "fr": "Travaille !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Weiter arbeiten!",
+     "fr": "Continue à travailler !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-arbeiten.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:gut",
+   "lang": "de",
+   "lemma": "gut",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "bon",
+     "register": null
+    },
+    {
+     "gloss_fr": "bien",
+     "register": null
+    }
+   ],
+   "ipa": "ɡuːt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 55,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Gut.",
+     "fr": "Bien.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Gut!",
+     "fr": "D'accord !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Besser.",
+     "fr": "C'est mieux.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:neu",
+   "lang": "de",
+   "lemma": "neu",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "nouveau",
+     "register": null
+    },
+    {
+     "gloss_fr": "neuf",
+     "register": null
+    }
+   ],
+   "ipa": "nɔɪ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 56,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nichts Neues.",
+     "fr": "Rien de neuf.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Irgendwas Neues?",
+     "fr": "Quoi de neuf ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sind die neu?",
+     "fr": "Sont-ils nouveaux ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-neu.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:erst",
+   "lang": "de",
+   "lemma": "erst",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "avant",
+     "register": null
+    },
+    {
+     "gloss_fr": "d'abord",
+     "register": null
+    }
+   ],
+   "ipa": "eːɐ̯st",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 57,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Erster Schlag!",
+     "fr": "Premier coup !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Dein erstes Mal?",
+     "fr": "C'est la première fois ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ich bin Erste.",
+     "fr": "Je suis en premier.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-erst.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:groß",
+   "lang": "de",
+   "lemma": "groß",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "grand",
+     "register": null
+    },
+    {
+     "gloss_fr": "gros",
+     "register": null
+    }
+   ],
+   "ipa": "ɡʁoːs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 58,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Großen Dank!",
+     "fr": "Merci infiniment.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Großer Gott!",
+     "fr": "Mon Dieu !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wie groß?",
+     "fr": "Gros comment ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-groß.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:klein",
+   "lang": "de",
+   "lemma": "klein",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "petit",
+     "register": null
+    },
+    {
+     "gloss_fr": "un petit",
+     "register": null
+    }
+   ],
+   "ipa": "klaɪ̯n",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 59,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Kleiner Schelm!",
+     "fr": "Petit coquin !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ein kleines bisschen.",
+     "fr": "Un petit peu.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sie ist klein.",
+     "fr": "Elle est petite.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Ionenlaser-klein.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:nur",
+   "lang": "de",
+   "lemma": "nur",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "seulement",
+     "register": null
+    },
+    {
+     "gloss_fr": "ne … que",
+     "register": null
+    }
+   ],
+   "ipa": "nuːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 62,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nur Personal.",
+     "fr": "Personnel seulement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nur Mut!",
+     "fr": "Courage !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nur Geduld!",
+     "fr": "Sois patient !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-nur.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:auch",
+   "lang": "de",
+   "lemma": "auch",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "aussi",
+     "register": null
+    },
+    {
+     "gloss_fr": "itou",
+     "register": null
+    }
+   ],
+   "ipa": "aʊ̯x",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 63,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Mir auch.",
+     "fr": "À moi aussi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Du auch?",
+     "fr": "Toi aussi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Auch gut!",
+     "fr": "D'accord.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-auch.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:sehr",
+   "lang": "de",
+   "lemma": "sehr",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "très",
+     "register": null
+    },
+    {
+     "gloss_fr": "beaucoup",
+     "register": null
+    }
+   ],
+   "ipa": "zeːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 63,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Sehr!",
+     "fr": "Très !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sehr schön!",
+     "fr": "Jolie !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sehr gut.",
+     "fr": "Très bon.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-sehr.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:so",
+   "lang": "de",
+   "lemma": "so",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "ainsi que",
+     "register": null
+    },
+    {
+     "gloss_fr": "tellement",
+     "register": null
+    }
+   ],
+   "ipa": "zoː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 64,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "So lächerlich!",
+     "fr": "Tellement risible !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "So wunderschön!",
+     "fr": "Merveilleux !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Recht so!",
+     "fr": "Juste comme il faut !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Natschoba-so.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:jetzt",
+   "lang": "de",
+   "lemma": "jetzt",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "maintenant",
+     "register": null
+    },
+    {
+     "gloss_fr": "aujourd'hui",
+     "register": null
+    }
+   ],
+   "ipa": "jɛt͡st",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 65,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Jetzt!",
+     "fr": "Va !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Jetzt trink!",
+     "fr": "Maintenant, bois !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Spiel jetzt.",
+     "fr": "Joue maintenant.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:hier",
+   "lang": "de",
+   "lemma": "hier",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "ici",
+     "register": null
+    }
+   ],
+   "ipa": "hiːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 66,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hier!",
+     "fr": "Ici!",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hier?",
+     "fr": "Là ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Bleibt hier!",
+     "fr": "Restez là !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:dort",
+   "lang": "de",
+   "lemma": "dort",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "là",
+     "register": null
+    }
+   ],
+   "ipa": "dɔʁt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 67,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Dort drüben!",
+     "fr": "Là-bas !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Warte dort!",
+     "fr": "Attends là-bas !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wartet dort.",
+     "fr": "Attendez là-bas.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q188 (deu)-Djknusper-dort.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:zeit",
+   "lang": "de",
+   "lemma": "Zeit",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "temps",
+     "register": null
+    }
+   ],
+   "ipa": "t͡saɪ̯t",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 68,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Schöne Zeit!",
+     "fr": "Passe du bon temps !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Zeit aufzustehen!",
+     "fr": "C'est l'heure de se lever !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Zeit, aufzustehen.",
+     "fr": "Il est temps de se lever.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:jahr",
+   "lang": "de",
+   "lemma": "Jahr",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "an",
+     "register": null
+    },
+    {
+     "gloss_fr": "année",
+     "register": null
+    }
+   ],
+   "ipa": "jaːɐ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 69,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Jahre vergingen.",
+     "fr": "Des années ont passé.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Gutes neues Jahr!",
+     "fr": "Bonne année !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Noch viele Jahre!",
+     "fr": "Longue vie !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:leute",
+   "lang": "de",
+   "lemma": "Leute",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "personne",
+     "register": null
+    },
+    {
+     "gloss_fr": "gens",
+     "register": null
+    }
+   ],
+   "ipa": "ˈlɔɪ̯tə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 70,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Leute! Wartet!",
+     "fr": "Les gars ! Attendez !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Leute... ernsthaft?",
+     "fr": "Les mecs...franchement !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Danke, Leute!",
+     "fr": "Merci, les mecs !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:weg",
+   "lang": "de",
+   "lemma": "Weg",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "chemin",
+     "register": null
+    },
+    {
+     "gloss_fr": "route",
+     "register": null
+    }
+   ],
+   "ipa": "veːk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 71,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Weg!",
+     "fr": "Casse-toi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Geht weg!",
+     "fr": "Pars, s'il te plaît.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Finger weg!",
+     "fr": "Ne touche pas à ça !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:tag",
+   "lang": "de",
+   "lemma": "Tag",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "jour",
+     "register": null
+    },
+    {
+     "gloss_fr": "règle",
+     "register": null
+    }
+   ],
+   "ipa": "taːk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 72,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Tag!",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Schönen Tag.",
+     "fr": "Bonne journée.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Guten Tag.",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:mann",
+   "lang": "de",
+   "lemma": "Mann",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "homme",
+     "register": null
+    },
+    {
+     "gloss_fr": "mari",
+     "register": null
+    }
+   ],
+   "ipa": "man",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 73,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Typisch Mann!",
+     "fr": "C'est typiquement les mecs, ça !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Weinen Männer?",
+     "fr": "Les hommes pleurent-ils ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Männer sind Idioten.",
+     "fr": "Les hommes sont des idiots.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:frau",
+   "lang": "de",
+   "lemma": "Frau",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "femme",
+     "register": null
+    },
+    {
+     "gloss_fr": "hommesse",
+     "register": null
+    }
+   ],
+   "ipa": "fʁaʊ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 74,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Frauen zuerst.",
+     "fr": "Les femmes d'abord.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Frauen zuerst!",
+     "fr": "Les dames d'abord !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sie sind Frauen",
+     "fr": "Ce sont des femmes.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:kind",
+   "lang": "de",
+   "lemma": "Kind",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "enfant",
+     "register": null
+    },
+    {
+     "gloss_fr": "gosse",
+     "register": null
+    }
+   ],
+   "ipa": "kɪnt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 75,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Kostenlose Kinder!",
+     "fr": "Enfants gratuits !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Verschwindet, Kinder!",
+     "fr": "Dégagez, les gamins !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Armes Kind!",
+     "fr": "Pauvre enfant !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:leben",
+   "lang": "de",
+   "lemma": "Leben",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "vie",
+     "register": null
+    }
+   ],
+   "ipa": "ˈleːbn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 76,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Lebt!",
+     "fr": "Vivez.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Lebe!",
+     "fr": "Vis.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Lebt.",
+     "fr": "Vivez.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:welt",
+   "lang": "de",
+   "lemma": "Welt",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "monde",
+     "register": null
+    }
+   ],
+   "ipa": "vɛlt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 77,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hallo Welt.",
+     "fr": "Salut le monde.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hallo, Welt!",
+     "fr": "Bonjour la Terre !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Friede der Welt!",
+     "fr": "Paix dans le monde !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:haus",
+   "lang": "de",
+   "lemma": "Haus",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "maison",
+     "register": null
+    },
+    {
+     "gloss_fr": "chambre",
+     "register": null
+    }
+   ],
+   "ipa": "haʊ̯s",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 78,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Haus!",
+     "fr": "Maison !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Welches Haus?",
+     "fr": "Quelle maison ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ein Haus!",
+     "fr": "Une maison !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:wasser",
+   "lang": "de",
+   "lemma": "Wasser",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "onde",
+     "register": null
+    },
+    {
+     "gloss_fr": "eau",
+     "register": null
+    }
+   ],
+   "ipa": "ˈvasɐ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 79,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Trink Wasser!",
+     "fr": "Bois de l'eau !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Trink Wasser.",
+     "fr": "Bois de l'eau.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Wasser fließt.",
+     "fr": "L'eau coule.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:essen",
+   "lang": "de",
+   "lemma": "Essen",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "repas",
+     "register": null
+    },
+    {
+     "gloss_fr": "nourriture",
+     "register": null
+    }
+   ],
+   "ipa": "ˈɛsn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 80,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Essen!",
+     "fr": "À table !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Eßt zusammen!",
+     "fr": "Mangez ensemble.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Essen Sie!",
+     "fr": "Mangez !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "de:wikt:tisch",
+   "lang": "de",
+   "lemma": "Tisch",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "table",
+     "register": null
+    },
+    {
+     "gloss_fr": "tablée",
+     "register": null
+    }
+   ],
+   "ipa": "tɪʃ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 81,
+    "zipf": null,
+    "corpus": "wordfrequency-info-de"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Zu Tisch!",
+     "fr": "À table !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Der Tisch wackelt.",
+     "fr": "La table chancelle.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Decke den Tisch.",
+     "fr": "Mettez la table.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary (de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://de.wiktionary.org"
+   },
+   "status": "draft"
+  }
+ ],
+ "normalization": {
+  "lowercase": true,
+  "fold_diacritics": {
+   "ä": "a",
+   "ö": "o",
+   "ü": "u",
+   "ß": "ss"
+  },
+  "punctuation": " .,;:!?«»\"'()-",
+  "accepted_without_diacritics": true
+ }
+}

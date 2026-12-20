@@ -16,6 +16,13 @@ const en: Normalization = {
   accepted_without_diacritics: false,
 };
 
+const de: Normalization = {
+  lowercase: true,
+  fold_diacritics: { ä: 'a', ö: 'o', ü: 'u', ß: 'ss' },
+  punctuation: " .,;:!?«»\"'()-",
+  accepted_without_diacritics: true,
+};
+
 describe('normalizeInput', () => {
   it('replie casse, diacritiques et ponctuation', () => {
     expect(normalizeInput('  Wéi   geet et? ', lb)).toBe('wei geet et');
@@ -66,5 +73,22 @@ describe('normalisation anglais', () => {
 
   it("n'accepte pas de variante sans diacritiques (l'anglais n'en a pas)", () => {
     expect(isDiacriticFreeMatch('cafe', 'café', en)).toBe(false);
+  });
+});
+
+describe('normalisation allemand', () => {
+  it('replie ä/ö/ü et ß, ignore la ponctuation', () => {
+    expect(normalizeInput('  Grüße! ', de)).toBe('grusse');
+    expect(normalizeInput('schön', de)).toBe('schon');
+  });
+
+  it('accepte une saisie équivalente après normalisation', () => {
+    expect(answersMatch('Danke!', 'danke', de)).toBe(true);
+    expect(answersMatch('strasse', 'Straße', de)).toBe(true);
+  });
+
+  it('détecte une réponse correcte sans diacritiques (notée Hard)', () => {
+    expect(isDiacriticFreeMatch('schon', 'schön', de)).toBe(true);
+    expect(isDiacriticFreeMatch('danke', 'Danke', de)).toBe(false);
   });
 });
