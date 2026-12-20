@@ -16,7 +16,7 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 - [ ] Mode sombre (version ultérieure, après la version blanche)
 
 ## Contenu / niveaux
-- [x] 11 thèmes généraux avec sous-thèmes en accordéon (catégories Vie quotidienne / Travail)
+- [x] 19 thèmes-scénarios avec dialogues et phrases clés (Vie quotidienne, Travail, Déplacements, Santé, Voyage) — le quiz filtre par thème
 - [x] 16 unités de parcours avec badges CEFR, tableaux de conjugaison
 - [x] Parcours : aucune unité verrouillée (tout est ouvert, ordre indicatif + « Reprendre »)
 - [x] Options de révision UNIQUEMENT dans la page Paramètres (retirées du dashboard)

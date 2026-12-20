@@ -869,6 +869,653 @@
     "url": null
    },
    "status": "validated"
+  },
+  {
+   "id": "theme-restaurant",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Au restaurant",
+   "context": "Tu commandes un repas. On réserve et on commande avec « ech hätt gär ».",
+   "word_ids": [
+    "lb:lod:restaurant1",
+    "lb:lod:iessen3",
+    "lb:lod:drenken1",
+    "lb:lod:zielen1",
+    "lb:lod:bezuelen1",
+    "lb:lod:chef1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech hätt gär e Plat du jour.",
+     "fr": "Je voudrais le plat du jour."
+    },
+    {
+     "lb": "Kënnt Dir eis d'Rechnung bréngen?",
+     "fr": "Pouvez-vous nous apporter l'addition ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-restaurant-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Owend! Hutt Dir reservéiert?",
+      "text_fr": "Bonsoir ! Avez-vous réservé ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n1",
+      "speaker": "B",
+      "text_lb": "Jo, op den Numm Muller.",
+      "text_fr": "Oui, au nom de Muller.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n2",
+      "speaker": "A",
+      "text_lb": "Ech hätt gär e Plat du jour.",
+      "text_fr": "Je voudrais le plat du jour.",
+      "choices": [
+       {
+        "text_lb": "Ech hätt gär eng Zopp.",
+        "text_fr": "Je voudrais une soupe."
+       },
+       {
+        "text_lb": "Ech hätt gär e Steak.",
+        "text_fr": "Je voudrais un steak."
+       }
+      ]
+     },
+     {
+      "id": "theme-restaurant-n3",
+      "speaker": "A",
+      "text_lb": "Wat wëllt dir drénken?",
+      "text_fr": "Que voulez-vous boire ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n4",
+      "speaker": "B",
+      "text_lb": "E Glas Waasser, wann ech gelift.",
+      "text_fr": "Un verre d'eau, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n5",
+      "speaker": "B",
+      "text_lb": "Kënnt Dir eis d'Rechnung bréngen?",
+      "text_fr": "Pouvez-vous nous apporter l'addition ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n6",
+      "speaker": "A",
+      "text_lb": "Natierlech. Dat mécht 38 Euro.",
+      "text_fr": "Bien sûr. Cela fait 38 euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n7",
+      "speaker": "B",
+      "text_lb": "Merci. Schéinen Owend nach!",
+      "text_fr": "Merci. Bonne soirée !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-gare",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Déplacements",
+   "title": "À la gare",
+   "context": "Tu demandes un billet. Attention aux horaires.",
+   "word_ids": [
+    "lb:lod:gare1",
+    "lb:lod:zuch1",
+    "lb:lod:bus1",
+    "lb:lod:ticket1",
+    "lb:lod:zait1",
+    "lb:lod:kommen1",
+    "lb:lod:goen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéini fiert den nächsten Zuch op Paräis?",
+     "fr": "À quelle heure part le prochain train pour Paris ?"
+    },
+    {
+     "lb": "Vum wéi eng Gleis fiert den Zuch?",
+     "fr": "De quel quai part le train ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-gare-n0",
+      "speaker": "A",
+      "text_lb": "Moien, ech hätt gär een Ticket fir op Paräis.",
+      "text_fr": "Bonjour, je voudrais un billet pour Paris.",
+      "choices": null
+     },
+     {
+      "id": "theme-gare-n1",
+      "speaker": "B",
+      "text_lb": "Fir haut oder fir muer?",
+      "text_fr": "Pour aujourd'hui ou pour demain ?",
+      "choices": null
+     },
+     {
+      "id": "theme-gare-n2",
+      "speaker": "A",
+      "text_lb": "Fir muer de Moien, wann ech gelift.",
+      "text_fr": "Pour demain matin, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "Fir haut den Owend.",
+        "text_fr": "Pour ce soir."
+       },
+       {
+        "text_lb": "Aller-retour, wann ech gelift.",
+        "text_fr": "Aller-retour, s'il vous plaît."
+       }
+      ]
+     },
+     {
+      "id": "theme-gare-n3",
+      "speaker": "B",
+      "text_lb": "De Zuch fiert muer ëm aacht Auer. Vum Gleis zwee.",
+      "text_fr": "Le train part demain à huit heures. Voie deux.",
+      "choices": null
+     },
+     {
+      "id": "theme-gare-n4",
+      "speaker": "A",
+      "text_lb": "Wéi vill kascht den Ticket?",
+      "text_fr": "Combien coûte le billet ?",
+      "choices": null
+     },
+     {
+      "id": "theme-gare-n5",
+      "speaker": "B",
+      "text_lb": "Véieranzwee bale Euro.",
+      "text_fr": "Quarante-quatre euros.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-dokter",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Santé",
+   "title": "Chez le médecin",
+   "context": "Tu décris tes symptômes. Registre neutre et poli.",
+   "word_ids": [
+    "lb:lod:dokter1",
+    "lb:lod:krank1",
+    "lb:lod:schlofen1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:hunn1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech fille mech krank.",
+     "fr": "Je me sens malade."
+    },
+    {
+     "lb": "Wou spätestens et?",
+     "fr": "Où est-ce que ça fait mal ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-dokter-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, wat ass lass?",
+      "text_fr": "Bonjour, qu'est-ce qui ne va pas ?",
+      "choices": null
+     },
+     {
+      "id": "theme-dokter-n1",
+      "speaker": "B",
+      "text_lb": "Ech fille mech krank. Ech hunn de Kappwéi.",
+      "text_fr": "Je me sens malade. J'ai mal à la tête.",
+      "choices": null
+     },
+     {
+      "id": "theme-dokter-n2",
+      "speaker": "A",
+      "text_lb": "Hutt dir gutt geschlof?",
+      "text_fr": "Avez-vous bien dormi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-dokter-n3",
+      "speaker": "B",
+      "text_lb": "Nee, déi ganz Nuecht net.",
+      "text_fr": "Non, pas de toute la nuit.",
+      "choices": null
+     },
+     {
+      "id": "theme-dokter-n4",
+      "speaker": "A",
+      "text_lb": "Ech schreiwen Iech e Rezept.",
+      "text_fr": "Je vous fais une ordonnance.",
+      "choices": null
+     },
+     {
+      "id": "theme-dokter-n5",
+      "speaker": "B",
+      "text_lb": "Villmools Merci, Dokter.",
+      "text_fr": "Merci beaucoup, docteur.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-banque",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Vie quotidienne",
+   "title": "À la banque",
+   "context": "Tu ouvres un compte ou retires de l'argent. Formules polies en « wann ech gelift ».",
+   "word_ids": [
+    "lb:lod:bank1",
+    "lb:lod:zielen1",
+    "lb:lod:bezuelen1",
+    "lb:lod:sinn1",
+    "lb:lod:kommen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech wëll gär Sue op mäi Konto andezahlen.",
+     "fr": "Je voudrais verser de l'argent sur mon compte."
+    },
+    {
+     "lb": "Wéi vill Suen kann ech hei ofhiewen?",
+     "fr": "Combien puis-je retirer ici ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-banque-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, wéi kann ech Iech hëllefen?",
+      "text_fr": "Bonjour, que puis-je faire pour vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-banque-n1",
+      "speaker": "B",
+      "text_lb": "Ech wëll gär Sue op mäi Konto andezahlen.",
+      "text_fr": "Je voudrais verser de l'argent sur mon compte.",
+      "choices": null
+     },
+     {
+      "id": "theme-banque-n2",
+      "speaker": "A",
+      "text_lb": "Ganz gär. Wéi vill Suen?",
+      "text_fr": "Volontiers. Combien d'argent ?",
+      "choices": null
+     },
+     {
+      "id": "theme-banque-n3",
+      "speaker": "B",
+      "text_lb": "Honnert Euro, wann ech gelift.",
+      "text_fr": "Cent euros, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-banque-n4",
+      "speaker": "A",
+      "text_lb": "Ass an d'Rei. Next, wann ech gelift.",
+      "text_fr": "C'est fait. Suivant, s'il vous plaît.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-telefon",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Un appel téléphonique",
+   "context": "Tu téléphones à quelqu'un. Phrases courtes et claires.",
+   "word_ids": [
+    "lb:lod:telefon1",
+    "lb:lod:sinn1",
+    "lb:lod:kommen1",
+    "lb:lod:soen1",
+    "lb:lod:goen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Kanns de nach eng Kéier soen?",
+     "fr": "Tu peux répéter ?"
+    },
+    {
+     "lb": "Ech ruffen dech muer erëm un.",
+     "fr": "Je t'appelle demain."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-telefon-n0",
+      "speaker": "A",
+      "text_lb": "Moien, hei ass de Marc.",
+      "text_fr": "Bonjour, c'est Marc.",
+      "choices": null
+     },
+     {
+      "id": "theme-telefon-n1",
+      "speaker": "B",
+      "text_lb": "Moien Marc! Wéi geet et?",
+      "text_fr": "Salut Marc ! Comment ça va ?",
+      "choices": null
+     },
+     {
+      "id": "theme-telefon-n2",
+      "speaker": "A",
+      "text_lb": "Gutt. Ech ruffen dech un, fir eist Meeting ze plangen.",
+      "text_fr": "Bien. Je t'appelle pour planifier notre réunion.",
+      "choices": [
+       {
+        "text_lb": "Ech ruffen dech muer erëm un.",
+        "text_fr": "Je te rappelle demain."
+       },
+       {
+        "text_lb": "Kanns de muer de Moien?",
+        "text_fr": "Tu es libre demain matin ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-telefon-n3",
+      "speaker": "B",
+      "text_lb": "Jo, de muer passt.",
+      "text_fr": "Oui, demain ça va.",
+      "choices": null
+     },
+     {
+      "id": "theme-telefon-n4",
+      "speaker": "A",
+      "text_lb": "Parfait. Bis muer!",
+      "text_fr": "Parfait. À demain !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-wieder",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Parler de la météo",
+   "context": "Tu parles du temps qu'il fait. Tournures impersonnelles.",
+   "word_ids": [
+    "lb:lod:wieder1",
+    "lb:lod:schlofen1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéi ass d'Wieder haut?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "lb": "Muer soll et méi schaarf ginn.",
+     "fr": "Demain il devrait faire plus mauvais."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-wieder-n0",
+      "speaker": "A",
+      "text_lb": "Wéi ass d'Wieder haut?",
+      "text_fr": "Quel temps fait-il aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-wieder-n1",
+      "speaker": "B",
+      "text_lb": "Et schéngt d'Sonn.",
+      "text_fr": "Le soleil brille.",
+      "choices": [
+       {
+        "text_lb": "Et reent an et ass kill.",
+        "text_fr": "Il pleut et il fait froid."
+       },
+       {
+        "text_lb": "Et ass bedeckt.",
+        "text_fr": "C'est couvert."
+       }
+      ]
+     },
+     {
+      "id": "theme-wieder-n2",
+      "speaker": "A",
+      "text_lb": "Muer soll et méi schaarf ginn.",
+      "text_fr": "Demain il devrait faire plus mauvais.",
+      "choices": null
+     },
+     {
+      "id": "theme-wieder-n3",
+      "speaker": "B",
+      "text_lb": "Da bleiwen ech léiwer doheem!",
+      "text_fr": "Alors je préfère rester à la maison !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-hotel",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Voyage",
+   "title": "Réserver une chambre d'hôtel",
+   "context": "Tu réserves une chambre. On confirme les détails.",
+   "word_ids": [
+    "lb:lod:hotel1",
+    "lb:lod:schlofen1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech hätt gär en Zëmmер fir zwou Nuechten.",
+     "fr": "Je voudrais une chambre pour deux nuits."
+    },
+    {
+     "lb": "Ass d'Fr-ist ës mat abegraff?",
+     "fr": "Le petit-déjeuner est-il inclus ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-hotel-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Owend, wëllkomm. Wat kann ech fir Iech maachen?",
+      "text_fr": "Bonsoir, bienvenue. Que puis-je faire pour vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n1",
+      "speaker": "B",
+      "text_lb": "Ech hätt gär en Zëmmer fir zwou Nuechten.",
+      "text_fr": "Je voudrais une chambre pour deux nuits.",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n2",
+      "speaker": "A",
+      "text_lb": "Fir wéi vill Persounen?",
+      "text_fr": "Pour combien de personnes ?",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n3",
+      "speaker": "B",
+      "text_lb": "Fir zwou Persounen, wann ech gelift.",
+      "text_fr": "Pour deux personnes, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "Fir eng Persoun.",
+        "text_fr": "Pour une personne."
+       },
+       {
+        "text_lb": "Fir dräi Persounen.",
+        "text_fr": "Pour trois personnes."
+       }
+      ]
+     },
+     {
+      "id": "theme-hotel-n4",
+      "speaker": "A",
+      "text_lb": "Ass alles an d'Rei. Äre Schlëssel, wann ech gelift.",
+      "text_fr": "C'est en ordre. Votre clé, s'il vous plaît.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-travail",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Travail",
+   "title": "Une journée au bureau",
+   "context": "Tu parles de ton travail avec un collègue. Vocabulaire professionnel de base.",
+   "word_ids": [
+    "lb:lod:chef1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:kommen1",
+    "lb:lod:goen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéini fänkt deng Aarbecht un?",
+     "fr": "À quelle heure commence ton travail ?"
+    },
+    {
+     "lb": "Ech hunn haut vill ze dinn.",
+     "fr": "J'ai beaucoup à faire aujourd'hui."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-travail-n0",
+      "speaker": "A",
+      "text_lb": "Moien! Wéi ass d'Aarbecht?",
+      "text_fr": "Salut ! Comment est le travail ?",
+      "choices": null
+     },
+     {
+      "id": "theme-travail-n1",
+      "speaker": "B",
+      "text_lb": "Ech hunn haut vill ze dinn.",
+      "text_fr": "J'ai beaucoup à faire aujourd'hui.",
+      "choices": null
+     },
+     {
+      "id": "theme-travail-n2",
+      "speaker": "A",
+      "text_lb": "Wéini fänkt deng Aarbecht un?",
+      "text_fr": "À quelle heure commence ton travail ?",
+      "choices": [
+       {
+        "text_lb": "Meng fänkt um aacht Auer un.",
+        "text_fr": "La mienne commence à huit heures."
+       },
+       {
+        "text_lb": "Ech schaffe bis sechs Auer.",
+        "text_fr": "Je travaille jusqu'à six heures."
+       }
+      ]
+     },
+     {
+      "id": "theme-travail-n3",
+      "speaker": "B",
+      "text_lb": "De Chef ass och komm.",
+      "text_fr": "Le chef est arrivé aussi.",
+      "choices": null
+     },
+     {
+      "id": "theme-travail-n4",
+      "speaker": "A",
+      "text_lb": "Gutt, da gi mer lass!",
+      "text_fr": "Bon, alors on y va !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
   }
  ]
 }
