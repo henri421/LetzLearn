@@ -181,6 +181,49 @@ UNITS = [
         "subtitle": "Bureau, réunion, rendez-vous, congé",
         "theme_category": "Travail",
     },
+    {
+        "id": "u14-pronoms",
+        "kind": "lesson",
+        "title": "Pronoms personnels",
+        "subtitle": "ech, du, hien, si, hatt, mir, dir, si",
+        "points": [
+            "hatt = neutre (d'Meedchen, grammaticalement neutre), sans équivalent français direct.",
+            "Le vouvoiement se fait avec dir, comme le pluriel (à la manière de l'allemand).",
+        ],
+        "table": {
+            "headers": ["", "pronom sujet"],
+            "rows": [
+                ["ech", "je"],
+                ["du", "tu"],
+                ["hien", "il"],
+                ["si", "elle / ils"],
+                ["hatt", "il/elle (neutre)"],
+                ["mir", "nous"],
+                ["dir", "vous"],
+            ],
+        },
+    },
+    {
+        "id": "u15-perfekt",
+        "kind": "lesson",
+        "title": "Le passé composé (Perfekt)",
+        "subtitle": "Le temps du passé parlé",
+        "points": [
+            "Auxiliaire sinn ou hunn au présent + participe passé en fin de phrase.",
+            "Ech si mam Bus komm (venir). Ech hunn e Buch kaaft (kafen).",
+            "Attention :hun + participe, sinn + participe selon le verbe (mouvement/état -> sinn).",
+        ],
+    },
+    {
+        "id": "u16-negation",
+        "kind": "lesson",
+        "title": "La négation",
+        "subtitle": "net, keen, keng",
+        "points": [
+            "net = ne … pas, placé après le verbe : Ech verstinn net.",
+            "Pour nier un nom : keen (masc.), keng (fém.), keen (neutre) : Ech hunn keng Zäit.",
+        ],
+    },
 ]
 
 
