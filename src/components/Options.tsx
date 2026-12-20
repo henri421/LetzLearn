@@ -15,6 +15,7 @@ export default function Options({ lang }: Props) {
   const [settings, setSettings] = useState<SessionSettings | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [offlineProgress, setOfflineProgress] = useState<string | null>(null);
+  const [downloading, setDownloading] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -32,26 +33,41 @@ export default function Options({ lang }: Props) {
   }
 
   async function downloadOffline() {
-    if (!pack || !('caches' in window)) return;
+    if (!pack || !('caches' in window) || downloading) return;
+    setDownloading(true);
     setOfflineProgress('Préparation…');
-    const urls = new Set<string>();
-    for (const l of pack.lexemes.filter((l) => l.tier === 1)) {
-      const base = `${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/`;
-      if (l.audio?.file) urls.add(base + l.audio.file);
-      for (const ex of l.examples) if (ex.audio) urls.add(base + ex.audio);
-    }
-    const cache = await caches.open('letzlearn-audio');
-    const list = [...urls];
-    let done = 0;
-    for (const u of list) {
-      const hit = await cache.match(u);
-      if (!hit) {
-        await fetch(u).then((r) => cache.put(u, r)).catch(() => undefined);
+    try {
+      const urls = new Set<string>();
+      for (const l of pack.lexemes.filter((l) => l.tier === 1)) {
+        const base = `${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/`;
+        if (l.audio?.file) urls.add(base + l.audio.file);
+        for (const ex of l.examples) if (ex.audio) urls.add(base + ex.audio);
       }
-      done += 1;
-      if (done % 25 === 0) setOfflineProgress(`${done}/${list.length} audios`);
+      const cache = await caches.open('letzlearn-audio');
+      const list = [...urls];
+      let done = 0;
+      let errors = 0;
+      for (const u of list) {
+        const hit = await cache.match(u);
+        if (!hit) {
+          const ok = await fetch(u)
+            .then((r) => (r.ok ? cache.put(u, r).then(() => true) : Promise.resolve(false)))
+            .catch(() => false);
+          if (!ok) errors += 1;
+        }
+        done += 1;
+        setOfflineProgress(`${done}/${list.length} audios téléchargés`);
+      }
+      setOfflineProgress(
+        errors === 0
+          ? `✓ Terminé — ${done}/${list.length} audios en cache, le palier 1 est disponible hors ligne.`
+          : `✓ Terminé — ${done}/${list.length} audios en cache (${errors} échec(s)), le palier 1 est disponible hors ligne.`,
+      );
+    } catch (e) {
+      setOfflineProgress(`Téléchargement interrompu : ${e instanceof Error ? e.message : String(e)}`);
+    } finally {
+      setDownloading(false);
     }
-    setOfflineProgress(`${done}/${list.length} audios en cache — palier 1 hors ligne ✓`);
   }
 
   async function exportJson() {
@@ -151,7 +167,9 @@ export default function Options({ lang }: Props) {
 
       <h3 className="section-title">Hors ligne</h3>
       <div className="io-row">
-        <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
+        <button onClick={() => void downloadOffline()} disabled={downloading}>
+          {downloading ? 'Téléchargement en cours…' : 'Télécharger le palier 1 hors ligne'}
+        </button>
       </div>
       {offlineProgress && <p className="info">{offlineProgress}</p>}
 
