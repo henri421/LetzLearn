@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { computeStats, type LangStats } from '../engine/progress';
@@ -18,7 +18,6 @@ interface ParcoursSummary {
   resumable: boolean;
 }
 
-const EXPORT_MAX_BYTES = 5 * 1024 * 1024;
 
 const WIDGETS = [
   { id: 'due', label: 'Cartes dues', value: (s: LangStats) => String(s.due) },
@@ -42,7 +41,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
-  const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     setParcoursSummary(null);
@@ -100,77 +98,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
     const next = visible.includes(id) ? visible.filter((w) => w !== id) : [...visible, id];
     setVisible(next);
     await db.meta.put({ key: `dashboard:widgets:${lang}`, value: next });
-  }
-
-  const [offlineProgress, setOfflineProgress] = useState<string | null>(null);
-
-  // M1 : précharger tous les audios du palier 1 dans le cache (usage hors ligne).
-  async function downloadOffline() {
-    if (!pack || !('caches' in window)) return;
-    setOfflineProgress('Préparation…');
-    const urls = new Set<string>();
-    for (const l of pack.lexemes.filter((l) => l.tier === 1)) {
-      if (l.audio?.file) urls.add(`${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${l.audio.file}`);
-      for (const ex of l.examples) if (ex.audio) urls.add(`${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${ex.audio}`);
-    }
-    const cache = await caches.open('letzlearn-audio');
-    const list = [...urls];
-    let done = 0;
-    for (const u of list) {
-      const hit = await cache.match(u);
-      if (!hit) {
-        await fetch(u).then((r) => cache.put(u, r)).catch(() => undefined);
-      }
-      done += 1;
-      if (done % 25 === 0) setOfflineProgress(`${done}/${list.length} audios`);
-    }
-    setOfflineProgress(`${done}/${list.length} audios en cache — palier 1 hors ligne ✓`);
-  }
-
-  async function exportJson() {
-    const data = {
-      exportedAt: new Date().toISOString(),
-      cards: await db.cards.toArray(),
-      reviewLogs: await db.reviewLogs.toArray(),
-      practiceLogs: await db.practiceLogs.toArray(),
-      meta: await db.meta.toArray(),
-    };
-    const blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `letzlearn-export-${lang}-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    setMessage('Export JSON téléchargé.');
-  }
-
-  async function importJson(file: File) {
-    try {
-      if (file.size > EXPORT_MAX_BYTES) throw new Error('Fichier trop volumineux (max 5 Mo).');
-      const data = JSON.parse(await file.text()) as Record<string, unknown>;
-      if (!data || typeof data !== 'object' || !Array.isArray(data.cards)) {
-        throw new Error('Format non reconnu.');
-      }
-      if (!window.confirm('Importer ce fichier ? Tes données actuelles seront remplacées.')) {
-        setMessage('Import annulé.');
-        return;
-      }
-      await db.transaction('rw', db.cards, db.reviewLogs, db.practiceLogs, db.meta, async () => {
-        await db.cards.clear();
-        await db.reviewLogs.clear();
-        await db.practiceLogs.clear();
-        await db.meta.clear();
-        await db.cards.bulkPut(data.cards as never[]);
-        await db.reviewLogs.bulkPut((data.reviewLogs as never[]) ?? []);
-        await db.practiceLogs.bulkPut((data.practiceLogs as never[]) ?? []);
-        await db.meta.bulkPut((data.meta as never[]) ?? []);
-      });
-      setMessage('Import réussi.');
-      if (pack) setStats(await computeStats(pack, lang));
-    } catch (e) {
-      setMessage(e instanceof Error ? `Import refusé : ${e.message}` : 'Import refusé.');
-    }
   }
 
   if (!pack || !stats) return <p>Chargement du tableau de bord…</p>;
@@ -264,26 +191,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
 
       <div className="io-row">
         <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
-      </div>
-      <p className="info">
-        Le palier 1 = les 100 mots les plus fréquents, avec leurs audios. Une fois téléchargé, ils
-        restent disponibles sans connexion Internet.
-      </p>
-      {offlineProgress && <p className="info">{offlineProgress}</p>}
-      <div className="io-row">
-        <button onClick={() => void exportJson()}>Exporter mes données (JSON)</button>
-        <button onClick={() => fileRef.current?.click()}>Importer un JSON</button>
-        <input
-          ref={fileRef}
-          type="file"
-          accept="application/json"
-          hidden
-          onChange={(e) => {
-            const f = e.target.files?.[0];
-            if (f) void importJson(f);
-            e.target.value = '';
-          }}
-        />
       </div>
       {message && <p className="info">{message}</p>}
     </section>
