@@ -6,13 +6,15 @@ import ListeningPhrases from './ListeningPhrases';
 import Pronunciation from './Pronunciation';
 import Conjugation from './Conjugation';
 import GrammarQuiz from './GrammarQuiz';
+import Reading from './Reading';
+import Writing from './Writing';
 
 interface Props {
   lang: string;
   onExit: () => void;
 }
 
-type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pronunciation' | 'conjugation' | 'grammar';
+type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pronunciation' | 'conjugation' | 'grammar' | 'reading' | 'writing';
 
 export default function Practice({ lang, onExit }: Props) {
   const [sub, setSub] = useState<Sub>('menu');
@@ -24,6 +26,8 @@ export default function Practice({ lang, onExit }: Props) {
   if (sub === 'pronunciation') return <Pronunciation lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'conjugation') return <Conjugation lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'grammar') return <GrammarQuiz lang={lang} onExit={() => setSub('menu')} />;
+  if (sub === 'reading') return <Reading lang={lang} onExit={() => setSub('menu')} />;
+  if (sub === 'writing') return <Writing lang={lang} onExit={() => setSub('menu')} />;
 
   return (
     <section className="panel">
@@ -52,6 +56,14 @@ export default function Practice({ lang, onExit }: Props) {
         <button className="menu-card" onClick={() => setSub('grammar')}>
           <strong>Quiz de grammaire</strong>
           <span>QCM tirées des unités du parcours (A1-C2)</span>
+        </button>
+        <button className="menu-card" onClick={() => setSub('reading')}>
+          <strong>Lire</strong>
+          <span>Lis un texte court (A1-C1) et réponds aux questions</span>
+        </button>
+        <button className="menu-card" onClick={() => setSub('writing')}>
+          <strong>Écrire</strong>
+          <span>Rédige des textes libres notés A1-C1 (enregistrés dans les stats)</span>
         </button>
         <button className="menu-card" onClick={() => setSub('phrases')}>
           <strong>Exercices de phrases</strong>

@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "lang": "lb",
+ "source_lang": "fr",
+ "texts": [
+  {
+   "id": "txt-a1-cafe",
+   "cefr": "A1",
+   "title": "Au café",
+   "lb": "Moien! Wéi geet et? Gutt, merci, an dir? Och gutt. Wéi heeschs du? Ech heeschen Tom. Ech kommen aus der Belsch. Et freet mech!",
+   "fr": "Salut ! Comment ça va ? Bien, merci, et toi ? Bien aussi. Comment tu t'appelles ? Je m'appelle Tom. Je viens de Belgique. Enchanté !",
+   "questions": [
+    {
+     "q": "Wéi heescht de Jong?",
+     "options": [
+      "Tom",
+      "Anne",
+      "Marc"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Vun wou kënnt hien?",
+     "options": [
+      "aus der Belsch",
+      "aus Frankräich",
+      "aus Lëtzebuerg"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "txt-a2-boulangerie",
+   "cefr": "A2",
+   "title": "À la boulangerie",
+   "lb": "Moien! Ech hätt gär e schwaarzt Brout, wann ech gelift. Soss nach eppes? Jo, zwee Kaffien. Wéi vill kascht dat? Dat mécht siwe Euro. Hei, merci villmols!",
+   "fr": "Bonjour ! Je voudrais un pain complet, s'il vous plaît. Autre chose ? Oui, deux cafés. Combien ça coûte ? Cela fait sept euros. Voici, merci beaucoup !",
+   "questions": [
+    {
+     "q": "Wat keeft hien?",
+     "options": [
+      "e schwaarzt Brout an zwee Kaffien",
+      "nëmmen e Brout",
+      "just e Kaffi"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wéi vill kascht alles?",
+     "options": [
+      "siwe Euro",
+      "fënnef Euro",
+      "aacht Euro"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "txt-b1-voyage",
+   "cefr": "B1",
+   "title": "Un voyage en Autriche",
+   "lb": "Leschte Mount war ech an Éisträich. D'Wieder war net gutt: et huet vill gereent. Awer d'Bierger ware wierklech schéin. Ech gi gär erëm op Wien.",
+   "fr": "Le mois dernier, j'étais en Autriche. Le temps n'était pas bon : il a beaucoup plu. Mais les montagnes étaient vraiment belles. Je retournerai volontiers à Vienne.",
+   "questions": [
+    {
+     "q": "Wéi war d'Wieder an Éisträich?",
+     "options": [
+      "et huet vill gereent",
+      "et war schéin an d'Sonn huet geschéngt",
+      "et huet geschneit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wouhi wëll hien erëm goen?",
+     "options": [
+      "op Wien",
+      "op Paräis",
+      "an d'Schwäiz"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "txt-b2-homeoffice",
+   "cefr": "B2",
+   "title": "Le télétravail",
+   "lb": "Vill Leit schaffen elo vun doheem. Homeoffice huet Virdeeler: ee muss net mam Auto an d'Stad fueren. Ma och Nodeeler: et ass schwéier, d'Aarbecht vun der Famill ze trennen. Ech mengen, datt flexibel schaffe gutt ass, wann ee disziplinéiert ass.",
+   "fr": "Beaucoup de gens travaillent maintenant de chez eux. Le télétravail a des avantages : on ne doit plus prendre la voiture pour aller en ville. Mais aussi des inconvénients : il est difficile de séparer le travail de la famille. Je pense que travailler de façon flexible est bien quand on est disciplin.",
+   "questions": [
+    {
+     "q": "Wat ass en Virdeel vum Homeoffice?",
+     "options": [
+      "ee muss net mam Auto an d'Stad fueren",
+      "et ass ëmmer roueg doheem",
+      "d'Famill stéiert net"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wat ass en Nodeel?",
+     "options": [
+      "d'Aarbecht vun der Famill trennen ass schwéier",
+      "et kascht manner",
+      "all Dag frësch Loft"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "txt-c1-lettre",
+   "cefr": "C1",
+   "title": "Une lettre formelle",
+   "lb": "Hei mat deelt ech Iech mat, datt eis Demande guttgeheescht ass. Mat frëndleche Gréiss, Tom Muller. An der Hoffnung op eng positiv Äntwert bleift ech…",
+   "fr": "Par la présente, je vous informe que notre demande a été approuvée. Cordialement, Tom Muller. Dans l'espoir d'une réponse positive, je reste…",
+   "questions": [
+    {
+     "q": "Wéi fänkt eng formell Bréif un?",
+     "options": [
+      "Hei mat deelt ech Iech mat, datt …",
+      "Salut!",
+      "Moien!"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wéi schléisst een esou eng Bréif?",
+     "options": [
+      "mat frëndleche Gréiss",
+      "bis muer",
+      "Merci!"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

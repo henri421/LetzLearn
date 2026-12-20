@@ -1968,6 +1968,444 @@
     "url": null
    },
    "status": "validated"
+  },
+  {
+   "id": "theme-reclamation",
+   "grammar": null,
+   "cefr": "B1",
+   "category": "Vie quotidienne",
+   "title": "Une réclamation au service client (B1)",
+   "context": "Tu expliques un problème calmement et tu demandes une solution.",
+   "word_ids": [
+    "lb:lod:zielen1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:kommen1",
+    "lb:lod:hunn1",
+    "lb:lod:soen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Ech wëll eng Reklamatioun maachen.",
+     "fr": "Je veux faire une réclamation."
+    },
+    {
+     "lb": "d'Commande ass nach net komm.",
+     "fr": "La commande n'est pas encore arrivée."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-reclamation-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, wat kann ech fir Iech maachen?",
+      "text_fr": "Bonjour, que puis-je faire pour vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-reclamation-n1",
+      "speaker": "B",
+      "text_lb": "Ech wëll eng Reklamatioun maachen. D'Commande ass nach net komm.",
+      "text_fr": "Je veux faire une réclamation. La commande n'est pas encore arrivée.",
+      "choices": null
+     },
+     {
+      "id": "theme-reclamation-n2",
+      "speaker": "A",
+      "text_lb": "Wéini hues de bestallt?",
+      "text_fr": "Quand as-tu commandé ?",
+      "choices": [
+       {
+        "text_lb": "Virun enger Woch.",
+        "text_fr": "Il y a une semaine."
+       },
+       {
+        "text_lb": "Gëschter.",
+        "text_fr": "Hier."
+       }
+      ]
+     },
+     {
+      "id": "theme-reclamation-n3",
+      "speaker": "B",
+      "text_lb": "Virun enger Woch. Ech krëien eng Bestätegung per Mail.",
+      "text_fr": "Il y a une semaine. J'ai reçu une confirmation par mail.",
+      "choices": null
+     },
+     {
+      "id": "theme-reclamation-n4",
+      "speaker": "A",
+      "text_lb": "Ech kucken direkt no. Dir kritt eng Äntwert bannent zwee Deeg.",
+      "text_fr": "Je vérifie tout de suite. Vous aurez une réponse sous deux jours.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-voyage-etranger",
+   "grammar": null,
+   "cefr": "B1",
+   "category": "Voyage",
+   "title": "Voyager à l'étranger (B1)",
+   "context": "Tu racontes un voyage : transports, hébergement, impressions.",
+   "word_ids": [
+    "lb:lod:hotel1",
+    "lb:lod:zuch1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:kommen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "ech war lescht Mount an Éisträich.",
+     "fr": "J'étais le mois dernier en Autriche."
+    },
+    {
+     "lb": "wéi war d'Wieder do?",
+     "fr": "Quel temps faisait-il là-bas ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-voyage-etranger-n0",
+      "speaker": "A",
+      "text_lb": "Wou bass de lescht Vakanz gewiescht?",
+      "text_fr": "Où étais-tu en vacances la dernière fois ?",
+      "choices": null
+     },
+     {
+      "id": "theme-voyage-etranger-n1",
+      "speaker": "B",
+      "text_lb": "Ech war lescht Mount an Éisträich.",
+      "text_fr": "J'étais le mois dernier en Autriche.",
+      "choices": [
+       {
+        "text_lb": "Ech war an der Schwäiz.",
+        "text_fr": "J'étais en Suisse."
+       },
+       {
+        "text_lb": "Ech war a Frankräich.",
+        "text_fr": "J'étais en France."
+       }
+      ]
+     },
+     {
+      "id": "theme-voyage-etranger-n2",
+      "speaker": "A",
+      "text_lb": "Wéi war d'Wieder do?",
+      "text_fr": "Quel temps faisait-il là-bas ?",
+      "choices": null
+     },
+     {
+      "id": "theme-voyage-etranger-n3",
+      "speaker": "B",
+      "text_lb": "Et huet vill gereent, awer d'Bierger ware schéin.",
+      "text_fr": "Il a beaucoup plu, mais les montagnes étaient belles.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-entretien",
+   "grammar": null,
+   "cefr": "B2",
+   "category": "Travail",
+   "title": "Un entretien d'embauche (B2)",
+   "context": "Tu présentes ton parcours et tes motivations.",
+   "word_ids": [
+    "lb:lod:chef1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:kommen1",
+    "lb:lod:hunn1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "firwat wëllt dir an eiser Firma schaffen?",
+     "fr": "Pourquoi voulez-vous travailler dans notre entreprise ?"
+    },
+    {
+     "lb": "ech hunn fënnef Joer Erfahrung an dësem Beruff.",
+     "fr": "J'ai cinq ans d'expérience dans ce métier."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-entretien-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag. Erzielt eis e bësse vun Iech.",
+      "text_fr": "Bonjour. Parlez-nous un peu de vous.",
+      "choices": null
+     },
+     {
+      "id": "theme-entretien-n1",
+      "speaker": "B",
+      "text_lb": "Ech hunn fënnef Joer Erfahrung an dësem Beruff.",
+      "text_fr": "J'ai cinq ans d'expérience dans ce métier.",
+      "choices": null
+     },
+     {
+      "id": "theme-entretien-n2",
+      "speaker": "A",
+      "text_lb": "Firwat wëllt dir an eiser Firma schaffen?",
+      "text_fr": "Pourquoi voulez-vous travailler chez nous ?",
+      "choices": [
+       {
+        "text_lb": "Ech wëll meng Karriär weiderentwéckelen.",
+        "text_fr": "Je veux développer ma carrière."
+       },
+       {
+        "text_lb": "D'Aarbecht bei iech interesséiert mech.",
+        "text_fr": "Le travail chez vous m'intéresse."
+       }
+      ]
+     },
+     {
+      "id": "theme-entretien-n3",
+      "speaker": "B",
+      "text_lb": "D'Aarbecht bei iech interesséiert mech vill.",
+      "text_fr": "Le travail chez vous m'intéresse beaucoup.",
+      "choices": null
+     },
+     {
+      "id": "theme-entretien-n4",
+      "speaker": "A",
+      "text_lb": "Merci. Mir mellen eis bei Iech.",
+      "text_fr": "Merci. Nous vous recontactons.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-debat",
+   "grammar": null,
+   "cefr": "B2",
+   "category": "Vie quotidienne",
+   "title": "Un débat d'actualité (B2)",
+   "context": "Tu exprimes une opinion et tu réagis à celle des autres.",
+   "word_ids": [
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:soen1",
+    "lb:lod:zait1",
+    "lb:lod:kucken1",
+    "lb:lod:kommen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "ech mengen, datt …",
+     "fr": "Je pense que…"
+    },
+    {
+     "lb": "do dergéint : ech mengen net, datt …",
+     "fr": "Au contraire : je ne pense pas que…"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-debat-n0",
+      "speaker": "A",
+      "text_lb": "Wat mengt dir zum Thema Homeoffice?",
+      "text_fr": "Que pensez-vous du télétravail ?",
+      "choices": null
+     },
+     {
+      "id": "theme-debat-n1",
+      "speaker": "B",
+      "text_lb": "Ech mengen, datt Homeoffice praktesch ass.",
+      "text_fr": "Je pense que le télétravail est pratique.",
+      "choices": [
+       {
+        "text_lb": "Dodergéint: ech mengen net, datt et produktiv ass.",
+        "text_fr": "Au contraire : je ne pense pas que ce soit productif."
+       },
+       {
+        "text_lb": "Ech fannen et gutt, wann ee flexibel ass.",
+        "text_fr": "Je trouve que c'est bien quand on est flexible."
+       }
+      ]
+     },
+     {
+      "id": "theme-debat-n2",
+      "speaker": "A",
+      "text_lb": "Do dergéint: ech mengen net, datt et produktiv ass.",
+      "text_fr": "Au contraire, je ne pense pas que ce soit productif.",
+      "choices": null
+     },
+     {
+      "id": "theme-debat-n3",
+      "speaker": "B",
+      "text_lb": "All Beruff ass anesch.",
+      "text_fr": "Chaque métier est différent.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-conference",
+   "grammar": null,
+   "cefr": "C1",
+   "category": "Travail",
+   "title": "Suivre une conférence (C1)",
+   "context": "Tu comprends l'essentiel d'une présentation longue.",
+   "word_ids": [
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:soen1",
+    "lb:lod:hunn1",
+    "lb:lod:kommen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "ech versti den Haaptpunkt vun der Presentatioun.",
+     "fr": "Je comprends le point principal de la présentation."
+    },
+    {
+     "lb": "kënnt Dir dat nach eng Kéier erklären?",
+     "fr": "Pouvez-vous réexpliquer ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-conference-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Owend, ech presentéieren haut d'Resultater.",
+      "text_fr": "Bonsoir, je présente aujourd'hui les résultats.",
+      "choices": null
+     },
+     {
+      "id": "theme-conference-n1",
+      "speaker": "B",
+      "text_lb": "Ech versti den Haaptpunkt vun der Presentatioun.",
+      "text_fr": "Je comprends le point principal.",
+      "choices": [
+       {
+        "text_lb": "Kënnt Dir dat nach eng Kéier erklären?",
+        "text_fr": "Pouvez-vous réexpliquer ?"
+       },
+       {
+        "text_lb": "Ginn et Zuelen dozou?",
+        "text_fr": "Y a-t-il des chiffres là-dessus ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-conference-n2",
+      "speaker": "A",
+      "text_lb": "Jo, ech weisen elo d'Chiffren.",
+      "text_fr": "Oui, je montre maintenant les chiffres.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-lettre",
+   "grammar": null,
+   "cefr": "C1",
+   "category": "Vie quotidienne",
+   "title": "Rédiger une lettre formelle (C1)",
+   "context": "Formules de début et de fin de lettre formelle.",
+   "word_ids": [
+    "lb:lod:schreiwen1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:zait1",
+    "lb:lod:kommen1",
+    "lb:lod:soen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Hei mat deelt ech Iech mat, datt …",
+     "fr": "Par la présente, je vous informe que…"
+    },
+    {
+     "lb": "mat frëndleche Gréiss",
+     "fr": "Cordialement"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-lettre-n0",
+      "speaker": "A",
+      "text_lb": "Wéi schreift een eng formell Bréif op Lëtzebuergesch?",
+      "text_fr": "Comment écrit-on une lettre formelle en luxembourgeois ?",
+      "choices": null
+     },
+     {
+      "id": "theme-lettre-n1",
+      "speaker": "B",
+      "text_lb": "Unfank: Hei mat deelt ech Iech mat, datt …",
+      "text_fr": "Début : « Par la présente, je vous informe que… »",
+      "choices": [
+       {
+        "text_lb": "Schluss: mat frëndleche Gréiss",
+        "text_fr": "Fin : « Cordialement »"
+       },
+       {
+        "text_lb": "An der Hoffnung op eng positiv Äntwert",
+        "text_fr": "Dans l'espoir d'une réponse positive"
+       }
+      ]
+     },
+     {
+      "id": "theme-lettre-n2",
+      "speaker": "A",
+      "text_lb": "Merci fir däin Hëllef!",
+      "text_fr": "Merci pour ton aide !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
   }
  ]
 }

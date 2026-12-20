@@ -16,7 +16,8 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 - [ ] Mode sombre (version ultérieure, après la version blanche)
 
 ## Contenu / niveaux
-- [x] 25 thèmes-scénarios avec dialogues et phrases clés (Vie quotidienne, Travail, Déplacements, Santé, Voyage) — le quiz filtre par thème
+- [x] 31 thèmes-scénarios A1→C1 (Vie quotidienne, Travail, Déplacements, Santé, Voyage) — le quiz filtre par thème
+- [x] Couverture grille CEFR Europass : écouter (mots+phrases), lire (5 textes A1-C1 avec QCM), parler (dialogues + prononciation ASR), écrire (5 prompts A1-C1 enregistrés)
 - [x] Chaque thème a son point de grammaire (GRAMMAR_POINTS)
 - [x] 9 fiches de grammaire téléchargeables (HTML imprimable/PDF) dans Parcours, générées par scripts/build_fiches.py
 - [x] 36 unités de parcours A1→C2 complètes (A1:10, A2:6, B1:5, B2:5, C1:6, C2:4)
