@@ -22,6 +22,15 @@ const FICHES = [
   { href: 'a2-parfait.html', title: 'Le passé composé (Perfekt)', cefr: 'A2', resume: 'hunn + participe, particules' },
   { href: 'a2-modaux.html', title: 'Les verbes modaux', cefr: 'A2', resume: 'kënnen, wëllen, mussen… infinitif en fin' },
   { href: 'a2-pronoms.html', title: 'Les pronoms personnels', cefr: 'A2', resume: 'sujet, accusatif, datif' },
+  { href: 'b1-conditionnel.html', title: 'Le conditionnel (Konjunktiv II)', cefr: 'B1', resume: 'wier, hätt, kéint, wëllt' },
+  { href: 'b1-subjonctif.html', title: 'Le subjonctif avec wann', cefr: 'B1', resume: 'irréel : géif … + infinitif' },
+  { href: 'b1-discours-indirect.html', title: 'Le discours indirect', cefr: 'B1', resume: 'dass / ob + verbe en fin' },
+  { href: 'b1-relatives.html', title: 'Les pronoms relatifs', cefr: 'B1', resume: 'dee/déi/datt, mat deem…' },
+  { href: 'b1-reflechis.html', title: 'Les verbes réfléchis', cefr: 'B1', resume: 'sech freeën, sech undoen' },
+  { href: 'b2-comparatif.html', title: 'Comparatif et superlatif', cefr: 'B2', resume: 'méi…ewéi, am…sten' },
+  { href: 'b2-plus-que-parfait.html', title: 'Le plus-que-parfait', cefr: 'B2', resume: 'hat + participe' },
+  { href: 'b2-passif.html', title: 'La voix passive', cefr: 'B2', resume: 'ginn + participe, vun' },
+  { href: 'b2-connecteurs.html', title: 'Les connecteurs logiques', cefr: 'B2', resume: 'well, dofir, obwuel, awer' },
 ];
 
 export default function Parcours({ lang, onBack, onOpenTheme }: Props) {

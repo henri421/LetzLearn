@@ -31,7 +31,17 @@ UNIT_CEFR = {
     "u13-themes-travail": "A2",
     "u14-pronoms": "A1",
     "u15-perfekt": "A2",
-    "u16-negation": "A1"
+    "u16-negation": "A1",
+    "u17-conditionnel": "B1",
+    "u18-subjonctif": "B1",
+    "u19-discours-indirect": "B1",
+    "u20-relatives": "B1",
+    "u21-reflechis": "B1",
+    "u22-comparatif": "B2",
+    "u23-plus-que-parfait": "B2",
+    "u24-connecteurs": "B2",
+    "u25-passif": "B2",
+    "u26-hypotheses": "B2"
 }
 
 UNITS = [
@@ -243,6 +253,124 @@ UNITS = [
             "Pour nier un nom : keen (masc.), keng (fém.), keen (neutre) : Ech hunn keng Zäit.",
         ],
     },
+    {
+        "id": "u17-conditionnel",
+        "kind": "lesson",
+        "title": "Le conditionnel (Konjunktiv II)",
+        "subtitle": "wieren, hätt, kéint, wëllt — souhait, politesse, hypothèse",
+        "points": [
+            "ech wier gär … = je voudrais bien … (politesse).",
+            "Kënns du mer hëllefen? = Tu pourrais m'aider?",
+            "Formes de wieren (être/aurait) : wier, wiers, wier, wieren, wiert, wieren.",
+        ],
+        "table": {
+            "headers": ["", "sinn → wier", "hunn → hätt", "kënnen → kéint", "wëllen → wëllt"],
+            "rows": [
+                ["ech", "wier", "hätt", "kéint", "wëllt"],
+                ["du", "wiers", "häts", "kéints", "wëlls"],
+                ["hien/si", "wier", "hätt", "kéint", "wëllt"],
+                ["mir", "wieren", "hätten", "kéinten", "wëllen"],
+                ["dir", "wiert", "hätt", "kéint", "wëllt"],
+                ["si", "wieren", "hätten", "kéinten", "wëllen"],
+            ],
+        },
+    },
+    {
+        "id": "u18-subjonctif",
+        "kind": "lesson",
+        "title": "Le subjonctif avec wann (B1)",
+        "subtitle": "Hypothèses irréelles : wann ech Zäit hätt, …",
+        "points": [
+            "wann + Konjunktiv II pour l'irréel : wann ech Sue hätt, géif ech … kaafen.",
+            "géif … + infinitif remplace le conditionnel dans la subordonnée.",
+            "Wann et reent, da ginn ech net eraus. (réel = indicatif).",
+        ],
+    },
+    {
+        "id": "u19-discours-indirect",
+        "kind": "lesson",
+        "title": "Le discours indirect (B1)",
+        "subtitle": "hien seet, hie wier krank — dass + verbe en fin",
+        "points": [
+            "hien seet, datt hie krank ass. = Il dit qu'il est malade.",
+            "Verbe rejeté en fin de subordonnée après dass.",
+            "ech froen, ob hie kommen kann. = Je demande s'il peut venir.",
+        ],
+    },
+    {
+        "id": "u20-relatives",
+        "kind": "lesson",
+        "title": "Les pronoms relatifs (B1)",
+        "subtitle": "dee/déi/datt, avec cas (datif : mat deem / mat där …)",
+        "points": [
+            "d'Fra, déi do sitt, ass meng Schwëster. = La femme qui est assise là est ma sœur.",
+            "dat ass alles, wat ech weess. = C'est tout ce que je sais.",
+            "Avec préposition + datif : d'Buch, mat deem ech schaffen, …",
+        ],
+    },
+    {
+        "id": "u21-reflechis",
+        "kind": "lesson",
+        "title": "Les verbes réfléchis (B1)",
+        "subtitle": "sech freeën, sech undoen, sech upaken",
+        "points": [
+            "ech freeë mech, du frees dech, hien freet sech, mir freeën eis, dir frot iech, si freeë sech.",
+            "Au Perfekt : ech hu mech gefreet.",
+        ],
+    },
+    {
+        "id": "u22-comparatif",
+        "kind": "lesson",
+        "title": "Comparatif et superlatif (B2)",
+        "subtitle": "méi … ewéi, sou … ewéi, am …sten",
+        "points": [
+            "d'Stad ass méi grouss ewéi d'Duerf. = La ville est plus grande que le village.",
+            "hien ass sou grouss ewéi säi Brudder. = Il est aussi grand que son frère.",
+            "dat ass dat schéinst Haus am Duerf. = C'est la plus belle maison du village (am + -sten + datif).",
+        ],
+    },
+    {
+        "id": "u23-plus-que-parfait",
+        "kind": "lesson",
+        "title": "Le plus-que-parfait (B2)",
+        "subtitle": "hat geschafft — action antérieure à une autre action passée",
+        "points": [
+            "ech hat geschafft, ier hie komm ass. = J'avais travaillé avant qu'il arrive.",
+            "hatt + participe passé (comme Perfekt, mais auxiliaire à l'imparfait).",
+        ],
+    },
+    {
+        "id": "u24-connecteurs",
+        "kind": "lesson",
+        "title": "Les connecteurs logiques (B2)",
+        "subtitle": "well, dofir, awer, obwuel, soss, dowéinst",
+        "points": [
+            "well = parce que (verbe en fin) : ech bleiwen doheem, well et reent.",
+            "dofir / dofir = c'est pourquoi (inversion) : et reent, dofir ginn ech net eraus.",
+            "obwuel = bien que (verbe en fin) ; awer = mais (pas d'inversion) ; soss = sinon.",
+        ],
+    },
+    {
+        "id": "u25-passif",
+        "kind": "lesson",
+        "title": "La voix passive (B2)",
+        "subtitle": "ginn + participe passé : et gëtt gemaach",
+        "points": [
+            "Aktif : de Bäcker bäckt d'Brout. → Passif : d'Brout gëtt vum Bäcker gebak.",
+            "Auxiliaire ginn + participe ; l'agent avec vun.",
+        ],
+    },
+    {
+        "id": "u26-hypotheses",
+        "kind": "lesson",
+        "title": "Hypothèses avancées (B2)",
+        "subtitle": "wann ech Sue hätt, géif ech … — irréel présent et passé",
+        "points": [
+            "Présent irréel : wann ech Zäit hätt, géif ech matkommen.",
+            "Passé irréel : wann ech komm wier, hätt ech et gesinn. (Konjunktiv II du Perfekt)",
+        ],
+    },
+
 ]
 
 

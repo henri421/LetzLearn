@@ -19,7 +19,9 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 - [x] 19 thèmes-scénarios avec dialogues et phrases clés (Vie quotidienne, Travail, Déplacements, Santé, Voyage) — le quiz filtre par thème
 - [x] Chaque thème a son point de grammaire (GRAMMAR_POINTS)
 - [x] 9 fiches de grammaire téléchargeables (HTML imprimable/PDF) dans Parcours, générées par scripts/build_fiches.py
-- [x] 16 unités de parcours avec badges CEFR, tableaux de conjugaison
+- [x] 26 unités de parcours A1→B2 (théorie + tableaux de conjugaison, dont Konjunktiv II B1)
+- [x] 18 fiches de grammaire téléchargeables A1→B2 (HTML imprimable/PDF) dans le Parcours
+- [x] Exercice « Conjugaison » dans S'entraîner : questions tirées des tableaux du parcours
 - [x] Parcours : aucune unité verrouillée (tout est ouvert, ordre indicatif + « Reprendre »)
 - [x] Options de révision UNIQUEMENT dans la page Paramètres (retirées du dashboard)
 - [x] Tous les réglages numériques personnalisables : presets + valeur libre (cartes/jour 1-200, délai raté 1-120 min, durée session 1-240 min, délai quiz 0-30 s)

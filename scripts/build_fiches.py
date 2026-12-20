@@ -159,6 +159,113 @@ FICHES = [
             ], "« ech gesinn hien » (je le vois) mais « ech hëllefen him » (je l'aide — datif)."),
         ],
     },
+    {
+        "file": "b1-conditionnel.html",
+        "titre": "Le conditionnel — Konjunktiv II (B1)",
+        "cefr": "B1",
+        "resume": "wier, hätt, kéint, wëllt — souhait et politesse.",
+        "sections": [
+            ("Conjugaison (Konjunktiv II)", [
+                ("sinn : wier, wiers, wier, wieren, wiert, wieren", "hunn : hätt, häts, hätt, hätten, hätt, hätten", ""),
+                ("kënnen : kéint, kéints, kéint, kéinten, kéint, kéinten", "wëllen : wëllt, wëlls, wëllt, wëllen, wëllt, wëllen", ""),
+            ], "Utilisé pour la politesse : « ech wier gär … » (je voudrais bien…)."),
+        ],
+    },
+    {
+        "file": "b1-subjonctif.html",
+        "titre": "Le subjonctif avec wann (B1)",
+        "cefr": "B1",
+        "resume": "Irréel : wann ech Zäit hätt, géif ech matkommen.",
+        "sections": [
+            ("Irréel présent", [
+                ("wann ech Sue hätt, géif ech en Auto kaafen.", "Si j'avais de l'argent, j'achèterais une voiture.", ""),
+            ], "géif + infinitif dans la subordonnée ; le réel prend l'indicatif : « wann et reent, ginn ech net eraus »."),
+        ],
+    },
+    {
+        "file": "b1-discours-indirect.html",
+        "titre": "Le discours indirect (B1)",
+        "cefr": "B1",
+        "resume": "dass / ob + verbe rejeté en fin de subordonnée.",
+        "sections": [
+            ("Exemples", [
+                ("hien seet, datt hie krank ass.", "Il dit qu'il est malade.", ""),
+                ("ech froen, ob hie kommen kann.", "Je demande s'il peut venir.", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "b1-relatives.html",
+        "titre": "Les pronoms relatifs (B1)",
+        "cefr": "B1",
+        "resume": "dee / déi / datt ; avec cas et prépositions (mat deem…).",
+        "sections": [
+            ("Exemples", [
+                ("d'Fra, déi do sitt, ass meng Schwëster.", "La femme assise là est ma sœur.", ""),
+                ("d'Buch, mat deem ech schaffen, ass gutt.", "Le livre avec lequel je travaille est bon (datif).", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "b1-reflechis.html",
+        "titre": "Les verbes réfléchis (B1)",
+        "cefr": "B1",
+        "resume": "sech freeën, sech undoen — pronom réfléchi selon le sujet.",
+        "sections": [
+            ("sech freeën (se réjouir)", [
+                ("ech freeë mech, du frees dech, hien freet sech", "mir freeën eis, dir frot iech, si freeë sech", ""),
+                ("Perfekt : ech hu mech gefreet.", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "b2-comparatif.html",
+        "titre": "Comparatif et superlatif (B2)",
+        "cefr": "B2",
+        "resume": "méi … ewéi, sou … ewéi, am …sten (+ datif).",
+        "sections": [
+            ("Exemples", [
+                ("d'Stad ass méi grouss ewéi d'Duerf.", "La ville est plus grande que le village.", ""),
+                ("dat ass dat schéinst Haus am Duerf.", "C'est la plus belle maison du village.", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "b2-plus-que-parfait.html",
+        "titre": "Le plus-que-parfait (B2)",
+        "cefr": "B2",
+        "resume": "hat + participe — action antérieure dans le passé.",
+        "sections": [
+            ("Exemples", [
+                ("ech hat geschafft, ier hie komm ass.", "J'avais travaillé avant qu'il arrive.", ""),
+            ], "Auxiliaire hat (imparfait de hunn) + participe passé."),
+        ],
+    },
+    {
+        "file": "b2-passif.html",
+        "titre": "La voix passive (B2)",
+        "cefr": "B2",
+        "resume": "ginn + participe passé, agent avec vun.",
+        "sections": [
+            ("Exemples", [
+                ("d'Brout gëtt vum Bäcker gebak.", "Le pain est cuit par le boulanger.", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "b2-connecteurs.html",
+        "titre": "Les connecteurs logiques (B2)",
+        "cefr": "B2",
+        "resume": "well, dofir, obwuel, awer, soss — et la place du verbe.",
+        "sections": [
+            ("Règles de position du verbe", [
+                ("well, obwuel : verbe en FIN (ech bleiwen doheem, well et reent)", "", ""),
+                ("dofir : inversion (et reent, dofir ginn ech net eraus)", "", ""),
+                ("awer : pas d'inversion (et reent, awer ech ginn eraus)", "", ""),
+            ], ""),
+        ],
+    },
+
 ]
 
 
