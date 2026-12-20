@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState, type TouchEvent } from 'react';
 import { db } from './db/database';
 import Session from './components/Session';
 import Themes from './components/Themes';
@@ -27,6 +27,27 @@ export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
   const [updateAvailable, setUpdateAvailable] = useState(false);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+
+  // Swipe horizontal entre les onglets (mobile) : gauche = suivant, droite = précédent.
+  function onTouchStart(e: TouchEvent) {
+    const t = e.touches[0];
+    touchStart.current = { x: t.clientX, y: t.clientY };
+  }
+
+  function onTouchEnd(e: TouchEvent) {
+    const start = touchStart.current;
+    touchStart.current = null;
+    if (!start || !activeLang) return;
+    const idx = TABS.findIndex((t) => t.id === view);
+    if (idx === -1) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    const next = dx < 0 ? Math.min(idx + 1, TABS.length - 1) : Math.max(idx - 1, 0);
+    if (next !== idx) setView(TABS[next].id);
+  }
 
   useEffect(() => {
     let alive = true;
@@ -61,7 +82,7 @@ export default function App() {
   }
 
   return (
-    <main className="app">
+    <main className="app" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <header className="app-header">
         <h1>LetzLearn</h1>
         <button

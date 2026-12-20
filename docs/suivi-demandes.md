@@ -5,6 +5,7 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## UI / navigation
 - [x] Max 4 onglets en bas (Accueil, Session, Thèmes, S'entraîner)
+- [x] Swipe horizontal entre onglets sur mobile (gauche = suivant, droite = précédent)
 - [x] Page Paramètres dédiée, accessible par un bouton engrenage en haut à droite
 - [x] Bouton « Commencer la session » en rectangle arrondi (plus de pilule)
 - [x] Rectangles arrondis partout, aucun ovale (badges CEFR en rectangle aussi)
