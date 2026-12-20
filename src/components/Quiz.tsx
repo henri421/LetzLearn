@@ -140,16 +140,9 @@ export default function Quiz({ lang, onExit }: Props) {
         <div className={picked === q.answerIndex ? 'feedback ok' : 'feedback ko'}>
           <p>
             <strong>{q.lexeme.lemma}</strong>
+            {pluralForm ? ` (sg) ; ${pluralForm} (pl)` : ''}
             {' — '}
             {q.lexeme.senses[0].gloss_fr}
-            {pluralForm && (
-              <>
-                {' ; '}
-                <strong>{pluralForm}</strong>
-                {' — '}
-                {q.lexeme.senses[0].gloss_fr} (pl.)
-              </>
-            )}
           </p>
           {q.lexeme.examples[0] && (
             <p className="example-line">
