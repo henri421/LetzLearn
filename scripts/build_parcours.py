@@ -86,6 +86,7 @@ UNITS = [
         "points": [
             "Phrases modèles : Ech sinn midd. Mir hunn Zäit. Hatt huet en Hond.",
         ],
+        "quiz": [{"q": "« du bass » — quel verbe ?", "options": ["sinn (être)", "hunn (avoir)", "kommen (venir)"], "answer": 0}, {"q": "« hien huet » — traduction ?", "options": ["il a", "il est", "il vient"], "answer": 0}, {"q": "« mir ___ vu Lëtzebuerg » (nous sommes)", "options": ["sinn", "hunn", "kommen"], "answer": 0}],
         "table": {
             "headers": ["", "sinn (être)", "hunn (avoir)"],
             "rows": [
@@ -107,6 +108,7 @@ UNITS = [
             "Radical = infinitif moins -en ; ech, mir, si = infinitif.",
             "Quelques verbes changent de voyelle à du/hien : du känns (kommen), du gees (goen).",
         ],
+        "quiz": [{"q": "Conjugaison de maachen à la 2e personne (du) ?", "options": ["méchs", "mécht", "maachen"], "answer": 0}, {"q": "« hien mächt » — infinitif ?", "options": ["maachen", "kommen", "sinn"], "answer": 0}],
         "table": {
             "headers": ["", "kucken (regarder)"],
             "rows": [
@@ -161,6 +163,7 @@ UNITS = [
             "Infinitif du verbe principal rejeté en fin : Ech kann Lëtzebuergesch schwätzen.",
             "Demande polie : Kënnt dir mir hëllefen? ; Ech hätt gär e Kaffi (plus poli que wëllen).",
         ],
+        "quiz": [{"q": "« ech muss elo goen » — position de l'infinitif ?", "options": ["à la fin", "au milieu", "au début"], "answer": 0}, {"q": "« ech ka schwammen » = ?", "options": ["je sais nager", "je dois nager", "je veux nager"], "answer": 0}],
         "table": {
             "headers": ["", "kënnen", "mussen", "wëllen"],
             "rows": [
@@ -252,6 +255,7 @@ UNITS = [
             "Ech si mam Bus komm (venir). Ech hunn e Buch kaaft (kafen).",
             "Attention :hun + participe, sinn + participe selon le verbe (mouvement/état -> sinn).",
         ],
+        "quiz": [{"q": "Perfekt de « schreiwen » (j'ai écrit) ?", "options": ["hu geschriwwen", "hu geschreiwen", "hunn geschriwwen"], "answer": 0}, {"q": "Auxiliaire du Perfekt ?", "options": ["hunn", "sinn", "ginn"], "answer": 0}],
     },
     {
         "id": "u16-negation",
@@ -262,6 +266,7 @@ UNITS = [
             "net = ne … pas, placé après le verbe : Ech verstinn net.",
             "Pour nier un nom : keen (masc.), keng (fém.), keen (neutre) : Ech hunn keng Zäit.",
         ],
+        "quiz": [{"q": "« ech versti ___ keen Englesch » ?", "options": ["net", "keen", "nämlech"], "answer": 0}, {"q": "« keen huet et gesot » = ?", "options": ["personne ne l'a dit", "quelqu'un l'a dit", "tout le monde l'a dit"], "answer": 0}],
     },
     {
         "id": "u17-conditionnel",
@@ -273,6 +278,7 @@ UNITS = [
             "Kënns du mer hëllefen? = Tu pourrais m'aider?",
             "Formes de wieren (être/aurait) : wier, wiers, wier, wieren, wiert, wieren.",
         ],
+        "quiz": [{"q": "« ech wier gär … » = ?", "options": ["je voudrais bien…", "je suis…", "j'étais…"], "answer": 0}, {"q": "Conditionnel de sinn, 1re personne ?", "options": ["wier", "wierst", "wieren"], "answer": 0}, {"q": "Conditionnel de hunn, 3e personne (hien) ?", "options": ["hätt", "hätt", "hätten"], "answer": 1}],
         "table": {
             "headers": ["", "sinn → wier", "hunn → hätt", "kënnen → kéint", "wëllen → wëllt"],
             "rows": [
@@ -295,6 +301,7 @@ UNITS = [
             "géif … + infinitif remplace le conditionnel dans la subordonnée.",
             "Wann et reent, da ginn ech net eraus. (réel = indicatif).",
         ],
+        "quiz": [{"q": "« wann ech Sue hätt, géif ech … » — type de phrase ?", "options": ["irréel (hypothèse)", "réel", "ordre"], "answer": 0}],
     },
     {
         "id": "u19-discours-indirect",
@@ -338,6 +345,7 @@ UNITS = [
             "hien ass sou grouss ewéi säi Brudder. = Il est aussi grand que son frère.",
             "dat ass dat schéinst Haus am Duerf. = C'est la plus belle maison du village (am + -sten + datif).",
         ],
+        "quiz": [{"q": "« d'Stad ass ___ grouss ewéi d'Duerf » ?", "options": ["méi", "manner", "sou"], "answer": 0}, {"q": "Superlatif : « dat schéinst Haus ___ Duerf » ?", "options": ["am", "op", "an"], "answer": 0}],
     },
     {
         "id": "u23-plus-que-parfait",
@@ -369,6 +377,7 @@ UNITS = [
             "Aktif : de Bäcker bäckt d'Brout. → Passif : d'Brout gëtt vum Bäcker gebak.",
             "Auxiliaire ginn + participe ; l'agent avec vun.",
         ],
+        "quiz": [{"q": "Passif de « de Bäcker bäckt d'Brout » ?", "options": ["d'Brout gëtt vum Bäcker gebak", "d'Brout bäckt de Bäcker", "de Bäcker gëtt gebak"], "answer": 0}],
     },
     {
         "id": "u26-hypotheses",

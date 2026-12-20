@@ -10,6 +10,15 @@ export const unitSchema = z.object({
   points: z.array(z.string()).optional(),
   table: z.object({ headers: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
   theme_category: z.string().optional(),
+  quiz: z
+    .array(
+      z.object({
+        q: z.string().min(1),
+        options: z.array(z.string().min(1)).min(2),
+        answer: z.number().int().min(0),
+      }),
+    )
+    .optional(),
   cefr: z.string().min(1),
 });
 

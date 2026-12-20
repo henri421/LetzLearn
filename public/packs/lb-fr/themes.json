@@ -1516,6 +1516,458 @@
     "url": null
    },
    "status": "validated"
+  },
+  {
+   "id": "theme-buttek",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Dans un magasin de vêtements",
+   "context": "Tu demandes une taille ou une couleur.",
+   "word_ids": [
+    "lb:lod:buttek1",
+    "lb:lod:schong1",
+    "lb:lod:grouss1",
+    "lb:lod:kleng1",
+    "lb:lod:kafen1",
+    "lb:lod:zielen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Hutt Dir dat och a gréng?",
+     "fr": "Vous l'avez aussi en vert ?"
+    },
+    {
+     "lb": "Wéi vill kascht d'Schong?",
+     "fr": "Combien coûtent les chaussures ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-buttek-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, kann ech Iech hëllefen?",
+      "text_fr": "Bonjour, puis-je vous aider ?",
+      "choices": null
+     },
+     {
+      "id": "theme-buttek-n1",
+      "speaker": "B",
+      "text_lb": "Jo, ech sich e Schong a Grouss 42.",
+      "text_fr": "Oui, je cherche des chaussures en taille 42.",
+      "choices": null
+     },
+     {
+      "id": "theme-buttek-n2",
+      "speaker": "A",
+      "text_lb": "Hutt Dir dat och a gréng?",
+      "text_fr": "Vous l'avez aussi en vert ?",
+      "choices": [
+       {
+        "text_lb": "Hutt Dir dat och a schwaarz?",
+        "text_fr": "Vous l'avez aussi en noir ?"
+       },
+       {
+        "text_lb": "Hutt Dir dat och a 43?",
+        "text_fr": "Vous l'avez aussi en 43 ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-buttek-n3",
+      "speaker": "B",
+      "text_lb": "Jo, hei. Wéi vill kascht d'Schong?",
+      "text_fr": "Oui, les voici. Combien coûtent les chaussures ?",
+      "choices": null
+     },
+     {
+      "id": "theme-buttek-n4",
+      "speaker": "A",
+      "text_lb": "Néngzig Euro.",
+      "text_fr": "Quatre-vingt-dix euros.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-schoul",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "À l'école",
+   "context": "Un élève parle de ses cours et de ses examens.",
+   "word_ids": [
+    "lb:lod:schoul1",
+    "lb:lod:leieren2",
+    "lb:lod:schreiwen1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:hunn1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéini hues de däin Examen?",
+     "fr": "Quand as-tu ton examen ?"
+    },
+    {
+     "lb": "ech muss nach vill léieren.",
+     "fr": "Je dois encore beaucoup réviser."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-schoul-n0",
+      "speaker": "A",
+      "text_lb": "Wéi leeft d'Schoul?",
+      "text_fr": "Comment va l'école ?",
+      "choices": null
+     },
+     {
+      "id": "theme-schoul-n1",
+      "speaker": "B",
+      "text_lb": "Gutt. Ech muss nach vill léieren.",
+      "text_fr": "Bien. Je dois encore beaucoup réviser.",
+      "choices": null
+     },
+     {
+      "id": "theme-schoul-n2",
+      "speaker": "A",
+      "text_lb": "Wéini hues de däin Examen?",
+      "text_fr": "Quand as-tu ton examen ?",
+      "choices": [
+       {
+        "text_lb": "Muer de Moien.",
+        "text_fr": "Demain matin."
+       },
+       {
+        "text_lb": "An enger Woch.",
+        "text_fr": "Dans une semaine."
+       }
+      ]
+     },
+     {
+      "id": "theme-schoul-n3",
+      "speaker": "B",
+      "text_lb": "Muer de Moien. Ech schreiwen en Test.",
+      "text_fr": "Demain matin. J'écris un test.",
+      "choices": null
+     },
+     {
+      "id": "theme-schoul-n4",
+      "speaker": "A",
+      "text_lb": "Vill Gléck!",
+      "text_fr": "Bonne chance !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-accident",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Santé",
+   "title": "Un accident — appeler les secours",
+   "context": "Situation d'urgence : phrases courtes et claires.",
+   "word_ids": [
+    "lb:lod:accident1",
+    "lb:lod:dokter1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:kommen1",
+    "lb:lod:maachen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Rufft d'Police!",
+     "fr": "Appelez la police !"
+    },
+    {
+     "lb": "Ass ee blesséiert?",
+     "fr": "Quelqu'un est-il blessé ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-accident-n0",
+      "speaker": "A",
+      "text_lb": "Wat ass geschitt?",
+      "text_fr": "Que s'est-il passé ?",
+      "choices": null
+     },
+     {
+      "id": "theme-accident-n1",
+      "speaker": "B",
+      "text_lb": "Et gouf en Accident. Ass ee blesséiert?",
+      "text_fr": "Il y a eu un accident. Quelqu'un est-il blessé ?",
+      "choices": [
+       {
+        "text_lb": "Nee, awer et huet Péng.",
+        "text_fr": "Non, mais il a mal."
+       },
+       {
+        "text_lb": "Jo, schwéier blesséiert!",
+        "text_fr": "Oui, grièvement blessé !"
+       }
+      ]
+     },
+     {
+      "id": "theme-accident-n2",
+      "speaker": "A",
+      "text_lb": "Rufft d'Police! Ech ruffen de Rettungsdéngscht un.",
+      "text_fr": "Appelez la police ! J'appelle les secours.",
+      "choices": null
+     },
+     {
+      "id": "theme-accident-n3",
+      "speaker": "B",
+      "text_lb": "Villmools Merci!",
+      "text_fr": "Merci beaucoup !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-wunnen",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Vie quotidienne",
+   "title": "Chercher un logement",
+   "context": "Tu visites un appartement à louer.",
+   "word_ids": [
+    "lb:lod:wunneng1",
+    "lb:lod:zemmer1",
+    "lb:lod:zielen1",
+    "lb:lod:sinn1",
+    "lb:lod:kucken1",
+    "lb:lod:maachen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéi vill ass d'Loyer vum Zëmmer?",
+     "fr": "Quel est le loyer de l'appartement ?"
+    },
+    {
+     "lb": "Ass d'Kichen abegraff?",
+     "fr": "La cuisine est-elle équipée ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-wunnen-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, ech kucken d'Wunneng un.",
+      "text_fr": "Bonjour, je visite l'appartement.",
+      "choices": null
+     },
+     {
+      "id": "theme-wunnen-n1",
+      "speaker": "B",
+      "text_lb": "Wéi vill ass d'Loyer vum Zëmmer?",
+      "text_fr": "Quel est le loyer ?",
+      "choices": [
+       {
+        "text_lb": "Ass d'Kichen abegraff?",
+        "text_fr": "La cuisine est-elle équipée ?"
+       },
+       {
+        "text_lb": "Ginn et eng Garage derbäi?",
+        "text_fr": "Y a-t-il un garage ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-wunnen-n2",
+      "speaker": "A",
+      "text_lb": "Nénghonnert Euro am Mount, mat der Kichen.",
+      "text_fr": "Neuf cents euros par mois, cuisine incluse.",
+      "choices": null
+     },
+     {
+      "id": "theme-wunnen-n3",
+      "speaker": "B",
+      "text_lb": "Dat kléngt gutt. Wéini kann ech emzunn?",
+      "text_fr": "Ça a l'air bien. Quand puis-je emménager ?",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-fluch",
+   "grammar": null,
+   "cefr": "A2",
+   "category": "Voyage",
+   "title": "À l'aéroport",
+   "context": "Enregistrement et contrôle des passeports.",
+   "word_ids": [
+    "lb:lod:hotel1",
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:kommen1",
+    "lb:lod:goen1",
+    "lb:lod:maachen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéini geet mäi Vol?",
+     "fr": "À quelle heure est mon vol ?"
+    },
+    {
+     "lb": "Wou ass mäi Gate?",
+     "fr": "Où est ma porte d'embarquement ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-fluch-n0",
+      "speaker": "A",
+      "text_lb": "Gudden Dag, ech hu gär mäi Koffer opgin.",
+      "text_fr": "Bonjour, je voudrais enregistrer ma valise.",
+      "choices": null
+     },
+     {
+      "id": "theme-fluch-n1",
+      "speaker": "B",
+      "text_lb": "Wéini geet mäi Vol?",
+      "text_fr": "À quelle heure est votre vol ?",
+      "choices": [
+       {
+        "text_lb": "Wou ass mäi Gate?",
+        "text_fr": "Où est ma porte d'embarquement ?"
+       },
+       {
+        "text_lb": "Ass mäi Vol pünktlech?",
+        "text_fr": "Mon vol est-il à l'heure ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-fluch-n2",
+      "speaker": "A",
+      "text_lb": "De Vol geet ëm zéng Auer. Gate zwielef.",
+      "text_fr": "Le vol part à dix heures. Porte douze.",
+      "choices": null
+     },
+     {
+      "id": "theme-fluch-n3",
+      "speaker": "B",
+      "text_lb": "Merci!",
+      "text_fr": "Merci !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-loisirs",
+   "grammar": null,
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Parler de ses loisirs",
+   "context": "Tu dis ce que tu aimes faire le week-end.",
+   "word_ids": [
+    "lb:lod:zait1",
+    "lb:lod:sinn1",
+    "lb:lod:maachen1",
+    "lb:lod:kucken1",
+    "lb:lod:kommen1",
+    "lb:lod:goen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wat méchs du gär an denger Fräizäit?",
+     "fr": "Qu'aimes-tu faire pendant ton temps libre ?"
+    },
+    {
+     "lb": "gees de gär an de Kino?",
+     "fr": "Tu aimes aller au cinéma ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-loisirs-n0",
+      "speaker": "A",
+      "text_lb": "Wat méchs du gär an denger Fräizäit?",
+      "text_fr": "Qu'aimes-tu faire pendant ton temps libre ?",
+      "choices": null
+     },
+     {
+      "id": "theme-loisirs-n1",
+      "speaker": "B",
+      "text_lb": "Ech kucke gär Filmer a liesen.",
+      "text_fr": "J'aime regarder des films et lire.",
+      "choices": [
+       {
+        "text_lb": "Ech gi gär mat Frënn eraus.",
+        "text_fr": "J'aime sortir avec des amis."
+       },
+       {
+        "text_lb": "gees de gär an de Kino?",
+        "text_fr": "Tu aimes aller au cinéma ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-loisirs-n2",
+      "speaker": "A",
+      "text_lb": "De Weekend fuere mer an d'Vakanz!",
+      "text_fr": "Ce week-end, on part en vacances !",
+      "choices": null
+     },
+     {
+      "id": "theme-loisirs-n3",
+      "speaker": "B",
+      "text_lb": "Wouhi! Wéini fuert dir?",
+      "text_fr": "Super ! Quand partez-vous ?",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
   }
  ]
 }

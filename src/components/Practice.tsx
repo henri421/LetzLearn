@@ -5,13 +5,14 @@ import Listening from './Listening';
 import ListeningPhrases from './ListeningPhrases';
 import Pronunciation from './Pronunciation';
 import Conjugation from './Conjugation';
+import GrammarQuiz from './GrammarQuiz';
 
 interface Props {
   lang: string;
   onExit: () => void;
 }
 
-type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pronunciation' | 'conjugation';
+type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pronunciation' | 'conjugation' | 'grammar';
 
 export default function Practice({ lang, onExit }: Props) {
   const [sub, setSub] = useState<Sub>('menu');
@@ -22,6 +23,7 @@ export default function Practice({ lang, onExit }: Props) {
   if (sub === 'listeningPhrases') return <ListeningPhrases lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'pronunciation') return <Pronunciation lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'conjugation') return <Conjugation lang={lang} onExit={() => setSub('menu')} />;
+  if (sub === 'grammar') return <GrammarQuiz lang={lang} onExit={() => setSub('menu')} />;
 
   return (
     <section className="panel">
@@ -46,6 +48,10 @@ export default function Practice({ lang, onExit }: Props) {
         <button className="menu-card" onClick={() => setSub('conjugation')}>
           <strong>Conjugaison</strong>
           <span>Complète les tableaux de conjugaison du parcours (A1-B2)</span>
+        </button>
+        <button className="menu-card" onClick={() => setSub('grammar')}>
+          <strong>Quiz de grammaire</strong>
+          <span>QCM tirées des unités du parcours (A1-C2)</span>
         </button>
         <button className="menu-card" onClick={() => setSub('phrases')}>
           <strong>Exercices de phrases</strong>
