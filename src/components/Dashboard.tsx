@@ -32,7 +32,6 @@ const WIDGETS = [
 type WidgetId = (typeof WIDGETS)[number]['id'];
 
 // Libellés des paliers de fréquence (le palier N = les N premiers mots les plus fréquents).
-const TIER_LABELS: Record<number, number> = { 1: 100, 2: 250, 3: 500, 4: 1000 };
 
 export default function Dashboard({ lang, onStartSession, onOpenParcours }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
@@ -175,10 +174,15 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         ))}
       </div>
 
-      {Object.entries(stats.byTier).map(([tier, s]) => (
+      {Object.entries(stats.byTier).map(([tier, s]) => {
+        const n = Number(tier);
+        const cumul = Object.entries(stats.byTier)
+          .filter(([t]) => Number(t) <= n)
+          .reduce((acc, [, v]) => acc + v.total, 0);
+        return (
         <div key={tier} className="tier-row">
           <div className="tier-head">
-            <span>Top {TIER_LABELS[Number(tier)] ?? Number(tier) * 100} mots</span>
+            <span>Top {cumul} mots les plus fréquents</span>
             <span>
               {s.known}/{s.total} connus
             </span>
@@ -187,7 +191,8 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
             <div className="bar-fill" style={{ width: `${Math.round((s.known / s.total) * 100)}%` }} />
           </div>
         </div>
-      ))}
+        );
+      })}
 
       {message && <p className="info">{message}</p>}
     </section>
