@@ -54,11 +54,11 @@ export default function Quiz({ lang, onExit }: Props) {
 
   // Passage automatique à la question suivante après le délai réglé dans les options.
   useEffect(() => {
-    if (!rated || !settings || settings.quizNextDelaySec <= 0) return;
+    if (picked === null || !settings || settings.quizNextDelaySec <= 0) return;
     const t = setTimeout(advance, settings.quizNextDelaySec * 1000);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [rated, index, settings]);
+  }, [picked, index, settings]);
 
   const pluralForm =
     q?.lexeme.pos === 'SUBST'
@@ -166,7 +166,7 @@ export default function Quiz({ lang, onExit }: Props) {
           )}
         </div>
       )}
-      {picked !== null && rated && settings && settings.quizNextDelaySec > 0 && (
+      {picked !== null && settings && settings.quizNextDelaySec > 0 && (
         <p className="info">Question suivante dans {settings.quizNextDelaySec} s…</p>
       )}
       {picked !== null && (

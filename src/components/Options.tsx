@@ -165,18 +165,18 @@ export default function Options({ lang }: Props) {
         </div>
       </div>
       <div className="setting-row">
-        <span>Question suivante auto (quiz)</span>
-        <div className="segmented">
-          {[0, 1, 2, 3].map((n) => (
-            <button
-              key={n}
-              className={settings.quizNextDelaySec === n ? 'active' : ''}
-              onClick={() => void updateSettings({ quizNextDelaySec: n })}
-            >
-              {n === 0 ? 'manuel' : `${n} s`}
-            </button>
-          ))}
-        </div>
+        <span>Question suivante auto (quiz), en secondes (0 = manuel)</span>
+        <input
+          type="number"
+          min={0}
+          max={30}
+          className="num-input"
+          value={settings.quizNextDelaySec}
+          onChange={(e) => {
+            const v = Math.max(0, Math.min(30, Math.round(Number(e.target.value) || 0)));
+            void updateSettings({ quizNextDelaySec: v });
+          }}
+        />
       </div>
 
       <h3 className="section-title">Hors ligne</h3>
@@ -189,7 +189,7 @@ export default function Options({ lang }: Props) {
 
       <h3 className="section-title">Données</h3>
       <div className="io-row">
-        <button onClick={() => void exportJson()}>Exporter mes données (JSON)</button>
+        <button onClick={() => void exportJson()}>Exporter (JSON)</button>
         <button onClick={() => fileRef.current?.click()}>Importer un JSON</button>
         <input
           ref={fileRef}
