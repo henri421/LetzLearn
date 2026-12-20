@@ -146,6 +146,7 @@ def main() -> int:
     ap.add_argument("--max-workers", type=int, default=3)
     ap.add_argument("--max-lexemes", type=int, default=0, help="0 = tout")
     ap.add_argument("--skip", type=int, default=0, help="ignorer les N premiers mots (pour découper le build en paquets)")
+    ap.add_argument("--only", type=str, default="", help="liste de mots séparés par des virgules à rebuild seuls (rangs conservés)")
     args = ap.parse_args()
 
     out = Path(args.out)
@@ -153,6 +154,9 @@ def main() -> int:
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     words = read_words(args.words)
+    if args.only:
+        wanted = {w.strip().lower() for w in args.only.split(",") if w.strip()}
+        words = [w for w in words if w[0].lower() in wanted]
     if args.skip:
         words = words[args.skip:]
     if args.max_lexemes:

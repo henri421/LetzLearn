@@ -755,6 +755,57 @@
    "status": "draft"
   },
   {
+   "id": "en:wikt:an",
+   "lang": "en",
+   "lemma": "an",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "un, une",
+     "register": null
+    }
+   ],
+   "ipa": "ˈæn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 15,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Take an orange!",
+     "fr": "Prenez une orange.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Be an adult.",
+     "fr": "Sois un adulte.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Eat an orange.",
+     "fr": "Mange une orange.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-an.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
    "id": "en:wikt:this",
    "lang": "en",
    "lemma": "this",
@@ -961,6 +1012,164 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-Wodencafe-those.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:i",
+   "lang": "en",
+   "lemma": "i",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "Je (première personne du singulier nominatif)",
+     "register": null
+    }
+   ],
+   "ipa": "aɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 20,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "I blush.",
+     "fr": "Je devins rouge.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "I matured.",
+     "fr": "J'ai mûri.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "I hissed.",
+     "fr": "Je sifflais.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:you",
+   "lang": "en",
+   "lemma": "you",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "Tu, te, toi. Pronom de la deuxième personne du singulier",
+     "register": null
+    },
+    {
+     "gloss_fr": "Vous. Pronom de la deuxième personne du pluriel",
+     "register": null
+    }
+   ],
+   "ipa": "ju",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 21,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "You bet!",
+     "fr": "Mets-en !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "For you.",
+     "fr": "Pour toi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "You misread.",
+     "fr": "Tu as mal lu.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-you.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:he",
+   "lang": "en",
+   "lemma": "he",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "Pronom personnel sujet masculin de la troisième personne du singulier se référant à un homme",
+     "register": null
+    },
+    {
+     "gloss_fr": "Se réfère à une personne générique ou dont le genre est inconnu : , . Depuis le milieu du XX siècle, cet utilisation de est de moins en moins utilisée en faveur de ou de",
+     "register": null
+    }
+   ],
+   "ipa": "ˈhiː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 22,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "He ejaculated.",
+     "fr": "Il a éjaculé.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "He oppresses.",
+     "fr": "Il oppresse.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "He chants.",
+     "fr": "Il psalmodie.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Lirazelf-he.wav",
     "kind": "native"
    },
    "provenance": {
@@ -1187,6 +1396,57 @@
    "status": "draft"
   },
   {
+   "id": "en:wikt:me",
+   "lang": "en",
+   "lemma": "me",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "Moi, me",
+     "register": null
+    }
+   ],
+   "ipa": "miː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 27,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Me?",
+     "fr": "Moi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Touch me!",
+     "fr": "Touche-moi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Kiss me!",
+     "fr": "Embrasse-moi !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Sayoxime-me.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
    "id": "en:wikt:him",
    "lang": "en",
    "lemma": "him",
@@ -1232,6 +1492,57 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-him.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:her",
+   "lang": "en",
+   "lemma": "her",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "La, elle. Pronom de la troisième personne du singulier féminin accusatif",
+     "register": null
+    }
+   ],
+   "ipa": "hɜː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 29,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Her?",
+     "fr": "Elle ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Call her!",
+     "fr": "Appelle-la !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Help her.",
+     "fr": "Aide-la !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-her.wav",
     "kind": "native"
    },
    "provenance": {
@@ -1613,6 +1924,57 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-Wodencafe-their.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:and",
+   "lang": "en",
+   "lemma": "and",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "et",
+     "register": null
+    }
+   ],
+   "ipa": "ˈænd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 37,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "And?",
+     "fr": "Et alors ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "And after?",
+     "fr": "Et après ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "And then!",
+     "fr": "Et puis !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-and.wav",
     "kind": "native"
    },
    "provenance": {
@@ -2199,6 +2561,61 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-Vivekteraiyavt-there.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:here",
+   "lang": "en",
+   "lemma": "here",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "Ici",
+     "register": null
+    },
+    {
+     "gloss_fr": "Par ici",
+     "register": null
+    }
+   ],
+   "ipa": "hɪə̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 49,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Here.",
+     "fr": "Là !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Here!",
+     "fr": "Ici!",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Here?",
+     "fr": "Là ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vivekteraiyavt-here.wav",
     "kind": "native"
    },
    "provenance": {
@@ -15632,6 +16049,61 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-GonFreeaks-arrive.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:avoid",
+   "lang": "en",
+   "lemma": "avoid",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "éviter",
+     "register": null
+    },
+    {
+     "gloss_fr": "fuir",
+     "register": null
+    }
+   ],
+   "ipa": "əˈvɔɪd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 298,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 3,
+   "examples": [
+    {
+     "text": "Avoid moving.",
+     "fr": "Évite de bouger.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Avoid that.",
+     "fr": "Évite ça !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Avoid sweets.",
+     "fr": "Évitez les friandises.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-avoid.wav",
     "kind": "native"
    },
    "provenance": {
@@ -35876,6 +36348,57 @@
    "status": "draft"
   },
   {
+   "id": "en:wikt:fries",
+   "lang": "en",
+   "lemma": "fries",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "frites",
+     "register": null
+    }
+   ],
+   "ipa": "fɹaɪz",
+   "cefr": "A2",
+   "forms": [],
+   "freq": {
+    "rank": 680,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 4,
+   "examples": [
+    {
+     "text": "Large fries, please.",
+     "fr": "Une grande frite, s'il vous plaît.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Fried items are unhealthy.",
+     "fr": "Ce qui est frit n'est pas bon pour la santé.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "I ate some fries.",
+     "fr": "J'ai mangé des frites.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-fries.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
    "id": "en:wikt:omelette",
    "lang": "en",
    "lemma": "omelette",
@@ -44696,6 +45219,57 @@
    "status": "draft"
   },
   {
+   "id": "en:wikt:ago",
+   "lang": "en",
+   "lemma": "ago",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "il y a",
+     "register": null
+    }
+   ],
+   "ipa": "əˈɡəʊ",
+   "cefr": "A2",
+   "forms": [],
+   "freq": {
+    "rank": 848,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 4,
+   "examples": [
+    {
+     "text": "Years ago.",
+     "fr": "Les années passent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "This expired months ago.",
+     "fr": "C'est périmé depuis des mois.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "This happened years ago.",
+     "fr": "C'était il y a des années.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-ago.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
    "id": "en:wikt:tonight",
    "lang": "en",
    "lemma": "tonight",
@@ -47504,6 +48078,116 @@
    ],
    "audio": {
     "file": "File:LL-Q1860 (eng)-Grendelkhan-score.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:half",
+   "lang": "en",
+   "lemma": "half",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "moitié",
+     "register": null
+    },
+    {
+     "gloss_fr": "demi",
+     "register": null
+    }
+   ],
+   "ipa": "ˈhɑːf",
+   "cefr": "A2",
+   "forms": [],
+   "freq": {
+    "rank": 902,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 4,
+   "examples": [
+    {
+     "text": "Not half bad!",
+     "fr": "Pas mauvais du tout !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Half and half?",
+     "fr": "Moitié-moitié ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Just eat half!",
+     "fr": "Mange la moitié !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-half.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:quarter",
+   "lang": "en",
+   "lemma": "quarter",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "quart",
+     "register": null
+    },
+    {
+     "gloss_fr": "quartier",
+     "register": null
+    }
+   ],
+   "ipa": "ˈk(w)ɔːtə",
+   "cefr": "A2",
+   "forms": [],
+   "freq": {
+    "rank": 903,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 4,
+   "examples": [
+    {
+     "text": "No quarter!",
+     "fr": "Pas de quartier !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "It's quarter of.",
+     "fr": "C'est le quart.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Four quarters make one.",
+     "fr": "Quatre quarts font un.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-quarter.wav",
     "kind": "native"
    },
    "provenance": {
