@@ -72,6 +72,8 @@ export default function App() {
   const [themeFromParcours, setThemeFromParcours] = useState<string | null>(null);
 
   useEffect(() => {
+    // Stockage persistant : évite que le navigateur n'efface les audios hors ligne.
+    if (navigator.storage?.persist) void navigator.storage.persist();
     void db.meta.get('activeLang').then((entry) => {
       if (entry && typeof entry.value === 'string') setActiveLang(entry.value);
     });

@@ -1,11 +1,7 @@
-import { pipeline, env } from '@xenova/transformers';
-
 // ASR local dans le navigateur : Whisper luxembourgeois (tiny, quantized, ONNX).
 // Le modèle est téléchargé depuis Hugging Face à la première utilisation, puis mis en cache.
 // Hors ligne sans le modèle : la reconnaissance affiche une erreur gracieuse.
-
-env.allowRemoteModels = true;
-env.allowLocalModels = false;
+// @xenova/transformers est chargé en import dynamique : il reste hors du bundle principal.
 
 const MODEL_ID = 'Valnivo-labs/whisper-tiny-lb-onnx';
 
@@ -19,14 +15,23 @@ export function asrAvailable(): boolean {
   return !asrFailed;
 }
 
-function loadAsr(): Promise<AsrPipeline> {
+async function loadAsr(): Promise<AsrPipeline> {
   if (!asrPromise) {
-    asrPromise = pipeline('automatic-speech-recognition', MODEL_ID, {
-      device: 'webgpu',
-    } as Record<string, unknown>).catch((err: unknown) => {
-      console.warn('WebGPU indisponible, repli WASM', err);
-      return pipeline('automatic-speech-recognition', MODEL_ID, { device: 'wasm' } as Record<string, unknown>);
-    }) as Promise<AsrPipeline>;
+    asrPromise = (async () => {
+      const { pipeline, env } = await import('@xenova/transformers');
+      env.allowRemoteModels = true;
+      env.allowLocalModels = false;
+      try {
+        return (await pipeline('automatic-speech-recognition', MODEL_ID, {
+          device: 'webgpu',
+        } as Record<string, unknown>)) as AsrPipeline;
+      } catch (err) {
+        console.warn('WebGPU indisponible, repli WASM', err);
+        return (await pipeline('automatic-speech-recognition', MODEL_ID, {
+          device: 'wasm',
+        } as Record<string, unknown>)) as AsrPipeline;
+      }
+    })();
     asrPromise.catch(() => {
       asrFailed = true;
     });
