@@ -81,7 +81,10 @@ def tier_of(rank: int) -> int:
 
 
 def cefr_from_rank(rank: int) -> str:
-    """Niveau CECR estimé par fréquence quand le LOD n'a pas de catégorie GWS."""
+    """Niveau CECR estimé par fréquence quand le LOD n'a que GWS A1/A2 :
+    A1 <= 100 (GWS), A2 <= 300, B1 <= 1000, B2 <= 3000, C1 <= 8000, puis C2."""
+    if rank <= 100:
+        return "A1"
     if rank <= 300:
         return "A2"
     if rank <= 1000:
