@@ -7,6 +7,7 @@ import { loadSettings, type SessionSettings } from '../engine/settings';
 import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
 import { db } from '../db/database';
+import { highlightLemma } from '../engine/highlight';
 
 interface Props {
   lang: string;
@@ -176,7 +177,18 @@ export default function Session({ lang, onExit }: Props) {
           {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
           {(() => {
             const ex = item.lexeme.examples.find((e) => e.fr) ?? item.lexeme.examples[0];
-            return ex ? <p className="example-line">{ex.text}{ex.fr && <span className="example-fr"> — {ex.fr}</span>}</p> : null;
+            return ex ? (
+              <p className="example-line">
+                {highlightLemma(ex.text, item.lexeme.lemma).map((segment, i) =>
+                  segment.match ? (
+                    <strong key={i} className="example-hit">{segment.text}</strong>
+                  ) : (
+                    <span key={i}>{segment.text}</span>
+                  ),
+                )}
+                {ex.fr && <span className="example-fr"> — {ex.fr}</span>}
+              </p>
+            ) : null;
           })()}
           {item.lexeme.audio?.file && pack && (
             <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} autoPlay />

@@ -4,6 +4,7 @@ import { loadPack } from '../engine/packLoader';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import AudioButton from './AudioButton';
 import { db } from '../db/database';
+import { highlightLemma } from '../engine/highlight';
 
 interface Props {
   lang: string;
@@ -119,7 +120,17 @@ export default function Quiz({ lang, onExit }: Props) {
             {' — '}
             {q.lexeme.senses[0].gloss_fr}
           </p>
-          {q.lexeme.examples[0] && <p className="example-line">{q.lexeme.examples[0].text}</p>}
+          {q.lexeme.examples[0] && (
+            <p className="example-line">
+              {highlightLemma(q.lexeme.examples[0].text, q.lexeme.lemma).map((segment, i) =>
+                segment.match ? (
+                  <strong key={i} className="example-hit">{segment.text}</strong>
+                ) : (
+                  <span key={i}>{segment.text}</span>
+                ),
+              )}
+            </p>
+          )}
           {!rated && (
             <div className="rating-row">
               {['Encore', 'Difficile', 'Bien', 'Facile'].map((label) => (

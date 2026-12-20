@@ -642,6 +642,11 @@ h2 {
 .example-fr {
   color: var(--ink);
 }
+
+.example-hit {
+  color: var(--ink);
+  font-weight: 700;
+}
 /* --- cartes menu (S'entraîner, parcours) --- */
 .menu {
   display: grid;
