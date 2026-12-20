@@ -111,14 +111,14 @@ export default function Themes({ lang, onExit, initialThemeId }: Props) {
                     const done = progress[t.id] ?? 0;
                     return (
                       <button key={t.id} className="theme-card" onClick={() => setSelected(t)}>
-                        <span className="theme-icon">{t.title.charAt(0)}</span>
                         <span className="theme-body">
-                          <strong>{t.title}<span className="level-badge">{t.cefr}</span></strong>
+                          <strong>{t.title}</strong>
                           <span className="theme-context">{t.context}</span>
                           <span className="theme-progress">
                             {done > 0 ? `Rejoué ${done}/${total} étapes` : `${total} étapes de dialogue`}
                           </span>
                         </span>
+                        <span className="level-badge">{t.cefr}</span>
                       </button>
                     );
                   })}

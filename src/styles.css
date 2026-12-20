@@ -523,19 +523,6 @@ button.link {
   box-shadow: var(--shadow);
 }
 
-.theme-icon {
-  width: 2rem;
-  height: 2rem;
-  border-radius: 0.55rem;
-  background: var(--accent-soft);
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  flex-shrink: 0;
-}
-
 .theme-body {
   display: flex;
   flex-direction: column;
@@ -894,12 +881,17 @@ h2 {
   background: var(--accent-soft);
   color: var(--accent);
   border: 1px solid var(--accent);
-  border-radius: 999px;
-  padding: 0.1rem 0.6rem;
+  border-radius: 0.45rem;
+  padding: 0.15rem 0.55rem;
   font-size: 0.75rem;
   font-weight: 700;
   margin-left: 0.5rem;
   vertical-align: middle;
+}
+
+.theme-card .level-badge {
+  margin-left: auto;
+  flex-shrink: 0;
 }
 
 .setting-row {
