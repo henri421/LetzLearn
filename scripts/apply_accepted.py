@@ -19,5 +19,5 @@ for lex in items:
         lex["accepted_answers"] = [a for a in merged if a != lex["lemma"]]
         count += 1
 
-pack_path.write_text(json.dumps(pack, ensure_ascii=False), encoding="utf-8")
+pack_path.write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"accepted_answers appliqués à {count} lexèmes")
