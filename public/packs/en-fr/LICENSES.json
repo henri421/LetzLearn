@@ -1,0 +1,23 @@
+{
+ "pack": "en-fr",
+ "sources": [
+  {
+   "name": "Wiktionary (en.wiktionary.org)",
+   "license": "CC-BY-SA-4.0",
+   "url": "https://en.wiktionary.org",
+   "content": "lemmes, POS, IPA, traductions FR"
+  },
+  {
+   "name": "Tatoeba",
+   "license": "CC-BY-2.0",
+   "url": "https://tatoeba.org",
+   "content": "phrases d'exemple alignées eng -> fra"
+  },
+  {
+   "name": "Lingua Libre (Wikimedia Commons)",
+   "license": "CC-BY-SA-4.0",
+   "url": "https://commons.wikimedia.org",
+   "content": "audios de prononciation des mots"
+  }
+ ]
+}

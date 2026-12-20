@@ -8,7 +8,10 @@ import Dashboard from './components/Dashboard';
 import Options from './components/Options';
 import { dismissUpdate, fetchRemoteVersion, isNewerVersionAvailable } from './engine/version';
 
-const AVAILABLE_LANGS = [{ code: 'lb', name: 'Lëtzebuergesch' }] as const;
+const AVAILABLE_LANGS = [
+  { code: 'lb', name: 'Lëtzebuergesch' },
+  { code: 'en', name: 'English' },
+] as const;
 
 type View = 'dashboard' | 'session' | 'themes' | 'practice' | 'parcours' | 'options';
 
