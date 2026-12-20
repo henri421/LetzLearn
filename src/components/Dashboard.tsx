@@ -4,11 +4,19 @@ import { loadPack } from '../engine/packLoader';
 import { computeStats, type LangStats } from '../engine/progress';
 import { db } from '../db/database';
 import { loadSettings, saveSettings, type SessionSettings } from '../engine/settings';
+import { validateParcours } from '../schema/parcours';
+import { themePackSchema } from '../schema/theme';
+import { currentUnit } from '../engine/parcoursProgress';
 
 interface Props {
   lang: string;
   onStartSession: () => void;
   onOpenParcours: () => void;
+}
+
+interface ParcoursSummary {
+  label: string;
+  resumable: boolean;
 }
 
 const EXPORT_MAX_BYTES = 5 * 1024 * 1024;
@@ -31,7 +39,7 @@ const TIER_LABELS: Record<number, number> = { 1: 100, 2: 250, 3: 500, 4: 1000 };
 export default function Dashboard({ lang, onStartSession, onOpenParcours }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
-  const [parcoursProgress, setParcoursProgress] = useState<string | null>(null);
+  const [parcoursSummary, setParcoursSummary] = useState<ParcoursSummary | null>(null);
   const [sessionSettings, setSessionSettings] = useState<SessionSettings | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
@@ -39,6 +47,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
+    setParcoursSummary(null);
     void (async () => {
       const p = await loadPack(lang);
       setPack(p);
@@ -48,12 +57,36 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         setVisible(saved.value as WidgetId[]);
       }
       setSessionSettings(await loadSettings(lang));
-      const res = await fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`);
-      if (res.ok) {
-        const p = (await res.json()) as { units: unknown[] };
-        const doneMeta = await db.meta.get(`parcours:done:${lang}`);
-        const doneCount = Array.isArray(doneMeta?.value) ? (doneMeta.value as string[]).length : 0;
-        setParcoursProgress(`${doneCount}/${p.units.length} unités`);
+      try {
+        const [parcoursRes, themesRes, meta] = await Promise.all([
+          fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`),
+          fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/themes.json`),
+          db.meta.toArray(),
+        ]);
+        if (!parcoursRes.ok || !themesRes.ok) throw new Error('Parcours indisponible');
+
+        const parcours = validateParcours(await parcoursRes.json());
+        const themes = themePackSchema.parse(await themesRes.json()).themes;
+        const doneValue = meta.find((entry) => entry.key === `parcours:done:${lang}`)?.value;
+        const done = Array.isArray(doneValue)
+          ? doneValue.filter((id): id is string => typeof id === 'string')
+          : [];
+        const themeDone: Record<string, number> = {};
+        const themePrefix = `theme:done:${lang}:`;
+        for (const entry of meta) {
+          if (entry.key.startsWith(themePrefix) && typeof entry.value === 'number') {
+            themeDone[entry.key.slice(themePrefix.length)] = entry.value;
+          }
+        }
+
+        const current = currentUnit(parcours, done, themes, themeDone);
+        setParcoursSummary(
+          current
+            ? { label: `Reprendre à l'unité ${current.index + 1} : ${current.unit.title}`, resumable: true }
+            : { label: 'Parcours terminé', resumable: false },
+        );
+      } catch {
+        setParcoursSummary({ label: 'Parcours indisponible', resumable: false });
       }
     })();
   }, [lang]);
@@ -166,9 +199,31 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       </button>
 
       <button className="menu-card parcours-card" onClick={onOpenParcours}>
-        <strong>Ton parcours</strong>
-        <span>{parcoursProgress ? `Unités terminées : ${parcoursProgress}` : 'Unités ordonnées, déblocage progressif'}</span>
+        <span className="parcours-text">
+          <strong>Ton parcours</strong>
+          <span className="parcours-subtitle">{parcoursSummary?.label ?? 'Chargement du parcours…'}</span>
+        </span>
+        {parcoursSummary?.resumable && <span className="unit-cta">Reprendre</span>}
       </button>
+
+      <h3 className="section-title">Cette semaine</h3>
+      <div className="week-recap" role="group" aria-label="Minutes de pratique par jour cette semaine">
+        <div className="week-bars">
+          {stats.weekByDay.map((day, i) => (
+            <div key={i} className="week-day">
+              <div
+                className={day.isToday ? 'week-bar today' : day.minutes === 0 ? 'week-bar empty' : 'week-bar'}
+                style={{ height: `${day.minutes === 0 ? 4 : Math.min(64, 10 + day.minutes * 3)}px` }}
+                role="img"
+                aria-label={`Jour ${i + 1} : ${day.minutes} min`}
+                title={`${day.minutes} min`}
+              />
+              <span className={day.isToday ? 'week-label today' : 'week-label'}>{day.label}</span>
+            </div>
+          ))}
+        </div>
+        <p className="info">{stats.weekMinutes} min cette semaine, série de {stats.streakDays} jours</p>
+      </div>
 
       {editing && (
         <div className="widget-picker">

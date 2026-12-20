@@ -7,6 +7,7 @@ import { loadSettings, type SessionSettings } from '../engine/settings';
 import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
 import { db } from '../db/database';
+import { highlightLemma } from '../engine/highlight';
 
 interface Props {
   lang: string;
@@ -104,7 +105,8 @@ export default function Session({ lang, onExit }: Props) {
       setPhase('answer');
       setCorrect(null);
       // M3 : une carte notée Again revient dans la session, après ~againDelayMin positions.
-      if (grade === 1 && settings) {
+      const willRepeat = grade === 1 && settings !== null;
+      if (willRepeat) {
         const back = Math.max(1, Math.round(settings.againDelayMin / 2));
         setItems((prev) => {
           const next = [...prev];
@@ -113,9 +115,9 @@ export default function Session({ lang, onExit }: Props) {
         });
       }
       setIndex((i) => i + 1);
-      if (index + 1 >= items.length) setPhase('done');
+      if (index + 1 >= items.length + (willRepeat ? 1 : 0)) setPhase('done');
     },
-    [pack, item, items.length, index, lang],
+    [pack, item, items.length, index, lang, rated, settings],
   );
 
   const done = useMemo(() => phase === 'done', [phase]);
@@ -138,16 +140,55 @@ export default function Session({ lang, onExit }: Props) {
 
   return (
     <section className="panel">
-      <p className="progress-line">
-        Carte {index + 1} / {items.length} — {item.kind === 'new' ? 'nouveau mot' : 'à revoir'}
-      </p>
+      <div className="segments-row">
+        {items.length <= 40 ? (
+          <div
+            className="segments"
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={items.length}
+            aria-valuenow={index}
+            aria-valuetext={`Carte ${index + 1} sur ${items.length}`}
+            aria-label="Progression de la session"
+          >
+            {items.map((_, i) => (
+              <span key={i} className={i < index ? 'segment done' : i === index ? 'segment current' : 'segment'} />
+            ))}
+          </div>
+        ) : (
+          <div
+            className="bar segments-continuous"
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={items.length}
+            aria-valuenow={index}
+            aria-valuetext={`Carte ${index + 1} sur ${items.length}`}
+            aria-label="Progression de la session"
+          >
+            <div className="bar-fill" style={{ width: `${(index / items.length) * 100}%` }} />
+          </div>
+        )}
+        <span className="segments-count">{index + 1} / {items.length}</span>
+      </div>
+      <p className="progress-line">{item.kind === 'new' ? 'Nouveau mot' : 'À revoir'}</p>
       <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
       {phase === 'feedback' && (
         <>
           {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
           {(() => {
             const ex = item.lexeme.examples.find((e) => e.fr) ?? item.lexeme.examples[0];
-            return ex ? <p className="example-line">{ex.text}{ex.fr && <span className="example-fr"> — {ex.fr}</span>}</p> : null;
+            return ex ? (
+              <p className="example-line">
+                {highlightLemma(ex.text, item.lexeme.lemma).map((segment, i) =>
+                  segment.match ? (
+                    <strong key={i} className="example-hit">{segment.text}</strong>
+                  ) : (
+                    <span key={i}>{segment.text}</span>
+                  ),
+                )}
+                {ex.fr && <span className="example-fr"> — {ex.fr}</span>}
+              </p>
+            ) : null;
           })()}
           {item.lexeme.audio?.file && pack && (
             <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} autoPlay />

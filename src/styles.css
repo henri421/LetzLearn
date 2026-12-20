@@ -2,7 +2,7 @@
   --bg: #ffffff;
   --surface: #ffffff;
   --ink: #1c2420;
-  --muted: #7a8781;
+  --muted: #6b7771;
   --accent: #2f5d50;
   --accent-soft: #e8f0ed;
   --accent-ink: #ffffff;
@@ -190,6 +190,49 @@ button.link {
   margin: 0 0 0.5rem;
 }
 
+.segments-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.segments {
+  flex: 1;
+  display: flex;
+  gap: 3px;
+  min-width: 0;
+}
+
+.segment {
+  flex: 1;
+  height: 6px;
+  border-radius: 2px;
+  background: #efede6;
+}
+
+.segment.done {
+  background: var(--accent);
+}
+
+.segment.current {
+  background: #93b3a8;
+}
+
+.segments-count {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.segments-continuous {
+  flex: 1;
+  width: auto;
+}
+
+.segments-row + .progress-line {
+  margin: 0.4rem 0 0;
+}
+
 .feedback {
   margin-top: 1rem;
   padding: 1rem;
@@ -320,6 +363,59 @@ button.link {
   align-items: center;
   gap: 0.4rem;
   cursor: pointer;
+}
+
+.week-recap {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 0.9rem 0.6rem;
+}
+
+.week-bars {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.5rem;
+  align-items: end;
+  height: 5.25rem;
+}
+
+.week-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  height: 100%;
+}
+
+.week-bar {
+  width: 100%;
+  border-radius: 0.4rem;
+  background: var(--accent);
+}
+
+.week-bar.empty {
+  background: #efede6;
+}
+
+.week-bar.today {
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+}
+
+.week-label {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: var(--muted);
+}
+
+.week-label.today {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.week-recap .info {
+  margin: 0.5rem 0 0;
 }
 
 .stat-grid {
@@ -546,6 +642,11 @@ h2 {
 .example-fr {
   color: var(--ink);
 }
+
+.example-hit {
+  color: var(--ink);
+  font-weight: 700;
+}
 /* --- cartes menu (S'entraîner, parcours) --- */
 .menu {
   display: grid;
@@ -577,6 +678,29 @@ h2 {
 .parcours-card {
   margin-top: 0.75rem;
   width: 100%;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.parcours-card .parcours-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  color: var(--ink);
+}
+
+.menu-card .parcours-subtitle {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.menu-card .unit-cta {
+  display: inline-flex;
+  color: var(--accent-ink);
+  font-size: 0.85rem;
 }
 
 /* --- volets thèmes (catégories -> sous-thèmes) --- */
@@ -656,12 +780,12 @@ h2 {
 }
 
 .check-circle.filled {
-  background: #2563eb;
-  border-color: #2563eb;
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .check-mark {
-  color: #ffffff;
+  color: var(--accent-ink);
   font-size: 0.85rem;
   line-height: 1;
 }
@@ -672,6 +796,7 @@ h2 {
   align-items: center;
   gap: 0.8rem;
   width: 100%;
+  min-width: 0;
   text-align: left;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -683,11 +808,11 @@ h2 {
 
 .unit-card.current {
   border-color: var(--accent);
-  background: var(--accent-soft);
+  background: var(--surface);
 }
 
 .unit-card.done {
-  opacity: 0.75;
+  opacity: 1;
 }
 
 .unit-card.locked {
@@ -699,8 +824,8 @@ h2 {
   width: 2rem;
   height: 2rem;
   border-radius: 0.55rem;
-  background: #2563eb;
-  color: #fff;
+  background: var(--accent-soft);
+  color: var(--accent);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -709,16 +834,35 @@ h2 {
 }
 
 .unit-card.done .unit-state {
-  background: var(--ok);
+  background: var(--accent-soft);
+  color: var(--accent);
 }
 
 .unit-card.locked .unit-state {
   background: #c9c5ba;
+  color: var(--accent-ink);
 }
 
 .unit-body {
   display: flex;
+  flex: 1;
   flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.unit-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .lesson-point {
