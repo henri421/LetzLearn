@@ -250,7 +250,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(REPO / "public/packs/lb-fr/parcours.json"))
     args = ap.parse_args()
-    doc = {"schema_version": 1, "lang": "lb", "source_lang": "fr", "units": UNITS}
+    units = [{**u, "cefr": UNIT_CEFR[u["id"]]} for u in UNITS]
+    doc = {"schema_version": 1, "lang": "lb", "source_lang": "fr", "units": units}
     Path(args.out).write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(UNITS)} unités écrites dans {args.out}")
     return 0

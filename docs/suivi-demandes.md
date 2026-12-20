@@ -15,6 +15,8 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 ## Contenu / niveaux
 - [x] 11 thèmes généraux avec sous-thèmes en accordéon (catégories Vie quotidienne / Travail)
 - [x] 16 unités de parcours avec badges CEFR, tableaux de conjugaison
+- [x] Parcours : aucune unité verrouillée (tout est ouvert, ordre indicatif + « Reprendre »)
+- [x] Options de révision UNIQUEMENT dans la page Paramètres (retirées du dashboard)
 - [x] Badges CEFR sur thèmes/unités/grammaire — PAS sur les paliers « Top N mots » (séparés)
 - [x] Niveaux CECR A1 à C2 (pas seulement A1/A2)
 - [x] Réponses insensibles à la casse (majuscule oubliée jamais pénalisée)

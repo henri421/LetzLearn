@@ -13,7 +13,8 @@
     "Wéi geet et? / Gutt, merci. An dir?",
     "Ech heeschen ... / Wéi heescht dir? / Ech kommen aus ...",
     "Vouvoiement : dir (comme l'allemand ihr, mais aussi politesse)."
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": "u2-prononciation",
@@ -24,7 +25,8 @@
     "ë = voyelle centrale (ech, Frënd, fënnef) ; é = é fermé (Kéis) ; ä = è ouvert (Äddi, Mäerz).",
     "ch = guttural allemand (ech, Nuecht) ; sch = ch français (schaffen, schéin).",
     "w se prononce v (Waasser = « vaasser »)."
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": "u3-sinn-hunn",
@@ -72,7 +74,8 @@
       "hunn"
      ]
     ]
-   }
+   },
+   "cefr": "A1"
   },
   {
    "id": "u4-present",
@@ -114,7 +117,8 @@
       "kucken"
      ]
     ]
-   }
+   },
+   "cefr": "A1"
   },
   {
    "id": "u5-questions",
@@ -125,7 +129,8 @@
     "wat, wien, wou, wéini, wéi, firwat en tête, puis le verbe : Wat maachs du?",
     "Question oui/non : inversion sujet-verbe (Schaffs du haut?).",
     "Négation : net après le verbe (Ech verstinn net) ; keen/keng pour nier un nom."
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": "u6-articles",
@@ -136,7 +141,8 @@
     "Défini : de/den (masculin), d' (féminin et neutre) : de Mann, d'Fra, d'Kand.",
     "Indéfini : en (masc.), eng (fém.), en (neutre).",
     "Règle de l'Eifel : le -n final tombe devant la plupart des consonnes (den Auto → de Bus)."
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": "u7-nombres",
@@ -147,7 +153,8 @@
     "eent, zwee, dräi, véier, fënnef, sechs, siwen, aacht, néng, zéng ; eelef, zwielef ; zwanzeg, drësseg.",
     "Jours : Méindeg, Dënschdeg, Mëttwoch, Donneschdeg, Freideg, Samschdeg, Sonndeg.",
     "Wéi vill Auer ass et? → Et ass dräi Auer."
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": "u8-modaux",
@@ -203,7 +210,8 @@
       "wëllen"
      ]
     ]
-   }
+   },
+   "cefr": "A2"
   },
   {
    "id": "u9-travail",
@@ -214,7 +222,8 @@
     "Ech schaffen op engem Projet. / Ech hunn eng Fro. / Mir hunn haut eng Reunioun.",
     "Kënnt dir mir dat erklären? / Kënnt dir dat widderhuelen, wann ech gelift?",
     "Ech verstinn dat net ganz. / Wéini ass den Termin? / Kee Problem."
-   ]
+   ],
+   "cefr": "A2"
   },
   {
    "id": "u10-particules",
@@ -225,7 +234,8 @@
     "ufänken → Ech fänken um aacht Auer un. ; opstoen → Ech stinn fréi op.",
     "ophalen → Ech halen elo op. ; zeréckkommen → Ech kommen muer zeréck.",
     "Avec un modal, le verbe reste à l'infinitif (soudé) : Ech muss fréi opstoen."
-   ]
+   ],
+   "cefr": "A2"
   },
   {
    "id": "u11-futur",
@@ -236,21 +246,24 @@
     "Le présent + un mot de temps suffit : Ech schaffen muer.",
     "Intention immédiate : ginn + infinitif (Ech ginn elo schaffen).",
     "Futur explicite : wäerten + infinitif (Ech wäert muer do sinn)."
-   ]
+   ],
+   "cefr": "A2"
   },
   {
    "id": "u12-themes-quotidien",
    "kind": "themes",
    "title": "Scènes de la vie quotidienne",
    "subtitle": "Café, boulangerie, chemin, médecin",
-   "theme_category": "Vie quotidienne"
+   "theme_category": "Vie quotidienne",
+   "cefr": "A1"
   },
   {
    "id": "u13-themes-travail",
    "kind": "themes",
    "title": "Scènes au travail",
    "subtitle": "Bureau, réunion, rendez-vous, congé",
-   "theme_category": "Travail"
+   "theme_category": "Travail",
+   "cefr": "A2"
   },
   {
    "id": "u14-pronoms",
@@ -296,7 +309,8 @@
       "vous"
      ]
     ]
-   }
+   },
+   "cefr": "A1"
   },
   {
    "id": "u15-perfekt",
@@ -307,7 +321,8 @@
     "Auxiliaire sinn ou hunn au présent + participe passé en fin de phrase.",
     "Ech si mam Bus komm (venir). Ech hunn e Buch kaaft (kafen).",
     "Attention :hun + participe, sinn + participe selon le verbe (mouvement/état -> sinn)."
-   ]
+   ],
+   "cefr": "A2"
   },
   {
    "id": "u16-negation",
@@ -317,7 +332,8 @@
    "points": [
     "net = ne … pas, placé après le verbe : Ech verstinn net.",
     "Pour nier un nom : keen (masc.), keng (fém.), keen (neutre) : Ech hunn keng Zäit."
-   ]
+   ],
+   "cefr": "A1"
   }
  ]
 }

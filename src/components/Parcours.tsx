@@ -114,15 +114,13 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
       <div className="theme-list">
         {parcours.units.map((u, i) => {
           const uDone = isUnitDone(u, done, themes, themeDone);
-          const locked = i > firstUndone;
           return (
             <button
               key={u.id}
-              className={uDone ? 'unit-card done' : locked ? 'unit-card locked' : 'unit-card current'}
-              disabled={locked}
+              className={uDone ? 'unit-card done' : i === firstUndone ? 'unit-card current' : 'unit-card'}
               onClick={() => setSelected(u)}
             >
-              <span className="unit-state">{uDone ? '✓' : locked ? '🔒' : `${i + 1}`}</span>
+              <span className="unit-state">{uDone ? '✓' : `${i + 1}`}</span>
               <span className="unit-body">
                 <strong>{u.title}<span className="level-badge">{u.cefr}</span></strong>
                 <span className="theme-context">{u.subtitle}</span>

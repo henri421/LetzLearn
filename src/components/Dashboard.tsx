@@ -3,7 +3,6 @@ import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { computeStats, type LangStats } from '../engine/progress';
 import { db } from '../db/database';
-import { loadSettings, saveSettings, type SessionSettings } from '../engine/settings';
 import { validateParcours } from '../schema/parcours';
 import { themePackSchema } from '../schema/theme';
 import { currentUnit } from '../engine/parcoursProgress';
@@ -40,7 +39,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [pack, setPack] = useState<Pack | null>(null);
   const [stats, setStats] = useState<LangStats | null>(null);
   const [parcoursSummary, setParcoursSummary] = useState<ParcoursSummary | null>(null);
-  const [sessionSettings, setSessionSettings] = useState<SessionSettings | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
@@ -56,7 +54,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       if (saved && Array.isArray(saved.value)) {
         setVisible(saved.value as WidgetId[]);
       }
-      setSessionSettings(await loadSettings(lang));
       try {
         const [parcoursRes, themesRes, meta] = await Promise.all([
           fetch(`${import.meta.env.BASE_URL}packs/${lang}-fr/parcours.json`),
@@ -103,13 +100,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
     const next = visible.includes(id) ? visible.filter((w) => w !== id) : [...visible, id];
     setVisible(next);
     await db.meta.put({ key: `dashboard:widgets:${lang}`, value: next });
-  }
-
-  async function updateSettings(patch: Partial<SessionSettings>) {
-    if (!sessionSettings) return;
-    const next = { ...sessionSettings, ...patch };
-    setSessionSettings(next);
-    await saveSettings(lang, patch);
   }
 
   const [offlineProgress, setOfflineProgress] = useState<string | null>(null);
@@ -271,54 +261,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
           </div>
         </div>
       ))}
-
-      {sessionSettings && (
-        <div className="settings-panel">
-          <h3 className="section-title">Révision</h3>
-          <div className="setting-row">
-            <span>Nouvelles cartes / jour</span>
-            <div className="segmented">
-              {[5, 10, 15, 20].map((n) => (
-                <button
-                  key={n}
-                  className={sessionSettings.newPerDay === n ? 'active' : ''}
-                  onClick={() => void updateSettings({ newPerDay: n })}
-                >
-                  {n}
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="setting-row">
-            <span>Carte ratée revient après (min)</span>
-            <div className="segmented">
-              {[1, 5, 10, 30].map((n) => (
-                <button
-                  key={n}
-                  className={sessionSettings.againDelayMin === n ? 'active' : ''}
-                  onClick={() => void updateSettings({ againDelayMin: n })}
-                >
-                  {n}
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="setting-row">
-            <span>Durée max de session (min)</span>
-            <div className="segmented">
-              {[5, 10, 15, 30].map((n) => (
-                <button
-                  key={n}
-                  className={sessionSettings.maxMinutes === n ? 'active' : ''}
-                  onClick={() => void updateSettings({ maxMinutes: n })}
-                >
-                  {n}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
 
       <div className="io-row">
         <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
