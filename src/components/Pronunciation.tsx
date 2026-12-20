@@ -1,3 +1,5 @@
+const BASE = import.meta.env.BASE_URL;
+
 import { useEffect, useRef, useState } from 'react';
 import type { Pack, Lexeme } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
@@ -133,7 +135,7 @@ export default function Pronunciation({ lang, onExit }: Props) {
   }
 
   const w = words[index];
-  const audioUrl = `/packs/${pack.lang}-${pack.source_lang}/audio/${w.audio?.file}`;
+  const audioUrl = `${BASE}packs/${pack.lang}-${pack.source_lang}/audio/${w.audio?.file}`;
 
   return (
     <section className="panel">

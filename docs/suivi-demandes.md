@@ -36,6 +36,7 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## Technique
 - [x] PWA locale (Dexie/IndexedDB), déploiement GitHub Pages
+- [x] Fix URLs audio : préfixe /LetzLearn/ (BASE) partout — les audios ne passaient pas en ligne (404)
 - [x] Boucle de vérification de version (build id) + bannière « Nouvelle version — Recharger » à l'ouverture et en horaire
 - [x] Licence All Rights Reserved
 - [ ] Traductions des 273 exemples palier 1 (`content-src/examples_palier1_a_traduire.txt`)
