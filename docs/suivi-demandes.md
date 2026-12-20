@@ -17,6 +17,8 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## Contenu / niveaux
 - [x] 19 thèmes-scénarios avec dialogues et phrases clés (Vie quotidienne, Travail, Déplacements, Santé, Voyage) — le quiz filtre par thème
+- [x] Chaque thème a son point de grammaire (GRAMMAR_POINTS)
+- [x] 9 fiches de grammaire téléchargeables (HTML imprimable/PDF) dans Parcours, générées par scripts/build_fiches.py
 - [x] 16 unités de parcours avec badges CEFR, tableaux de conjugaison
 - [x] Parcours : aucune unité verrouillée (tout est ouvert, ordre indicatif + « Reprendre »)
 - [x] Options de révision UNIQUEMENT dans la page Paramètres (retirées du dashboard)

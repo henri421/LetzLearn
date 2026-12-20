@@ -12,6 +12,18 @@ interface Props {
 
 const BASE = import.meta.env.BASE_URL;
 
+const FICHES = [
+  { href: 'a1-articles-genre.html', title: 'Articles et genre', cefr: 'A1', resume: 'de / d’ / en, règle de l’Eifel' },
+  { href: 'a1-pluriels.html', title: 'Les pluriels des noms', cefr: 'A1', resume: '-en, -er + umlaut, inchangés' },
+  { href: 'a1-sinn-hunn.html', title: 'sinn et hunn', cefr: 'A1', resume: 'être et avoir' },
+  { href: 'a1-present.html', title: 'Le présent régulier', cefr: 'A1', resume: 'terminaisons, -t intercalé' },
+  { href: 'a1-questions.html', title: 'Poser des questions', cefr: 'A1', resume: 'wéi, wou, wéini + inversion' },
+  { href: 'a1-negation.html', title: 'La négation', cefr: 'A1', resume: 'net, keen' },
+  { href: 'a2-parfait.html', title: 'Le passé composé (Perfekt)', cefr: 'A2', resume: 'hunn + participe, particules' },
+  { href: 'a2-modaux.html', title: 'Les verbes modaux', cefr: 'A2', resume: 'kënnen, wëllen, mussen… infinitif en fin' },
+  { href: 'a2-pronoms.html', title: 'Les pronoms personnels', cefr: 'A2', resume: 'sujet, accusatif, datif' },
+];
+
 export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const [parcours, setParcours] = useState<Parcours | null>(null);
   const [themes, setThemes] = useState<Theme[] | null>(null);
@@ -130,6 +142,20 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
           );
         })}
       </div>
+      <h3 className="section-title">Fiches de grammaire (téléchargeables)</h3>
+      <div className="theme-list">
+        {FICHES.map((f) => (
+          <a key={f.href} className="unit-card" href={`${BASE}fiches/${f.href}`} download>
+            <span className="unit-state">↓</span>
+            <span className="unit-body">
+              <strong>{f.title}</strong>
+              <span className="theme-context">{f.resume}</span>
+            </span>
+            <span className="level-badge">{f.cefr}</span>
+          </a>
+        ))}
+      </div>
+
       <button className="link" onClick={onBack}>
         Retour
       </button>

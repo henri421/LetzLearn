@@ -872,7 +872,7 @@
   },
   {
    "id": "theme-restaurant",
-   "grammar": null,
+   "grammar": "Commander : ech hätt gär … ; l'addition (d'Rechnung).",
    "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Au restaurant",
@@ -973,7 +973,7 @@
   },
   {
    "id": "theme-gare",
-   "grammar": null,
+   "grammar": "Horaires : de Zuch fiert ëm … Auer ; quai (Gleis).",
    "cefr": "A1",
    "category": "Déplacements",
    "title": "À la gare",
@@ -1061,7 +1061,7 @@
   },
   {
    "id": "theme-dokter",
-   "grammar": null,
+   "grammar": "Décrire des symptômes : ech fille mech krank ; Schmerz (wéi/wou).",
    "cefr": "A1",
    "category": "Santé",
    "title": "Chez le médecin",
@@ -1139,7 +1139,7 @@
   },
   {
    "id": "theme-banque",
-   "grammar": null,
+   "grammar": "Argent : Sue andezahlen / ofhiewen ; wann ech gelift (poli).",
    "cefr": "A2",
    "category": "Vie quotidienne",
    "title": "À la banque",
@@ -1209,7 +1209,7 @@
   },
   {
    "id": "theme-telefon",
-   "grammar": null,
+   "grammar": "Au téléphone : ech ruffen dech erëm un ; bis muer.",
    "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Un appel téléphonique",
@@ -1288,7 +1288,7 @@
   },
   {
    "id": "theme-wieder",
-   "grammar": null,
+   "grammar": "Parler du temps : et schéngt / et reent ; muer soll et … ginn.",
    "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Parler de la météo",
@@ -1360,7 +1360,7 @@
   },
   {
    "id": "theme-hotel",
-   "grammar": null,
+   "grammar": "Réserver : ech hätt gär en Zëmmer fir zwou Nuechten.",
    "cefr": "A2",
    "category": "Voyage",
    "title": "Réserver une chambre d'hôtel",
@@ -1439,7 +1439,7 @@
   },
   {
    "id": "theme-travail",
-   "grammar": null,
+   "grammar": "Horaires de travail : meng Aarbecht fänkt ëm … Auer un.",
    "cefr": "A2",
    "category": "Travail",
    "title": "Une journée au bureau",

@@ -52,6 +52,14 @@ GRAMMAR_POINTS = {
     "theme-marche": "Politeness et prix : wéi vill kascht dat?",
     "theme-transport": "Futur proche avec goen/kommen + heure.",
     "theme-telephone": "Se présenter au téléphone ; fixer un rendez-vous.",
+    "theme-restaurant": "Commander : ech hätt gär … ; l'addition (d'Rechnung).",
+    "theme-gare": "Horaires : de Zuch fiert ëm … Auer ; quai (Gleis).",
+    "theme-dokter": "Décrire des symptômes : ech fille mech krank ; Schmerz (wéi/wou).",
+    "theme-banque": "Argent : Sue andezahlen / ofhiewen ; wann ech gelift (poli).",
+    "theme-telefon": "Au téléphone : ech ruffen dech erëm un ; bis muer.",
+    "theme-wieder": "Parler du temps : et schéngt / et reent ; muer soll et … ginn.",
+    "theme-hotel": "Réserver : ech hätt gär en Zëmmer fir zwou Nuechten.",
+    "theme-travail": "Horaires de travail : meng Aarbecht fänkt ëm … Auer un.",
 }
 
 SCENES = [
