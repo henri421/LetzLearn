@@ -31,6 +31,14 @@ const FICHES = [
   { href: 'b2-plus-que-parfait.html', title: 'Le plus-que-parfait', cefr: 'B2', resume: 'hat + participe' },
   { href: 'b2-passif.html', title: 'La voix passive', cefr: 'B2', resume: 'ginn + participe, vun' },
   { href: 'b2-connecteurs.html', title: 'Les connecteurs logiques', cefr: 'B2', resume: 'well, dofir, obwuel, awer' },
+  { href: 'c1-registres.html', title: 'Les registres de langue', cefr: 'C1', resume: 'soutenu / neutre / familier' },
+  { href: 'c1-nominalisations.html', title: 'Nominalisations', cefr: 'C1', resume: 'verbe → nom' },
+  { href: 'c1-connecteurs-avances.html', title: 'Connecteurs avancés', cefr: 'C1', resume: 'néngemoluer, wat…ugeet' },
+  { href: 'c1-passif-avance.html', title: 'Passif avancé', cefr: 'C1', resume: 'ginn vs sinn + participe' },
+  { href: 'c2-idiomes.html', title: 'Idiomes et expressions', cefr: 'C2', resume: 'expressions imagées' },
+  { href: 'c2-proverbes.html', title: 'Proverbes luxembourgeois', cefr: 'C2', resume: 'sagesses populaires' },
+  { href: 'c2-style-soutenu.html', title: 'Style soutenu administratif', cefr: 'C2', resume: 'formules de lettre' },
+  { href: 'c2-nuances.html', title: 'Nuances fines de sens', cefr: 'C2', resume: 'schonn / eréischt' },
 ];
 
 export default function Parcours({ lang, onBack, onOpenTheme }: Props) {

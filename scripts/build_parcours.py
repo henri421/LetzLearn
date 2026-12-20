@@ -41,7 +41,17 @@ UNIT_CEFR = {
     "u23-plus-que-parfait": "B2",
     "u24-connecteurs": "B2",
     "u25-passif": "B2",
-    "u26-hypotheses": "B2"
+    "u26-hypotheses": "B2",
+    "u27-registres": "C1",
+    "u28-nominalisations": "C1",
+    "u29-subjonctif-avance": "C1",
+    "u30-connecteurs-avances": "C1",
+    "u31-passif-avance": "C1",
+    "u32-ellipse": "C1",
+    "u33-idiomes": "C2",
+    "u34-proverbes": "C2",
+    "u35-style-soutenu": "C2",
+    "u36-nuances": "C2"
 }
 
 UNITS = [
@@ -368,6 +378,114 @@ UNITS = [
         "points": [
             "Présent irréel : wann ech Zäit hätt, géif ech matkommen.",
             "Passé irréel : wann ech komm wier, hätt ech et gesinn. (Konjunktiv II du Perfekt)",
+        ],
+    },
+
+    {
+        "id": "u27-registres",
+        "kind": "lesson",
+        "title": "Les registres de langue (C1)",
+        "subtitle": "soutenu, neutre, familier — adapter son ton",
+        "points": [
+            "Soutenu : ech hätt gär … / merci villmols ; familier : merci / danke schéin.",
+            "Verbes familiers : kucken (regarder) vs kucken am Sënn vu « gucken » ; « kapott » vs « fäerdeg ».",
+            "Adapter le registre à l'interlocuteur (vous de politesse : dir/Är).",
+        ],
+    },
+    {
+        "id": "u28-nominalisations",
+        "kind": "lesson",
+        "title": "Nominalisations (C1)",
+        "subtitle": "Transformer une phrase en nom : d'Erklärung vun …",
+        "points": [
+            "Verb → nom : erklären → d'Erklärung ; decide → d'Entscheedung.",
+            "La nominalisation allège le style soutenu : « ech entscheede mech » → « meng Entscheedung ass … ».",
+        ],
+    },
+    {
+        "id": "u29-subjonctif-avance",
+        "kind": "lesson",
+        "title": "Subjonctif avancé (C1)",
+        "subtitle": "Qu'il parte ! — subjonctif après que, bien que, pour que",
+        "points": [
+            "Subjonctif après « well », « obwuel », « ier » avec sens temporel/final.",
+            "« Ech freeë mech, datt s du bass komm. » — subjonctif après dass de sentiment.",
+        ],
+    },
+    {
+        "id": "u30-connecteurs-avances",
+        "kind": "lesson",
+        "title": "Connecteurs avancés (C1)",
+        "subtitle": "néanmoins, en revanche, quant à, dans la mesure où",
+        "points": [
+            "néngemoluer / awer : opposition nuancée (awer = mais neutre, néngemoluer = néanmoins).",
+            "« wat … ugeet » / « quant à » : ech schwätzen iwwert d'Aarbecht — wat d'Famill ugeet, …",
+            "« insofern … als » = dans la mesure où.",
+        ],
+    },
+    {
+        "id": "u31-passif-avance",
+        "kind": "lesson",
+        "title": "Passif avancé (C1)",
+        "subtitle": "ginn-Passiv vs Atributiv-Passiv (sinn + participe)",
+        "points": [
+            "Dynamique : d'Dier gëtt opgemaach (ginn + participe).",
+            "État : d'Dier ass op (sinn + participe, attributif).",
+            "« kréien » (recevoir) pour le passif du datif : ech kr recevoir… → ech kréien … gesot.",
+        ],
+    },
+    {
+        "id": "u32-ellipse",
+        "kind": "lesson",
+        "title": "Ellipses et style télégraphique (C1)",
+        "subtitle": "Omettre le sujet ou le verbe dans les phrases courtes",
+        "points": [
+            "« Kommen elo! » (nous venons) — sujet « mir » implicite.",
+            "Style journalistique : « kee Commentaire » (titre).",
+        ],
+    },
+    {
+        "id": "u33-idiomes",
+        "kind": "lesson",
+        "title": "Idiomes et expressions (C2)",
+        "subtitle": "droucken hänken, op der Zant stoen",
+        "points": [
+            "droucken hänken = être ivre (être pendu à l'alambic).",
+            "op der Zant stoen = être sur ses gardes / aux aguets.",
+            "« eppes aus dem Aarm schëdden » = inventer qqch de toutes pièces.",
+        ],
+    },
+    {
+        "id": "u34-proverbes",
+        "kind": "lesson",
+        "title": "Proverbes luxembourgeois (C2)",
+        "subtitle": "Wéi ee sech bettet, sou schléift een.",
+        "points": [
+            "« Wéi ee sech bettet, sou schléift een. » = Comme on fait son lit, on se couche (on récolte ce qu'on sème).",
+            "« All Ufank ass schwéier. » = Tout commencement est difficile.",
+            "« Stille Waasser lafen déif. » = Les eaux calmes sont profondes (les apparences trompeuses).",
+        ],
+    },
+    {
+        "id": "u35-style-soutenu",
+        "kind": "lesson",
+        "title": "Style soutenu et administratif (C2)",
+        "subtitle": "formules de lettre, tournures officielles",
+        "points": [
+            "« Hei mat deelt ech Iech mat, datt … » (par la présente, je vous informe que…).",
+            "« an der Hoffnung op eng positiv Äntwert » (dans l'espoir d'une réponse positive).",
+            "« mat frëndleche Gréiss » (cordialement).",
+        ],
+    },
+    {
+        "id": "u36-nuances",
+        "kind": "lesson",
+        "title": "Nuances fines de sens (C2)",
+        "subtitle": "méi/manner, schonn/eréischt, eréischt/schonn — l'ordre change le sens",
+        "points": [
+            "« schonn » = déjà (positif) vs « eréischt » = seulement/seulement (restrictif).",
+            "« ech hun schonn gegess » (j'ai déjà mangé) vs « ech hun eréischt gegess » (je viens seulement de manger).",
+            "« manner » = moins (quantité) ; « manner … ewéi » comparatif négatif.",
         ],
     },
 

@@ -266,6 +266,102 @@ FICHES = [
         ],
     },
 
+    {
+        "file": "c1-registres.html",
+        "titre": "Les registres de langue (C1)",
+        "cefr": "C1",
+        "resume": "soutenu / neutre / familier — adapter son ton.",
+        "sections": [
+            ("Exemples", [
+                ("Soutenu : ech hätt gär … ; merci villmols", "Familier : merci ; danke schéin", ""),
+                ("Politesse : dir / Är (vous)", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c1-nominalisations.html",
+        "titre": "Nominalisations (C1)",
+        "cefr": "C1",
+        "resume": "Verbe → nom pour un style soutenu.",
+        "sections": [
+            ("Exemples", [
+                ("erklären → d'Erklärung ; entscheeden → d'Entscheedung", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c1-connecteurs-avances.html",
+        "titre": "Connecteurs avancés (C1)",
+        "cefr": "C1",
+        "resume": "néngemoluer, wat … ugeet, insofern … als.",
+        "sections": [
+            ("Exemples", [
+                ("awer = mais (neutre) ; néngemoluer = néanmoins (opposition nuancée)", "", ""),
+                ("wat d'Famill ugeet, ech weess näischt. = Quant à la famille, je ne sais rien.", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c1-passif-avance.html",
+        "titre": "Passif avancé (C1)",
+        "cefr": "C1",
+        "resume": "ginn-Passif (action) vs sinn + participe (état).",
+        "sections": [
+            ("Exemples", [
+                ("d'Dier gëtt opgemaach. (action)", "d'Dier ass op. (état)", ""),
+                ("ech kréien d'Rechnung geschéckt. (passif du datif avec kréien)", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c2-idiomes.html",
+        "titre": "Idiomes et expressions (C2)",
+        "cefr": "C2",
+        "resume": "Expressions imagées du luxembourgeois.",
+        "sections": [
+            ("Exemples", [
+                ("droucken hänken = être ivre", "op der Zant stoen = être aux aguets", ""),
+                ("eppes aus dem Aarm schëdden = inventer de toutes pièces", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c2-proverbes.html",
+        "titre": "Proverbes luxembourgeois (C2)",
+        "cefr": "C2",
+        "resume": "Sagesses populaires.",
+        "sections": [
+            ("Exemples", [
+                ("Wéi ee sech bettet, sou schléift een. = On récolte ce qu'on sème.", "", ""),
+                ("All Ufank ass schwéier. = Tout commencement est difficile.", "", ""),
+                ("Stille Waasser lafen déif. = Les apparences sont trompeuses.", "", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c2-style-soutenu.html",
+        "titre": "Style soutenu et administratif (C2)",
+        "cefr": "C2",
+        "resume": "Formules de lettre officielles.",
+        "sections": [
+            ("Formules", [
+                ("Hei mat deelt ech Iech mat, datt … = Par la présente, je vous informe que…", "", ""),
+                ("mat frëndleche Gréiss = cordialement", "an der Hoffnung op eng positiv Äntwert = dans l'espoir d'une réponse positive", ""),
+            ], ""),
+        ],
+    },
+    {
+        "file": "c2-nuances.html",
+        "titre": "Nuances fines de sens (C2)",
+        "cefr": "C2",
+        "resume": "schonn / eréischt — l'ordre change le sens.",
+        "sections": [
+            ("Exemples", [
+                ("ech hun schonn gegess = j'ai déjà mangé", "ech hun eréischt gegess = je viens seulement de manger", ""),
+            ], ""),
+        ],
+    },
+
 ]
 
 
