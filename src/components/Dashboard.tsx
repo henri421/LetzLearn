@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { computeStats, type LangStats } from '../engine/progress';
@@ -19,17 +19,37 @@ interface ParcoursSummary {
 }
 
 
-const WIDGETS = [
-  { id: 'due', label: 'Cartes dues', value: (s: LangStats) => String(s.due) },
-  { id: 'known', label: 'Mots connus', value: (s: LangStats) => String(s.known) },
-  { id: 'mastered', label: 'Mots maîtrisés', value: (s: LangStats) => String(s.mastered) },
-  { id: 'streak', label: 'Série (jours)', value: (s: LangStats) => String(s.streakDays) },
-  { id: 'weekTime', label: 'Cette semaine', value: (s: LangStats) => String(s.weekMinutes), unit: 'min' },
-  { id: 'reviews', label: 'Révisions totales', value: (s: LangStats) => String(s.totalReviews) },
-  { id: 'success', label: 'Taux de réussite', value: (s: LangStats) => (s.successRate === null ? '—' : `${s.successRate} %`) },
-] as const;
+const WIDGETS: { id: string; label: string; value?: (s: LangStats) => string; unit?: string | ((s: LangStats) => string); render?: (s: LangStats) => ReactNode }[] = [
+  { id: 'objective', label: 'Objectif du jour', value: (s) => `${s.due} cartes`, unit: (s) => `≈ ${s.objectiveMinutes} min` },
+  { id: 'coverage', label: 'Couverture conversation', value: (s) => `${s.coverageTier1 ?? 0} %` },
+  {
+    id: 'forecast',
+    label: 'Prévision 7 jours',
+    render: (s) => (
+      <span className="forecast-bars">
+        {s.forecast7.map((d, i) => (
+          <span key={i} className={d.isToday ? 'fc-day today' : 'fc-day'} title={`${d.label} : ${d.count} carte(s)`}>
+            <span className="fc-bar" style={{ height: `${Math.max(8, Math.min(100, d.count * 25))}%` }} />
+            <span className="fc-label">{d.label}</span>
+          </span>
+        ))}
+      </span>
+    ),
+  },
+  { id: 'streak', label: 'Série (jours)', value: (s) => String(s.streakDays) },
+  { id: 'worst', label: 'Mots les plus ratés', value: (s) => (s.worst.length > 0 ? `${s.worst[0].lemma} (×${s.worst[0].fails})` : '—') },
+  { id: 'weekTime', label: 'Cette semaine', value: (s) => String(s.weekMinutes), unit: 'min' },
+  { id: 'success', label: 'Taux de réussite (cible 90 %)', value: (s) => (s.successRate === null ? '—' : `${s.successRate} %`) },
+  { id: 'wordOfDay', label: 'Mot du jour', value: (s) => s.wordOfTheDay ?? '—' },
+  { id: 'due', label: 'Cartes dues', value: (s) => String(s.due) },
+  { id: 'known', label: 'Mots connus', value: (s) => String(s.known) },
+  { id: 'mastered', label: 'Mots maîtrisés', value: (s) => String(s.mastered) },
+  { id: 'reviews', label: 'Révisions totales', value: (s) => String(s.totalReviews) },
+];
 
-type WidgetId = (typeof WIDGETS)[number]['id'];
+const DEFAULT_WIDGETS = ['objective', 'coverage', 'forecast', 'streak'];
+
+type WidgetId = string;
 
 // Libellés des paliers de fréquence (le palier N = les N premiers mots les plus fréquents).
 
@@ -39,7 +59,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [parcoursSummary, setParcoursSummary] = useState<ParcoursSummary | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
-  const [visible, setVisible] = useState<WidgetId[]>(WIDGETS.map((w) => w.id));
+  const [visible, setVisible] = useState<string[]>(DEFAULT_WIDGETS);
 
   useEffect(() => {
     setParcoursSummary(null);
@@ -166,8 +186,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         {WIDGETS.filter((w) => visible.includes(w.id)).map((w) => (
           <div key={w.id} className="stat">
             <span className="stat-value">
-              {w.value(stats)}
-              {'unit' in w && w.unit && <span className="stat-unit">{w.unit}</span>}
+              {w.render ? w.render(stats) : w.value ? w.value(stats) : null}
+              {w.unit && (
+                <span className="stat-unit">{typeof w.unit === 'function' ? w.unit(stats) : w.unit}</span>
+              )}
             </span>
             <span className="stat-label">{w.label}</span>
           </div>

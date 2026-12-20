@@ -38,9 +38,14 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## Technique
 - [x] PWA locale (Dexie/IndexedDB), déploiement GitHub Pages
+- [x] Bundle allégé : ASR en import dynamique (index 1,24 Mo -> 375 Ko, chunk ASR chargé seulement si prononciation ouverte)
+- [x] Audios hors ligne persistants : expiration SW 1 an (plus 30 j) + stockage persistant demandé au chargement
+- [x] Dashboard : 12 widgets au choix, 4 par défaut (objectif du jour, couverture conversation, prévision 7 jours, série)
+- [x] Session : cartes d'écoute (🎧) intégrées (~1/3 des révisions, ~1/4 des nouveaux mots avec audio)
+- [x] Session : production de phrases entières pour les mots maîtrisés (exemples traduits)
 - [x] Fix URLs audio : préfixe /LetzLearn/ (BASE) partout — les audios ne passaient pas en ligne (404)
 - [x] Boucle de vérification de version (build id) + bannière « Nouvelle version — Recharger » à l'ouverture et en horaire
 - [x] Licence All Rights Reserved
-- [ ] Traductions des 273 exemples palier 1 (`content-src/examples_palier1_a_traduire.txt`)
+- [x] Traductions des exemples palier 1 : 265/275 couvertes (validées) via `content-src/examples_palier1_a_traduire.txt` + `examples_fr.json`
 - [ ] Étape 4 (DERNIÈRE) : nouvelles sources audio gratuites externes (radio, YouTube) — après contenu top
 - [ ] 2e langue (anglais)

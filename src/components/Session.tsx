@@ -62,8 +62,9 @@ export default function Session({ lang, onExit }: Props) {
 
   const submit = useCallback(() => {
     if (!pack || !item) return;
-    const ok = answersMatchAny(input, [item.lexeme.lemma, ...(item.lexeme.accepted_answers ?? [])], pack.normalization);
-    const df = isDiacriticFreeMatch(input, item.lexeme.lemma, pack.normalization);
+    const expected = item.kind === 'sentence' && item.example ? item.example.text : item.lexeme.lemma;
+    const ok = answersMatchAny(input, [expected, ...(item.lexeme.accepted_answers ?? [])], pack.normalization);
+    const df = isDiacriticFreeMatch(input, expected, pack.normalization);
     setCorrect(ok);
     setDiacriticFree(df);
     setPhase('feedback');
@@ -170,8 +171,20 @@ export default function Session({ lang, onExit }: Props) {
         )}
         <span className="segments-count">{index + 1} / {items.length}</span>
       </div>
-      <p className="progress-line">{item.kind === 'new' ? 'Nouveau mot' : 'À revoir'}</p>
-      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
+      <p className="progress-line">
+        {item.kind === 'sentence'
+          ? 'Production — traduis la phrase'
+          : item.skill === 'listening'
+            ? item.kind === 'new' ? 'Nouveau mot — écoute' : 'Écoute — à revoir'
+            : item.kind === 'new' ? 'Nouveau mot' : 'À revoir'}
+      </p>
+      <h2 className="gloss">
+        {item.kind === 'sentence'
+          ? item.example?.fr ?? item.lexeme.senses[0].gloss_fr
+          : item.skill === 'listening'
+            ? '🎧 Écoute et écris ce que tu entends'
+            : item.lexeme.senses[0].gloss_fr}
+      </h2>
       {phase === 'feedback' && (
         <>
           {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}
@@ -196,6 +209,10 @@ export default function Session({ lang, onExit }: Props) {
         </>
       )}
 
+      {phase === 'answer' && item.skill === 'listening' && item.lexeme.audio?.file && pack && (
+        <AudioButton url={audioUrl(pack, item.lexeme.audio.file) ?? ''} label={`Écouter ${item.lexeme.lemma}`} autoPlay />
+      )}
+
       {phase === 'answer' && (
         <>
           <input
@@ -218,7 +235,7 @@ export default function Session({ lang, onExit }: Props) {
               ? diacriticFree
                 ? 'Correct sans les diacritiques — note Hard.'
                 : 'Correct !'
-              : `La bonne réponse : ${item.lexeme.lemma}`}
+              : `La bonne réponse : ${item.kind === 'sentence' && item.example ? item.example.text : item.lexeme.lemma}`}
           </p>
           {correct ? (
             <div className="rating-row">

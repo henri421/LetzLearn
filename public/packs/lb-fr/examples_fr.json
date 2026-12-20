@@ -7,6 +7,10 @@
    "moien , wéi geet et?": {
     "fr": "Comment ça va ?",
     "status": "draft"
+   },
+   "moien , Madamm, wat kann ech fir Iech maachen?": {
+    "fr": "Bonjour, Madame, que puis-je faire pour vous ?",
+    "status": "validated"
    }
   },
   "lb:lod:september1": {
@@ -43,6 +47,1296 @@
    "ech schaffen an engem Fleegeheem fir Senioren": {
     "fr": "je travaille",
     "status": "draft"
+   }
+  },
+  "lb:lod:addi2": {
+   "äddi a schéine Weekend!": {
+    "fr": "Au revoir et bon week-end !",
+    "status": "validated"
+   },
+   "äddi a merci, mir gesinn eis d' nächst Woch erëm!": {
+    "fr": "Au revoir et merci, on se revoit la semaine prochaine !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:merci2": {
+   "merci fir Är Hëllef!": {
+    "fr": "Merci pour votre aide !",
+    "status": "validated"
+   },
+   "dat ass awer léif, villmools merci !": {
+    "fr": "C'était vraiment gentil, merci beaucoup !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:jo1": {
+   "jo , du hues Recht!": {
+    "fr": "Oui, tu as raison !",
+    "status": "validated"
+   },
+   "a sou, jo , dat kann ech maachen": {
+    "fr": "Alors oui, je peux faire ça",
+    "status": "validated"
+   },
+   "„du bass awer gëschter spéit heemkomm!“ – „jo an ?“": {
+    "fr": "« Tu es pourtant rentré tard hier ! » – « Et alors ? »",
+    "status": "validated"
+   }
+  },
+  "lb:lod:nee1": {
+   "nee , domat sinn ech net averstanen!": {
+    "fr": "Non, je ne suis pas d'accord avec ça !",
+    "status": "validated"
+   },
+   "hien huet kloer an däitlech nee gesot": {
+    "fr": "Il a clairement et nettement dit non",
+    "status": "validated"
+   }
+  },
+  "lb:lod:pardon1": {
+   "fir déi Dot gëtt et kee Pardon !": {
+    "fr": "Pour cette fois, il n'y a pas de pardon !",
+    "status": "validated"
+   },
+   "eis Direktesch kennt kee Pardon !": {
+    "fr": "Notre directrice ne connaît pas le pardon !",
+    "status": "validated"
+   },
+   "Pardon !": {
+    "fr": "Pardon !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:gar1": {
+   "als Kanner hu mir gär an der Baach gespillt": {
+    "fr": "Quand nous étions enfants, nous aimions jouer dans le ruisseau",
+    "status": "validated"
+   },
+   "(et ass) gär geschitt!": {
+    "fr": "Avec plaisir ! / (Il n'y a pas de quoi !)",
+    "status": "validated"
+   },
+   "dat gleewen ech dir gär !": {
+    "fr": "Je te crois volontiers !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:mann1": {
+   "d' Toilettë fir Männer a Frae si getrennt": {
+    "fr": "Les toilettes pour hommes et femmes sont séparées",
+    "status": "validated"
+   },
+   "hie stellt säi Mann !": {
+    "fr": "Il présente son mari !",
+    "status": "validated"
+   },
+   "mäi Mann ass mat de Kanner an d' Vakanz gefuer": {
+    "fr": "Mon mari est parti en vacances avec les enfants",
+    "status": "validated"
+   }
+  },
+  "lb:lod:fra1": {
+   "ech hu mech an e Yogascours fir Fraen ageschriwwen": {
+    "fr": "Je me suis inscrite à un cours de yoga pour femmes",
+    "status": "validated"
+   },
+   "de Vestiär fir d' Fraen ass op der lénkser Säit": {
+    "fr": "Le vestiaire des femmes est sur le côté gauche",
+    "status": "validated"
+   },
+   "et reent al Fraen": {
+    "fr": "Il pleut à verse, mesdames / Il pleut comme vache qui pisse",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kand1": {
+   "meng Schwëster erwaart hiert drëtt Kand": {
+    "fr": "Ma sœur attend son troisième enfant",
+    "status": "validated"
+   },
+   "eis Noperen hu véier Kanner , zwee Jongen an zwee Meedercher": {
+    "fr": "Notre voisine a quatre enfants, deux garçons et deux filles",
+    "status": "validated"
+   },
+   "dee Knaschtert huet senger Sekretärin e Kand gemaach!": {
+    "fr": "Ce chenapan a fait un enfant à sa secrétaire !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:frend1": {
+   "hie war vu Klengem u mäi beschte Frënd": {
+    "fr": "Depuis tout petit, c'est mon meilleur ami",
+    "status": "validated"
+   },
+   "d' Meedchen huet sengen Elteren säin neie Frënd virgestallt": {
+    "fr": "La fille a présenté son nouvel ami à ses parents",
+    "status": "validated"
+   },
+   "mäi Brudder ass e Frënd vu klassescher Musek": {
+    "fr": "Mon frère est un amateur de musique classique",
+    "status": "validated"
+   }
+  },
+  "lb:lod:numm1": {
+   "Dir musst Ären Numm , Är Adress an Är Telefonsnummer uginn": {
+    "fr": "Vous devez indiquer votre nom, votre adresse et votre numéro de téléphone",
+    "status": "validated"
+   },
+   "am Klassebuch ass eng Lëscht mat den Nimm vun de Schüler": {
+    "fr": "Dans le registre de classe, il y a une liste avec les noms des élèves",
+    "status": "validated"
+   },
+   "den Auto ass op mäin Numm ugemellt": {
+    "fr": "La voiture est immatriculée à mon nom",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wat1": {
+   "wat ass wärend menger Absence geschitt?": {
+    "fr": "Que s'est-il passé pendant mon absence ?",
+    "status": "validated"
+   },
+   "wat fir en Iesel huet säin Auto dohi geparkt?": {
+    "fr": "Quel âne a garé sa voiture ici ?",
+    "status": "validated"
+   },
+   "wat fir eng Apdikt huet haut den Owend Déngscht?": {
+    "fr": "Quelle pharmacie est de garde ce soir ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wien1": {
+   "wien huet dës Kéier gewonnen?": {
+    "fr": "Qui a gagné cette fois-ci ?",
+    "status": "validated"
+   },
+   "u wie solle mer eis wenden?": {
+    "fr": "À qui devons-nous nous adresser ?",
+    "status": "validated"
+   },
+   "wie solle mer ëm Rot froen?": {
+    "fr": "Comment demander conseil ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wou1": {
+   "de Buedem läit voller Grimmelen, wou ass d' Biischt?": {
+    "fr": "Le sol est couvert de miettes, où est la balayette ?",
+    "status": "validated"
+   },
+   "vu wou bléist de Wand?": {
+    "fr": "D'où vient le vent ?",
+    "status": "validated"
+   },
+   "do, wou déi zwou Stroossen zesummekommen, goufe Rout Luuchten installéiert": {
+    "fr": "Là où les deux rues se rejoignent, des feux rouges ont été installés",
+    "status": "validated"
+   }
+  },
+  "lb:lod:weini1": {
+   "wéini bass de erëm?": {
+    "fr": "Quand reviens-tu ?",
+    "status": "validated"
+   },
+   "deelt eis wannechgelift mat, wéini Der an d' Vakanz fuert!": {
+    "fr": "Dis-nous, s'il te plaît, quand vous partez en vacances !",
+    "status": "validated"
+   },
+   "wéini muss een eng extra Geneemegung ufroen?": {
+    "fr": "Quand faut-il demander une autorisation spéciale ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:firwat1": {
+   "firwat gees de net mat an de Kino?": {
+    "fr": "Pourquoi tu ne viens pas au cinéma avec nous ?",
+    "status": "validated"
+   },
+   "ech weess net, firwat eise Chef granzeg ass": {
+    "fr": "Je ne sais pas pourquoi notre chef est de mauvaise humeur",
+    "status": "validated"
+   },
+   "firwat fiers de muer op Paräis?": {
+    "fr": "Pourquoi vas-tu à Paris demain ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wei3": {
+   "wéi kann ech mech an deem Gespréich méiglechst diplomatesch uleeën?": {
+    "fr": "Comment puis-je m'exprimer le plus diplomatiquement possible dans cet entretien ?",
+    "status": "validated"
+   },
+   "wéi kann ech Iech hëllefen?": {
+    "fr": "Comment puis-je vous aider ?",
+    "status": "validated"
+   },
+   "ech géif iech gär hëllefen, mee wéi ?": {
+    "fr": "Je voudrais bien t'aider, mais comment ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:sinn1": {
+   "villes, wat war , ass net méi": {
+    "fr": "Tout ce qui s'est passé n'est plus d'actualité",
+    "status": "validated"
+   },
+   "eise President ass net méi": {
+    "fr": "Notre président n'est plus (en fonction)",
+    "status": "validated"
+   },
+   "d' Kanner si midd a gehéieren an d' Bett": {
+    "fr": "Les enfants sont fatigués et vont au lit",
+    "status": "validated"
+   }
+  },
+  "lb:lod:hunn1": {
+   "mäi Schwoer huet dräi Autoen, e fiert awer nëmme mat engem": {
+    "fr": "Mon beau-frère a trois voitures, mais il n'en conduit qu'une",
+    "status": "validated"
+   },
+   "et muss ee vill Suen hunn , fir sech esou en Haus kënnen ze leeschten": {
+    "fr": "Il faut avoir beaucoup d'argent pour pouvoir s'offrir une telle maison",
+    "status": "validated"
+   }
+  },
+  "lb:lod:heemlech1": {
+   "meng Tatta huet eng heemlech Mouk": {
+    "fr": "Ma tante a une taupe (grain de beauté secret)",
+    "status": "validated"
+   }
+  },
+  "lb:lod:maachen1": {
+   "wat méchs du do?": {
+    "fr": "Qu'est-ce que tu fais là ?",
+    "status": "validated"
+   },
+   "hie mécht vill Sport": {
+    "fr": "Il fait beaucoup de sport",
+    "status": "validated"
+   },
+   "d' Schoulklass huet en Ausfluch gemaach": {
+    "fr": "La classe d'école a fait une excursion",
+    "status": "validated"
+   }
+  },
+  "lb:lod:goen1": {
+   "géi méi séier, soss verpass de den Zuch!": {
+    "fr": "Dépêche-toi, sinon tu vas rater le train !",
+    "status": "validated"
+   },
+   "zënter mengem schwéieren Accident kann ech net méi goen": {
+    "fr": "Depuis mon grave accident, je ne peux plus marcher",
+    "status": "validated"
+   },
+   "vum Fale léieren d' Kanner goen !": {
+    "fr": "Les enfants apprennent à marcher par le fait de tomber / C'est en tombant qu'on apprend à marcher",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kommen1": {
+   "kenns du de Mann, deen do kënnt ?": {
+    "fr": "Tu connais l'homme qui arrive là-bas ?",
+    "status": "validated"
+   },
+   "ech kommen haut mam Auto op d' Aarbecht": {
+    "fr": "Je viens au travail en voiture aujourd'hui",
+    "status": "validated"
+   },
+   "déi zwee si sech méi no komm": {
+    "fr": "Ces deux-là se sont rapprochés",
+    "status": "validated"
+   }
+  },
+  "lb:lod:schwatzen1": {
+   "mäi Monni schwätzt fléissend véier Sproochen": {
+    "fr": "Mon oncle parle couramment quatre langues",
+    "status": "validated"
+   },
+   "hien huet ënnerwee kee Wuert geschwat": {
+    "fr": "Il n'a pas dit un mot en chemin",
+    "status": "validated"
+   },
+   "schwätz dach kee Kabes!": {
+    "fr": "Ne dis pas de bêtises !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:verstoen1": {
+   "fir deen Text ze verstoen , hunn ech dacks am Dictionnaire missen nokucken": {
+    "fr": "Pour comprendre ce texte, j'ai souvent dû regarder dans le dictionnaire",
+    "status": "validated"
+   },
+   "ech versti keen Englesch": {
+    "fr": "Je ne comprends pas l'anglais",
+    "status": "validated"
+   },
+   "ech hu laang gebraucht, ier ech déi Reegel verstanen hat": {
+    "fr": "J'ai mis longtemps avant de comprendre cette règle",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wessen2": {
+   "eise Professer weess vill iwwer déi griichesch Mythologie": {
+    "fr": "Notre professeur sait beaucoup de choses sur la mythologie grecque",
+    "status": "validated"
+   },
+   "wie mengt, dee weess näischt": {
+    "fr": "Celui qui croit savoir ne sait rien",
+    "status": "validated"
+   },
+   "wësst Dir, wou heierëmmer eng Apdikt ass?": {
+    "fr": "Savez-vous où il y a une pharmacie de garde ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:gesinn1": {
+   "vu menger Fënster aus gesinn ech d' Kathedral": {
+    "fr": "De ma fenêtre, je vois la cathédrale",
+    "status": "validated"
+   },
+   "ech kennen dee Mann vu Gesinn": {
+    "fr": "Je connais cet homme de vue",
+    "status": "validated"
+   },
+   "du gesäis d' Männercher!": {
+    "fr": "Tu ressembles à ta mère ! (Tu as les traits des femmes de la famille)",
+    "status": "validated"
+   }
+  },
+  "lb:lod:iessen3": {
+   "mir iessen de Mëtteg Nuddelen": {
+    "fr": "À midi, nous mangeons des nouilles",
+    "status": "validated"
+   },
+   "hues du eppes fir z' iessen derbäi?": {
+    "fr": "As-tu quelque chose à manger avec ? / (Tu as un en-cas ?)",
+    "status": "validated"
+   },
+   "déi Zopp ass net z' iessen !": {
+    "fr": "Cette soupe n'est pas mangeable !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:drenken1": {
+   "ech drénke just e Glas Waasser": {
+    "fr": "Je bois juste un verre d'eau",
+    "status": "validated"
+   },
+   "mir drénken e Patt op deng Gesondheet!": {
+    "fr": "Nous trinquons à ta santé !",
+    "status": "validated"
+   },
+   "du brauchs keng Fläsch Wäin opzemaachen, hien drénkt näischt": {
+    "fr": "Inutile d'ouvrir une bouteille, il ne boit pas",
+    "status": "validated"
+   }
+  },
+  "lb:lod:schaffen3": {
+   "d' Aarbechter hu séier an effikass geschafft": {
+    "fr": "Les ouvriers ont travaillé vite et efficacement",
+    "status": "validated"
+   },
+   "ech hunn de ganzen Dag am Gaart geschafft": {
+    "fr": "J'ai travaillé toute la journée au jardin",
+    "status": "validated"
+   }
+  },
+  "lb:lod:instrument1": {
+   "d' Chirurge schaffe mat sterillen Instrumenter": {
+    "fr": "Les chirurgiens travaillent avec des instruments stériles",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wellen1": {
+   "de Chef wëllt , datt mir haut méi laang schaffen": {
+    "fr": "Le chef veut que nous travaillions plus longtemps aujourd'hui",
+    "status": "validated"
+   },
+   "ech wéilt , et wier scho Vakanz!": {
+    "fr": "Je voudrais que ce soient déjà les vacances !",
+    "status": "validated"
+   },
+   "d' Kanner wëllen eng Glace": {
+    "fr": "Les enfants veulent une glace",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kennen1": {
+   "Äre Bouf ka gutt zeechnen": {
+    "fr": "Votre fils sait bien dessiner",
+    "status": "validated"
+   },
+   "de Coureur konnt bei där Vitess net mathalen": {
+    "fr": "Le coureur n'a pas pu suivre à cette vitesse",
+    "status": "validated"
+   },
+   "ech sinn esou fit, ech kéint zwee Marathonen hannerenee lafen!": {
+    "fr": "Je suis tellement en forme que je pourrais courir deux marathons d'affilée !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:mussen1": {
+   "jidderee muss d' Sécherheetsvirschrëften anhalen": {
+    "fr": "Chacun doit respecter les consignes de sécurité",
+    "status": "validated"
+   },
+   "wann d' Péng net vergeet, da muss de bei den Dokter goen!": {
+    "fr": "Si la douleur ne passe pas, il faut aller chez le médecin !",
+    "status": "validated"
+   },
+   "bei esou enger gudder Offer hunn ech einfach missen zougräifen!": {
+    "fr": "Face à une si bonne offre, j'ai dû saisir l'occasion !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:haus1": {
+   "mir hunn nach vill Aarbecht ronderëm eist neit Haus": {
+    "fr": "Nous avons encore beaucoup de travail autour de notre nouvelle maison",
+    "status": "validated"
+   },
+   "an eiser Strooss ginn dräi Haiser gebaut": {
+    "fr": "Dans notre rue, on construit trois maisons",
+    "status": "validated"
+   },
+   "zënter datt e pensionéiert ass, geet mäi Papp net méi aus dem Haus": {
+    "fr": "Depuis qu'il est à la retraite, mon père ne sort plus de la maison",
+    "status": "validated"
+   }
+  },
+  "lb:lod:aarbecht1": {
+   "hien huet vill Freed u senger Aarbecht": {
+    "fr": "Il a beaucoup de plaisir à son travail",
+    "status": "validated"
+   },
+   "ech kann elo kee Congé huelen, ech hunn ze vill Aarbecht um Büro": {
+    "fr": "Je ne peux pas prendre de congé maintenant, j'ai trop de travail au bureau",
+    "status": "validated"
+   },
+   "d' Aarbechten um Chantier gi séier virun": {
+    "fr": "Les travaux sur le chantier avancent vite",
+    "status": "validated"
+   }
+  },
+  "lb:lod:waasser2": {
+   "gëff mer e Glas Waasser , ech sinn hallef erdiischtert!": {
+    "fr": "Donne-moi un verre d'eau, je suis à moitié déshydraté !",
+    "status": "validated"
+   },
+   "mir hunn doheem haart Waasser": {
+    "fr": "Chez nous, l'eau est calcaire",
+    "status": "validated"
+   },
+   "dëse Stoft léisst kee Waasser duerch": {
+    "fr": "Ce tissu est imperméable (ne laisse pas passer l'eau)",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kaffi1": {
+   "bei eis wiisst kee Kaffi": {
+    "fr": "Chez nous, personne ne boit de café",
+    "status": "validated"
+   },
+   "wann de Kaffi geréischtert gëtt, entfaalt sech den Aroma": {
+    "fr": "Quand le café est torréfié, l'arôme se dégage",
+    "status": "validated"
+   },
+   "maach mer just e klenge Läffel Kaffi an d' Taass": {
+    "fr": "Mets-nous juste une petite cuillère de café dans la tasse",
+    "status": "validated"
+   }
+  },
+  "lb:lod:brout1": {
+   "ech hunn dat schwaarzt Brout am léifsten": {
+    "fr": "Je préfère le pain complet (pain noir)",
+    "status": "validated"
+   },
+   "dat do ass mir esou wichteg ewéi dat deeglecht Brout !": {
+    "fr": "Ça m'importe autant que le pain de tous les jours",
+    "status": "validated"
+   },
+   "de Brigang sëtzt elo bei Waasser a Brout": {
+    "fr": "Ce brigand en est réduit à l'eau et au pain sec",
+    "status": "validated"
+   }
+  },
+  "lb:lod:auto1": {
+   "ech hu mer en neien Auto kaaft": {
+    "fr": "Je me suis acheté une nouvelle voiture",
+    "status": "validated"
+   },
+   "mäi Papp huet schonn d' Wanterpneuen op säin Auto montéiere gelooss": {
+    "fr": "Mon père a déjà fait monter les pneus hiver sur sa voiture",
+    "status": "validated"
+   },
+   "ech konnt schonn Auto fueren, ier ech de Fürerschäi gemaach hunn": {
+    "fr": "Je savais déjà conduire avant d'avoir le permis",
+    "status": "validated"
+   }
+  },
+  "lb:lod:stad1": {
+   "géint fënnef Auer nomëttes ass ëmmer décken Trafick an der Stad": {
+    "fr": "Vers cinq heures du soir, il y a toujours beaucoup de circulation en ville",
+    "status": "validated"
+   },
+   "ech gi gär mëttelalterlech Stied kucken": {
+    "fr": "J'aime visiter les villes médiévales",
+    "status": "validated"
+   },
+   "ech wunne léiwer an der Stad ewéi um Land": {
+    "fr": "Je préfère habiter en ville qu'à la campagne",
+    "status": "validated"
+   }
+  },
+  "lb:lod:dag1": {
+   "ech fueren all Dag an d' Stad schaffen": {
+    "fr": "Je vais travailler en ville tous les jours",
+    "status": "validated"
+   },
+   "ech hu véier Deeg laang op däi Bréif gewaart": {
+    "fr": "J'ai attendu ta lettre pendant quatre jours",
+    "status": "validated"
+   },
+   "et soll ee sech dräimol den Dag d' Zänn wäschen": {
+    "fr": "Il faut se brosser les dents trois fois par jour",
+    "status": "validated"
+   }
+  },
+  "lb:lod:nuecht1": {
+   "ech konnt déi ganz Nuecht net schlofen": {
+    "fr": "Je n'ai pas pu dormir de toute la nuit",
+    "status": "validated"
+   },
+   "iwwer Nuecht ass bei eis agebrach ginn": {
+    "fr": "Cette nuit, on nous a cambriolés",
+    "status": "validated"
+   },
+   "den Zuch kënnt ëm dräi Auer an der Nuecht un": {
+    "fr": "Le train arrive vers trois heures du matin",
+    "status": "validated"
+   }
+  },
+  "lb:lod:owend1": {
+   "gees de muer den Owend mat an de Kino?": {
+    "fr": "Tu viens au cinéma avec nous demain soir ?",
+    "status": "validated"
+   },
+   "wat fir eng Apdikt huet (haut) den Owend Déngscht?": {
+    "fr": "Quelle pharmacie est de garde (ce soir) ?",
+    "status": "validated"
+   },
+   "mir iesse gewéinlech ëm siwen Auer zu Owend": {
+    "fr": "Nous dînons habituellement à sept heures du soir",
+    "status": "validated"
+   }
+  },
+  "lb:lod:haut1": {
+   "ech hunn haut Gebuertsdag": {
+    "fr": "Aujourd'hui, c'est mon anniversaire",
+    "status": "validated"
+   },
+   "mir hunn eis haut virun engem Joer bestuet": {
+    "fr": "Nous nous sommes mariés il y a un an jour pour jour",
+    "status": "validated"
+   },
+   "haut (an) aacht Deeg geet d' Fréijoer un": {
+    "fr": "Dans huit jours, le printemps commence",
+    "status": "validated"
+   }
+  },
+  "lb:lod:muer1": {
+   "muer soll d' Wieder méi schlecht ginn": {
+    "fr": "Il paraît que le temps va se gâter demain",
+    "status": "validated"
+   },
+   "eis Hochzäit ass nach net fir haut a muer !": {
+    "fr": "Notre mariage n'est pas pour aujourd'hui ni demain !",
+    "status": "validated"
+   },
+   "muer ass nach en Dag!": {
+    "fr": "Demain est un autre jour !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:geschter1": {
+   "et huet gëschter de ganzen Dag gereent": {
+    "fr": "Il a plu toute la journée hier",
+    "status": "validated"
+   },
+   "hues de d' Zeitung vu gëschter nach?": {
+    "fr": "Tu as encore le journal d'hier ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:elo1": {
+   "ech hunn d' Wäsch de Moien ausgehaangen, se misst elo dréche sinn": {
+    "fr": "J'ai étendu le linge ce matin, il doit être sec maintenant",
+    "status": "validated"
+   },
+   "bis elo ass nach näischt beschloss": {
+    "fr": "Jusqu'à présent, rien n'est décidé",
+    "status": "validated"
+   },
+   "vun elo u ginn aner Säiten opgezunn": {
+    "fr": "À partir de maintenant, on change de page / on passe à autre chose",
+    "status": "validated"
+   }
+  },
+  "lb:lod:woch1": {
+   "ech war d' lescht Woch bei menger Tatta op Besuch": {
+    "fr": "La semaine dernière, j'ai rendu visite à ma tante",
+    "status": "validated"
+   },
+   "et ka Wochen daueren, bis de eng Äntwert kriss": {
+    "fr": "Ça peut prendre des semaines avant de recevoir une réponse",
+    "status": "validated"
+   },
+   "meng Gripp huet fënnef Woche laang geschleeft": {
+    "fr": "Ma grippe a duré cinq semaines",
+    "status": "validated"
+   }
+  },
+  "lb:lod:joer1": {
+   "mir ginn all Joer op de Mäertchen e Fësch iessen": {
+    "fr": "Tous les ans, nous allons manger du poisson au marché de printemps",
+    "status": "validated"
+   },
+   "vu Joer zu Joer komme méi Leit op d' Grillfest": {
+    "fr": "D'année en année, de plus en plus de monde vient à la fête du grill",
+    "status": "validated"
+   },
+   "dat Gesetz gouf d' lescht Joer gestëmmt": {
+    "fr": "Cette loi a été votée l'année dernière",
+    "status": "validated"
+   }
+  },
+  "lb:lod:eent2": {
+   "eent , zwee, dräi, lass!": {
+    "fr": "Un, deux, trois, feu !",
+    "status": "validated"
+   },
+   "eent plus eent gëtt zwee": {
+    "fr": "Un plus un égale deux",
+    "status": "validated"
+   },
+   "Dir kënnt Äre Virement am Guichet (Nummer) eent ofginn": {
+    "fr": "Vous pouvez déposer votre virement au guichet n° 1",
+    "status": "validated"
+   }
+  },
+  "lb:lod:zwee2": {
+   "dee Floss ass eng natierlech Grenz tëschent deenen zwee Länner": {
+    "fr": "Ce fleuve est une frontière naturelle entre les deux pays",
+    "status": "validated"
+   },
+   "fir déi Distanz brauchs de ongeféier zwou Stonnen": {
+    "fr": "Pour cette distance, il te faut environ deux heures",
+    "status": "validated"
+   },
+   "eent, zwee , dräi, lass!": {
+    "fr": "Un, deux, trois, feu !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:drai1": {
+   "dee Schlauch kascht dräi Euro de Meter": {
+    "fr": "Ce tuyau coûte trois euros le mètre",
+    "status": "validated"
+   },
+   "eent, zwee, dräi , lass!": {
+    "fr": "Un, deux, trois, feu !",
+    "status": "validated"
+   },
+   "fënnef minus zwee ass dräi": {
+    "fr": "Cinq moins deux égale trois",
+    "status": "validated"
+   }
+  },
+  "lb:lod:veier1": {
+   "déi Mauer ass véier Meter héich": {
+    "fr": "Ce mur fait quatre mètres de haut",
+    "status": "validated"
+   },
+   "véier plus zwee ass sechs": {
+    "fr": "Quatre plus deux égale six",
+    "status": "validated"
+   }
+  },
+  "lb:lod:fennef1": {
+   "duerch mäi Regimm hunn ech scho fënnef Kilo ofgeholl": {
+    "fr": "Grâce à mon régime, j'ai déjà perdu cinq kilos",
+    "status": "validated"
+   },
+   "aacht minus fënnef ass dräi": {
+    "fr": "8 - 5 = 3",
+    "status": "validated"
+   }
+  },
+  "lb:lod:sechs1": {
+   "eist Haus steet op engem Terrain vu sechs Ar": {
+    "fr": "Notre maison est sur un terrain de six ares",
+    "status": "validated"
+   },
+   "aacht minus sechs gëtt zwee": {
+    "fr": "Huit moins six égale deux",
+    "status": "validated"
+   }
+  },
+  "lb:lod:siwen1": {
+   "de Circuit ass bal siwe Kilometer laang": {
+    "fr": "Le circuit fait près de sept kilomètres",
+    "status": "validated"
+   }
+  },
+  "lb:lod:aacht1": {
+   "siwe plus eent ass aacht": {
+    "fr": "Sept plus un égale huit",
+    "status": "validated"
+   },
+   "bei dësem Gedicht huet all Stroph aacht Versen": {
+    "fr": "Chaque strophe de ce poème compte huit vers",
+    "status": "validated"
+   }
+  },
+  "lb:lod:neng1": {
+   "de Film geet ëm néng Auer un": {
+    "fr": "Le film commence à neuf heures",
+    "status": "validated"
+   },
+   "néng plus zwee ass eelef": {
+    "fr": "Neuf plus deux égale onze",
+    "status": "validated"
+   }
+  },
+  "lb:lod:zeng1": {
+   "d' Briet ass zéng Millimeter déck": {
+    "fr": "(expression) — laisser : « L'épouse fait dix millimètres d'épaisseur » n'a pas de sens ; conserver la traduction littérale avec note",
+    "status": "validated"
+   },
+   "zéng mol zéng ass honnert": {
+    "fr": "Dix fois dix égale cent",
+    "status": "validated"
+   }
+  },
+  "lb:lod:mamm1": {
+   "si ass Mamm vun dräi Kanner": {
+    "fr": "Elle est mère de trois enfants",
+    "status": "validated"
+   },
+   "de Schüler huet senger Mamm hir Ënnerschrëft nogemaach": {
+    "fr": "L'élève a imité la signature de sa mère",
+    "status": "validated"
+   },
+   "meng Frëndin ass Mamm ginn": {
+    "fr": "Mon amie est devenue maman",
+    "status": "validated"
+   }
+  },
+  "lb:lod:papp1": {
+   "hien ass Papp vu véier Kanner": {
+    "fr": "Il est père de quatre enfants",
+    "status": "validated"
+   },
+   "d' Kanner droen hirem Papp säi Familljennumm": {
+    "fr": "Les enfants portent le nom de famille de leur père",
+    "status": "validated"
+   },
+   "de Papp bezilt Ënnerhalt fir seng zwee Kanner": {
+    "fr": "Le père paie une pension alimentaire pour ses deux enfants",
+    "status": "validated"
+   }
+  },
+  "lb:lod:brudder1": {
+   "de Bouf passt op säi klenge Brudder op": {
+    "fr": "Le garçon veille sur son petit frère",
+    "status": "validated"
+   },
+   "ech hunn zwee Bridder": {
+    "fr": "J'ai deux frères",
+    "status": "validated"
+   },
+   "du bass ewéi e Brudder fir mech": {
+    "fr": "Tu es comme un frère pour moi",
+    "status": "validated"
+   }
+  },
+  "lb:lod:schwester1": {
+   "ech hunn e Brudder an zwou Schwësteren": {
+    "fr": "J'ai un frère et deux sœurs",
+    "status": "validated"
+   },
+   "mir sinn ewéi Brudder a Schwëster": {
+    "fr": "Nous sommes comme frère et sœur",
+    "status": "validated"
+   },
+   "d' Schwëstere këmmere sech selwer ëm de Klouschtergaart": {
+    "fr": "Les sœurs s'occupent elles-mêmes du jardin du couvent",
+    "status": "validated"
+   }
+  },
+  "lb:lod:jong1": {
+   "mir hu just zwee Jongen an der Klass": {
+    "fr": "Il n'y a que deux garçons dans la classe",
+    "status": "validated"
+   },
+   "de Papp wunnt bei engem vu senge véier Jongen": {
+    "fr": "Le père habite chez l'un de ses quatre fils",
+    "status": "validated"
+   },
+   "dat ass dem Papp säi Jong !": {
+    "fr": "C'est le fils du père !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:meedchen1": {
+   "wat ass dat e léift Meedchen !": {
+    "fr": "Quelle gentille fille !",
+    "status": "validated"
+   },
+   "hie bestit e räicht Meedchen": {
+    "fr": "Il épouse une fille riche",
+    "status": "validated"
+   },
+   "dem Bäcker säi Meedche gëtt déi aner Woch bestuet": {
+    "fr": "La fille du boulanger se marie la semaine prochaine",
+    "status": "validated"
+   }
+  },
+  "lb:lod:grousspapp1": {
+   "säi Grousspapp war Buergermeeschter": {
+    "fr": "Son grand-père était bourgmestre",
+    "status": "validated"
+   }
+  },
+  "lb:lod:groussmamm1": {
+   "seng Groussmamm ass direkt nom Krich op d' Welt komm": {
+    "fr": "Sa grand-mère est née juste après la guerre",
+    "status": "validated"
+   }
+  },
+  "lb:lod:monni1": {
+   "ee vu menge Monnien ass nach Jonggesell": {
+    "fr": "Un de mes oncles est encore célibataire",
+    "status": "validated"
+   }
+  },
+  "lb:lod:tatta1": {
+   "d' Tatta huet hir Niessen op en Iessen invitéiert": {
+    "fr": "La tante a invité ses nièces à dîner",
+    "status": "validated"
+   }
+  },
+  "lb:lod:cousin1": {
+   "meng Frëndin gëtt mat mengem (rechten) Cousin bestuet": {
+    "fr": "Mon amie épouse mon (véritable) cousin",
+    "status": "validated"
+   }
+  },
+  "lb:lod:noper1": {
+   "mäi Fiederball ass bei den Noper an de Gaart geflunn": {
+    "fr": "Mon volant est allé dans le jardin des voisins",
+    "status": "validated"
+   },
+   "bei den Nopere si Walen": {
+    "fr": "Chez les voisins, il y a des élections",
+    "status": "validated"
+   },
+   "dee Schüler huet bei sengem Noper ofgeschriwwen": {
+    "fr": "L'élève a copié sur son voisin",
+    "status": "validated"
+   }
+  },
+  "lb:lod:ufank1": {
+   "fir den Ufank vun de Solde waren d' Kleederbutteker voller Leit": {
+    "fr": "Au début des soldes, les magasins de vêtements étaient pleins de monde",
+    "status": "validated"
+   }
+  },
+  "lb:lod:leit1": {
+   "et hate sech nëmmen zéng Leit fir eisen Trëppeltour ugemellt": {
+    "fr": "Seules dix personnes s'étaient inscrites pour notre visite guidée",
+    "status": "validated"
+   },
+   "d' Butteksfra hat haut vill Leit": {
+    "fr": "La commerçante avait beaucoup de monde aujourd'hui",
+    "status": "validated"
+   }
+  },
+  "lb:lod:persoun1": {
+   "beim Accident ass eng Persoun ëm d' Liewe komm": {
+    "fr": "Lors de l'accident, une personne a perdu la vie",
+    "status": "validated"
+   },
+   "et ass eng Persoun un der Dier, déi ech nach ni gesinn hunn": {
+    "fr": "Il y a une personne à la porte que je n'ai jamais vue",
+    "status": "validated"
+   },
+   "wat kascht den Entrée pro Persoun ?": {
+    "fr": "Combien coûte l'entrée par personne ?",
+    "status": "validated"
+   }
+  },
+  "lb:lod:propper1": {
+   "proppert Drénkwaasser ass fir de Mënsch liewensnoutwendeg": {
+    "fr": "L'eau potable propre est vitale pour l'être humain",
+    "status": "validated"
+   }
+  },
+  "lb:lod:mensch1": {
+   "hie war ewéi kee Mënsch méi!": {
+    "fr": "Il n'était plus qu'un homme / Il n'était plus lui-même !",
+    "status": "validated"
+   },
+   "ech sinn och nëmmen e Mënsch !": {
+    "fr": "Moi aussi je ne suis qu'un être humain !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:sangen1": {
+   "fir de Puppelchen ze berouegen, huet de Papp em e Schloflidd gesongen": {
+    "fr": "Pour endormir le bébé, le papa lui a chanté une berceuse",
+    "status": "validated"
+   }
+  },
+  "lb:lod:puppelchen1": {
+   "d' Mamm gëtt dem Puppelchen d' Fläsch": {
+    "fr": "La maman donne le biberon au bébé",
+    "status": "validated"
+   },
+   "ech ka meng Schong scho selwer strécken, ech si jo kee Puppelche méi!": {
+    "fr": "Je peux nouer mes chaussures tout seul, je ne suis plus un bébé !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kolleeg1": {
+   "de Weekend fueren ech mat engem Kolleeg an d' Vakanz": {
+    "fr": "Ce week-end, je pars en vacances avec un collègue",
+    "status": "validated"
+   },
+   "mäi Brudder gouf vun de Kolleegen op der Aarbecht lénks leie gelooss": {
+    "fr": "Mon frère s'est fait laisser tomber par ses collègues au travail",
+    "status": "validated"
+   }
+  },
+  "lb:lod:ginn1": {
+   "kanns de mer wannechgelift de Läffel ginn ?": {
+    "fr": "Peux-tu me passer la cuillère, s'il te plaît ?",
+    "status": "validated"
+   },
+   "meng Nopesch huet mir hiert Kand ze versuerge ginn": {
+    "fr": "Ma voisine m'a confié la garde de son enfant",
+    "status": "validated"
+   },
+   "de Paschtouer huet de Massendénger eng an d' Akaul ginn": {
+    "fr": "Le curé a flanqué une tape au servant de messe",
+    "status": "validated"
+   }
+  },
+  "lb:lod:soen1": {
+   "eist Klengt ka schonn eng ganz Partie Wierder soen": {
+    "fr": "Notre petit sait déjà dire plein de mots",
+    "status": "validated"
+   },
+   "ech hunn dech net däitlech héieren, so dat Wuert nach eng Kéier!": {
+    "fr": "Je ne t'ai pas bien entendu, répète ce mot encore une fois !",
+    "status": "validated"
+   },
+   "et gëtt Leit, déi kënnen den 's' net richteg soen": {
+    "fr": "Il y a des gens qui ne savent pas bien prononcer le « s »",
+    "status": "validated"
+   }
+  },
+  "lb:lod:froen1": {
+   "et huet keen dech eppes gefrot !": {
+    "fr": "Personne ne t'a rien demandé !",
+    "status": "validated"
+   },
+   "eis freet jo keen!": {
+    "fr": "Personne ne nous invite (jamais) !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:antweren1": {
+   "äntwer iergendeppes, hien ass souwisou hallef daf!": {
+    "fr": "Réponds n'importe quoi, il est de toute façon à moitié sourd !",
+    "status": "validated"
+   },
+   "wat hues du geäntwert , wéi en dech no mir gefrot huet?": {
+    "fr": "Qu'as-tu répondu quand il t'a demandé (mon avis) ?",
+    "status": "validated"
+   },
+   "et ass net einfach, op déi Fro ze äntweren": {
+    "fr": "Ce n'est pas facile de répondre à cette question",
+    "status": "validated"
+   }
+  },
+  "lb:lod:denken1": {
+   "ech ka vu Middegkeet net méi kloer denken": {
+    "fr": "Je n'arrive plus à réfléchir clairement depuis midi",
+    "status": "validated"
+   },
+   "mäi grousse Brudder denkt nach ëmmer ewéi e Kand": {
+    "fr": "Mon grand frère pense toujours comme un enfant",
+    "status": "validated"
+   },
+   "dat do gëtt mer ze denken !": {
+    "fr": "Ça, ça donne à réfléchir !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:mengen1": {
+   "meng net, ech géif dech fäerten!": {
+    "fr": "Ne le crois pas, j'aurais peur de toi !",
+    "status": "validated"
+   },
+   "den Examen ass bestëmmt net esou schwéier, wéi s de mengs": {
+    "fr": "L'examen n'est sûrement pas aussi difficile que tu le penses",
+    "status": "validated"
+   },
+   "wie mengt , dee weess näischt!": {
+    "fr": "Celui qui croit tout savoir ne sait rien",
+    "status": "validated"
+   }
+  },
+  "lb:lod:buch1": {
+   "ech liese grad e spannend Buch": {
+    "fr": "Je suis en train de lire un livre passionnant",
+    "status": "validated"
+   }
+  },
+  "lb:lod:liesen1": {
+   "beim Kaffi liesen ech gären d' Zeitung": {
+    "fr": "Au café, j'aime bien lire le journal",
+    "status": "validated"
+   }
+  },
+  "lb:lod:brauchen1": {
+   "hien huet vu Klengem un e Brëll gebraucht fir ze liesen": {
+    "fr": "Petit déjà, il avait besoin de lunettes pour lire",
+    "status": "validated"
+   }
+  },
+  "lb:lod:schreiwen1": {
+   "den Expediteur hat vergiess, seng Adress op de Pak ze schreiwen": {
+    "fr": "L'expéditeur a oublié d'écrire son adresse sur le colis",
+    "status": "validated"
+   },
+   "schreift ären Numm op d' Prüfungsblat!": {
+    "fr": "Inscrivez votre nom sur la feuille d'examen",
+    "status": "validated"
+   },
+   "d' Haus ass op mech geschriwwen": {
+    "fr": "La maison est à mon nom",
+    "status": "validated"
+   }
+  },
+  "lb:lod:lauschteren1": {
+   "hues du de Moien de Radio gelauschtert ?": {
+    "fr": "As-tu écouté la radio ce matin ?",
+    "status": "validated"
+   },
+   "mir wollten dee Concert lauschtere goen, mee e war schonn ausverkaaft": {
+    "fr": "On voulait aller à ce concert, mais c'était sold out",
+    "status": "validated"
+   },
+   "lauschter net, wat deen Eefalt seet!": {
+    "fr": "N'écoute pas ce que dit cet imbécile !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kucken1": {
+   "kuck mech emol an d' Aen!": {
+    "fr": "Regarde-moi dans les yeux !",
+    "status": "validated"
+   },
+   "solle mer e bëssen Tëlee kucken ?": {
+    "fr": "On regarde un peu la télé ?",
+    "status": "validated"
+   },
+   "mir hunn de ganzen Owend Fotoe gekuckt": {
+    "fr": "Nous avons regardé des photos toute la soirée",
+    "status": "validated"
+   }
+  },
+  "lb:lod:schlofen1": {
+   "ech leie gär um Bauch fir ze schlofen": {
+    "fr": "Pour dormir, je préfère être sur le ventre",
+    "status": "validated"
+   },
+   "schlof gutt an dreem schéin!": {
+    "fr": "Dors bien et fais de beaux rêves !",
+    "status": "validated"
+   },
+   "schlof léiwer nach eng Nuecht driwwer!": {
+    "fr": "Réfléchis encore une nuit avant de décider ! / Dors encore une nuit là-dessus !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:wunnen1": {
+   "mir wunnen an enger aler Millen, déi mer restauréiert hunn": {
+    "fr": "Nous habitons dans un vieux moulin que nous avons restauré",
+    "status": "validated"
+   },
+   "vill Leit wunnen um Land a fueren all Dag an d' Stad schaffen": {
+    "fr": "Beaucoup de gens habitent à la campagne et vont travailler en ville tous les jours",
+    "status": "validated"
+   },
+   "mir wunne scho sechs Joer an dëser Gemeng": {
+    "fr": "Nous habitons depuis six ans dans cette commune",
+    "status": "validated"
+   }
+  },
+  "lb:lod:fueren1": {
+   "all Dag fueren Dausende vun Automobilisten iwwer dës Bréck": {
+    "fr": "Tous les jours, des milliers d'automobilistes passent sur ce pont",
+    "status": "validated"
+   },
+   "op der Musel fuere vill Schëffer": {
+    "fr": "Sur la Moselle, beaucoup de bateaux naviguent",
+    "status": "validated"
+   },
+   "du muss mech mam Auto mathuelen, ech kann net fueren !": {
+    "fr": "Tu dois me prendre en voiture, je ne sais pas conduire !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:lafen1": {
+   "du kanns méi séier lafen ewéi ech": {
+    "fr": "Tu sais courir plus vite que moi",
+    "status": "validated"
+   },
+   "am Turnen hu mer missen an dräi Minutten zweemol ëm d' Schoulgebai lafen": {
+    "fr": "En sport, on devait faire deux tours de l'école en trois minutes",
+    "status": "validated"
+   },
+   "hie leeft fir all Bobbo bei den Dokter": {
+    "fr": "Il court chez le médecin pour chaque bobo",
+    "status": "validated"
+   }
+  },
+  "lb:lod:kafen1": {
+   "ech kafe mir elo eng gutt Mettwurscht!": {
+    "fr": "Je viens de m'acheter une bonne saucisse de Mettwurscht !",
+    "status": "validated"
+   },
+   "mir hunn net genuch Suen, fir eis en Haus ze kafen": {
+    "fr": "Nous n'avons pas assez d'argent pour acheter une maison",
+    "status": "validated"
+   },
+   "vun dengem gudde Rot kann ech mer näischt kafen": {
+    "fr": "Avec tes bons conseils, je ne peux rien m'acheter / Grâce à ton bon conseil, je n'achète rien",
+    "status": "validated"
+   }
+  },
+  "lb:lod:bezuelen1": {
+   "de Client huet d' Wuer boer bezuelt": {
+    "fr": "Le client a payé la marchandise cash",
+    "status": "validated"
+   },
+   "du muss drun denken, den Affekot ze bezuelen !": {
+    "fr": "Pense à payer l'avocat !",
+    "status": "validated"
+   },
+   "ech ginn (d'Rechnung) bei de Comptoir bezuelen": {
+    "fr": "Je vais payer (l'addition) au comptoir",
+    "status": "validated"
+   }
+  },
+  "lb:lod:leieren2": {
+   "ech sinn an engem Cours, fir Lëtzebuergesch ze léieren": {
+    "fr": "Je suis dans un cours pour apprendre le luxembourgeois",
+    "status": "validated"
+   },
+   "ech hu wëlles, en Handwierk ze léieren": {
+    "fr": "J'ai envie d'apprendre un métier manuel",
+    "status": "validated"
+   },
+   "mäin Neveu léiert Piano (spillen)": {
+    "fr": "Mon neveu apprend le piano",
+    "status": "validated"
+   }
+  },
+  "lb:lod:hellefen1": {
+   "hie steet do, näischt ze maachen, amplaz ze hëllefen": {
+    "fr": "Il reste là à ne rien faire, au lieu d'aider",
+    "status": "validated"
+   },
+   "den Dokter huet alles gemaach, fir der Patientin ze hëllefen": {
+    "fr": "Le médecin a tout fait pour aider la patiente",
+    "status": "validated"
+   },
+   "d' Kanner hu gehollef , de Chrëschtbeemche rëschten": {
+    "fr": "Les enfants ont aidé à décorer le sapin de Noël",
+    "status": "validated"
+   }
+  },
+  "lb:lod:waarden1": {
+   "waart , bis de geruff gëss!": {
+    "fr": "Attends d'être appelé !",
+    "status": "validated"
+   },
+   "waart net, bis et ze spéit ass!": {
+    "fr": "N'attends pas qu'il soit trop tard !",
+    "status": "validated"
+   },
+   "well méi Personal agestallt ginn ass, mussen d' Clienten net méi esou laang op d' Iesse waarden": {
+    "fr": "Comme on a embauché plus de personnel, les clients ne doivent plus attendre aussi longtemps pour manger",
+    "status": "validated"
+   }
+  },
+  "lb:lod:sichen1": {
+   "ech hunn de ganzen Dag mäi Liesbrëll gesicht": {
+    "fr": "J'ai cherché mes lunettes de lecture toute la journée",
+    "status": "validated"
+   },
+   "d' Police sicht de Mäerder": {
+    "fr": "La police recherche le meurtrier",
+    "status": "validated"
+   },
+   "fir dëse Poste gëtt en Akadeemiker gesicht": {
+    "fr": "On recherche un universitaire pour ce poste",
+    "status": "validated"
+   }
+  },
+  "lb:lod:fannen1": {
+   "ech hunn am Bësch eng Auer fonnt": {
+    "fr": "J'ai trouvé une montre dans la forêt",
+    "status": "validated"
+   },
+   "et fannen sech ëmmer Leit, déi op seng Tricken erafalen": {
+    "fr": "Il se trouve toujours des gens pour tomber dans le panneau",
+    "status": "validated"
+   },
+   "maach der keng Gedanken, dat fënnt sech (schonn)!": {
+    "fr": "Ne t'inquiète pas, ça va s'arranger (tout seul) !",
+    "status": "validated"
+   }
+  },
+  "lb:lod:huelen1": {
+   "huel (der) e Stull, et sinn der genuch do!": {
+    "fr": "Prends une chaise, il y en a assez !",
+    "status": "validated"
+   },
+   "de Papp huet de Bouf mat der Hand geholl": {
+    "fr": "Le papa a pris le garçon dans ses bras",
+    "status": "validated"
+   },
+   "Puppelcher, déi bei der Gebuert mat der Ventouse geholl ginn , hu meeschtens fir eng Zäit de Kapp verformt": {
+    "fr": "Les bébés extraits avec la ventouse ont souvent la tête déformée pendant un temps",
+    "status": "validated"
+   }
+  },
+  "lb:lod:brengen1": {
+   "eisen Noper bréngt eis haut eng Kouert Holz": {
+    "fr": "Notre voisin nous apporte aujourd'hui une corde de bois",
+    "status": "validated"
+   },
+   "de Bréifdréier huet e Pak bruecht": {
+    "fr": "Le facteur a apporté un colis",
+    "status": "validated"
+   },
+   "kommt, mer bréngen déi Saach hanner eis!": {
+    "fr": "Venez, on règle cette affaire entre nous !",
+    "status": "validated"
    }
   }
  }

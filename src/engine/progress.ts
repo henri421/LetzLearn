@@ -8,8 +8,24 @@ export interface WeekDayStats {
   isToday: boolean;
 }
 
+export interface ForecastDay {
+  label: string;
+  count: number;
+  isToday: boolean;
+}
+
+export interface WorstWord {
+  lemma: string;
+  fails: number;
+}
+
 export interface LangStats {
   due: number;
+  objectiveMinutes: number;
+  coverageTier1: number | null;
+  forecast7: ForecastDay[];
+  worst: WorstWord[];
+  wordOfTheDay: string | null;
   total: number;
   known: number;
   mastered: number;
@@ -111,8 +127,43 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
   const totalPractice = practiceLogs.length;
   const successCount = practiceLogs.filter((p) => p.success).length;
 
+  // Prévision : cartes dues par jour sur les 7 prochains jours.
+  const forecast7: ForecastDay[] = [];
+  const todayDay = calendarDay(new Date(now));
+  for (let i = 0; i < 7; i++) {
+    const dayStart = todayDay + i * DAY_MS;
+    const dayEnd = dayStart + DAY_MS;
+    forecast7.push({
+      label: DAY_LABELS[(new Date(dayStart).getUTCDay() + 6) % 7],
+      count: cards.filter((c) => c.due >= dayStart && c.due < dayEnd).length,
+      isToday: i === 0,
+    });
+  }
+
+  // Mots les plus souvent ratés (pratique).
+  const failByLex = new Map<string, number>();
+  for (const p of practiceLogs) {
+    if (!p.success && p.lexemeId) failByLex.set(p.lexemeId, (failByLex.get(p.lexemeId) ?? 0) + 1);
+  }
+  const worst: WorstWord[] = [...failByLex.entries()]
+    .map(([id, fails]) => ({ lemma: lexById.get(id)?.lemma ?? id, fails }))
+    .sort((a, b) => b.fails - a.fails)
+    .slice(0, 5);
+
+  // Mot du jour : pioche déterministe dans le palier 1.
+  const tier1 = pack.lexemes.filter((l) => l.tier === 1);
+  const doy = Math.floor(now / DAY_MS) % 365;
+  const wordOfTheDay = tier1.length > 0 ? tier1[doy % tier1.length].lemma : null;
+
+  const cov = byTier[1] && byTier[1].total > 0 ? Math.round((byTier[1].known / byTier[1].total) * 100) : null;
+
   return {
     due,
+    objectiveMinutes: Math.round(due * 0.3),
+    coverageTier1: cov,
+    forecast7,
+    worst,
+    wordOfTheDay,
     total: cards.length,
     known,
     mastered,
