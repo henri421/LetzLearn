@@ -3,9 +3,45 @@
  "lang": "lb",
  "status": "draft",
  "examples_fr": {
+  "lb:lod:moien2": {
+   "moien , wéi geet et?": {
+    "fr": "Comment ça va ?",
+    "status": "draft"
+   }
+  },
+  "lb:lod:september1": {
+   "ech schaffen zënter dem September an enger neier Boîte": {
+    "fr": "je travaille",
+    "status": "draft"
+   }
+  },
   "lb:lod:auer1": {
    "wéi vill Auer ass et?": {
     "fr": "Quelle heure est-il ?",
+    "status": "draft"
+   }
+  },
+  "lb:lod:post1": {
+   "hie schafft bei der Post": {
+    "fr": "il travaille",
+    "status": "draft"
+   }
+  },
+  "lb:lod:paerd1": {
+   "hie schafft ewéi e Päerd": {
+    "fr": "il travaille",
+    "status": "draft"
+   }
+  },
+  "lb:lod:bau1": {
+   "hie schafft um Bau": {
+    "fr": "il travaille",
+    "status": "draft"
+   }
+  },
+  "lb:lod:senior1": {
+   "ech schaffen an engem Fleegeheem fir Senioren": {
+    "fr": "je travaille",
     "status": "draft"
    }
   }
