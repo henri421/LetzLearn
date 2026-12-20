@@ -9,6 +9,13 @@ const lb: Normalization = {
   accepted_without_diacritics: true,
 };
 
+const en: Normalization = {
+  lowercase: true,
+  fold_diacritics: {},
+  punctuation: " .,;:!?«»\"'()-",
+  accepted_without_diacritics: false,
+};
+
 describe('normalizeInput', () => {
   it('replie casse, diacritiques et ponctuation', () => {
     expect(normalizeInput('  Wéi   geet et? ', lb)).toBe('wei geet et');
@@ -43,5 +50,21 @@ describe('answersMatchAny', () => {
     const { answersMatchAny } = await import('./normalize');
     expect(answersMatchAny('villmools', ['Merci', 'Villmools'], lb)).toBe(true);
     expect(answersMatchAny('besoin', ['hunn'], lb)).toBe(false);
+  });
+});
+
+describe('normalisation anglais', () => {
+  it('replie la casse et ignore la ponctuation, sans toucher aux diacritiques', () => {
+    expect(normalizeInput('  Hello,   World! ', en)).toBe('hello world');
+    expect(normalizeInput("What's up?", en)).toBe('whats up');
+  });
+
+  it('accepte une saisie équivalente après normalisation', () => {
+    expect(answersMatch('Thank you!', 'thank you', en)).toBe(true);
+    expect(answersMatch('goodbye', 'hello', en)).toBe(false);
+  });
+
+  it("n'accepte pas de variante sans diacritiques (l'anglais n'en a pas)", () => {
+    expect(isDiacriticFreeMatch('cafe', 'café', en)).toBe(false);
   });
 });

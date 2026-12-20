@@ -1,0 +1,107 @@
+# Basic English vocabulary — beginner tier 1 (100 words)
+# One word (or form) per line. Lines starting with # are ignored.
+# Homographs: add "| POS" to pick the right entry.
+#   POS: SUBST (noun), VRB (verb), ADJ, ADV, PRON, CONJ, PREP,
+#   NB (numeral), INTERJ, PART, ART.
+#   Example: "that | PRON" gives the demonstrative, not the conjunction.
+
+hello
+hi
+goodbye
+bye
+please
+thank
+thanks
+yes
+no
+sorry
+excuse
+pardon
+the
+a
+an
+this
+that | PRON
+these
+those
+I
+you
+he
+she
+it
+we
+they
+me
+him
+her
+us
+them
+my
+your
+his
+our
+their
+and
+but
+or
+not
+if
+when
+because
+so
+than
+then
+now
+there
+here
+how
+be | VRB
+have | VRB
+do | VRB
+say
+get
+make
+go
+know
+take
+see
+come
+think
+want
+give
+use
+find
+tell
+ask
+need
+work | VRB
+good
+new
+first
+big
+small
+other
+only
+very
+just
+also
+well | ADV
+right | ADJ
+all
+some
+most
+more
+time
+year
+people
+way
+day
+man
+woman
+child
+life
+world
+home
+water
+food
+house

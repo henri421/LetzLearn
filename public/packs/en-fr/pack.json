@@ -1,0 +1,5036 @@
+{
+ "schema_version": 1,
+ "lang": "en",
+ "source_lang": "fr",
+ "name": "English",
+ "lexemes": [
+  {
+   "id": "en:wikt:hello",
+   "lang": "en",
+   "lemma": "hello",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "bonjour",
+     "register": null
+    },
+    {
+     "gloss_fr": "salut",
+     "register": null
+    }
+   ],
+   "ipa": "hɛˈloʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 1,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hello?",
+     "fr": "Il y a quelqu'un ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hello.",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hello!",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-hello.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:hi",
+   "lang": "en",
+   "lemma": "hi",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "salut",
+     "register": null
+    }
+   ],
+   "ipa": "haɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 2,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hi!",
+     "fr": "Salut !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hi.",
+     "fr": "Salut !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hi, Doctor!",
+     "fr": "Bonjour Docteur !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Jatinder190124-hi.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:goodbye",
+   "lang": "en",
+   "lemma": "goodbye",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "bon vent",
+     "register": null
+    },
+    {
+     "gloss_fr": "au revoir",
+     "register": null
+    }
+   ],
+   "ipa": "ɡʊdˈbaɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 3,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Goodbye.",
+     "fr": "Au revoir.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Goodbye!",
+     "fr": "Au revoir !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Goodbye, brother.",
+     "fr": "Au revoir, mon frère.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Pvanp7-goodbye.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:bye",
+   "lang": "en",
+   "lemma": "bye",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Au revoir",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "baɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 4,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Bye.",
+     "fr": "Ciao.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Bye!",
+     "fr": "Au revoir !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Good-Bye!",
+     "fr": "Au revoir !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Baswameenakshi-bye.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:please",
+   "lang": "en",
+   "lemma": "please",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "plaire",
+     "register": null
+    }
+   ],
+   "ipa": "pliːz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 5,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Please...",
+     "fr": "Je vous en prie.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Please?",
+     "fr": "Comment ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Please!",
+     "fr": "S'il vous plait !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-please.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:thank",
+   "lang": "en",
+   "lemma": "thank",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Remercier",
+     "register": null
+    }
+   ],
+   "ipa": "ˈθæŋk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 6,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Thanks?",
+     "fr": "Merci ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Thanks.",
+     "fr": "Je te remercie.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Thanks!",
+     "fr": "Merci !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Simplificationalizer-thank.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:thanks",
+   "lang": "en",
+   "lemma": "thanks",
+   "pos": "INTERJ",
+   "senses": [
+    {
+     "gloss_fr": "merci",
+     "register": null
+    }
+   ],
+   "ipa": "ˈθæŋks",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 7,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Thanks?",
+     "fr": "Merci ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Thanks.",
+     "fr": "Je te remercie.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Thanks!",
+     "fr": "Merci !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-thanks.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:yes",
+   "lang": "en",
+   "lemma": "yes",
+   "pos": "PART",
+   "senses": [
+    {
+     "gloss_fr": "oui",
+     "register": null
+    },
+    {
+     "gloss_fr": "si",
+     "register": null
+    }
+   ],
+   "ipa": "jɛs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 8,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Yes?",
+     "fr": "Oui ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Yes!",
+     "fr": "Oui !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Yes.",
+     "fr": "Oui.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-yes.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:no",
+   "lang": "en",
+   "lemma": "no",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "Non. il s'utilise soit pour marquer le désaccord avec une question positive, soit l'accord à une question négative",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "nəʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 9,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "No!",
+     "fr": "Non !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "No?",
+     "fr": "Non ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "No.",
+     "fr": "Non !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-no.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:sorry",
+   "lang": "en",
+   "lemma": "sorry",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "désolé",
+     "register": null
+    },
+    {
+     "gloss_fr": "regrettant",
+     "register": null
+    }
+   ],
+   "ipa": "ˈsɒɹi",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 10,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Sorry?",
+     "fr": "Pardon ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sorry.",
+     "fr": "Excuse-moi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sorry!",
+     "fr": "Excuse-moi.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-sorry.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:excuse",
+   "lang": "en",
+   "lemma": "excuse",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "excuser",
+     "register": null
+    },
+    {
+     "gloss_fr": "pardonner",
+     "register": null
+    }
+   ],
+   "ipa": "ɪkˈskjuːz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 11,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Excuse me...",
+     "fr": "Désolé...",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Excuse me?!",
+     "fr": "Pardon ?!",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Excuse me!",
+     "fr": "Excusez-moi !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-excuse.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:pardon",
+   "lang": "en",
+   "lemma": "pardon",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "pardon",
+     "register": null
+    },
+    {
+     "gloss_fr": "grâce",
+     "register": null
+    }
+   ],
+   "ipa": "ˈpɑːdn̩",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 12,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Pardon.",
+     "fr": "Excusez-moi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Pardon?",
+     "fr": "Pardon ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Pardon!",
+     "fr": "Pardon !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-pardon.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:the",
+   "lang": "en",
+   "lemma": "the",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "le",
+     "register": null
+    },
+    {
+     "gloss_fr": "la",
+     "register": null
+    }
+   ],
+   "ipa": "ðə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 13,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "The bitch!",
+     "fr": "La salope !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "The fuck?",
+     "fr": "C'est quoi ce bordel ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "The farm!",
+     "fr": "La ferme !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Rachlel-the.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:a",
+   "lang": "en",
+   "lemma": "a",
+   "pos": "NB",
+   "senses": [
+    {
+     "gloss_fr": "a",
+     "register": null
+    }
+   ],
+   "ipa": "eɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 14,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "A pleasure!",
+     "fr": "Enchanté.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "A house!",
+     "fr": "Maison !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "What a pigsty!",
+     "fr": "Quel foutoir !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Rachlel-a.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:this",
+   "lang": "en",
+   "lemma": "this",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "ce",
+     "register": null
+    },
+    {
+     "gloss_fr": "cette",
+     "register": null
+    }
+   ],
+   "ipa": "ðɪs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 16,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "This rocks!",
+     "fr": "Ça décoiffe !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Detach this.",
+     "fr": "Détache.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Read this!",
+     "fr": "Lisez ça !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Opsylac-this.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:that",
+   "lang": "en",
+   "lemma": "that",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "ça",
+     "register": null
+    },
+    {
+     "gloss_fr": "cela",
+     "register": null
+    }
+   ],
+   "ipa": "ðət",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 17,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "That stings!",
+     "fr": "Ça pique !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "That rhymes.",
+     "fr": "Ça rime.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Read that!",
+     "fr": "Lisez ça !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:these",
+   "lang": "en",
+   "lemma": "these",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "ces",
+     "register": null
+    },
+    {
+     "gloss_fr": "ces …-ci",
+     "register": null
+    }
+   ],
+   "ipa": "ðiːz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 18,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Take these.",
+     "fr": "Prends ça.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "These are beans.",
+     "fr": "Ce sont des fèves.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "These are universals.",
+     "fr": "Ce sont des universaux.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-these.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:those",
+   "lang": "en",
+   "lemma": "those",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "ces",
+     "register": null
+    }
+   ],
+   "ipa": "ðəʊz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 19,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Eat those.",
+     "fr": "Mangez ceux-là.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Avoid those.",
+     "fr": "Évite-les.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Those socks reek.",
+     "fr": "Ces chaussettes empestent.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-those.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:she",
+   "lang": "en",
+   "lemma": "she",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "elle",
+     "register": null
+    }
+   ],
+   "ipa": "ʃiː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 23,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "She succeeded.",
+     "fr": "Elle a réussi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "She hopes.",
+     "fr": "Elle espère.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "She dances.",
+     "fr": "Elle danse.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-she.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:it",
+   "lang": "en",
+   "lemma": "it",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "il",
+     "register": null
+    },
+    {
+     "gloss_fr": "elle",
+     "register": null
+    }
+   ],
+   "ipa": "ɪt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 24,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "It sucks.",
+     "fr": "Ça craint.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Destroy it!",
+     "fr": "Détruisez-le !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Use it!",
+     "fr": "Utilisez-le !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-IT.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:we",
+   "lang": "en",
+   "lemma": "we",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "nous",
+     "register": null
+    },
+    {
+     "gloss_fr": "on",
+     "register": null
+    }
+   ],
+   "ipa": "wiː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 25,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "We conceded.",
+     "fr": "Nous avons admis notre défaite.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "We refuse.",
+     "fr": "Nous refusons.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "We smoke.",
+     "fr": "Nous avons fumé.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Unignoramus-we.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:they",
+   "lang": "en",
+   "lemma": "they",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "ils",
+     "register": null
+    },
+    {
+     "gloss_fr": "elles",
+     "register": null
+    }
+   ],
+   "ipa": "ˈðeɪ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 26,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "They partied.",
+     "fr": "Ils ont fait la fête.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "They bleed.",
+     "fr": "Elles saignent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "They dance.",
+     "fr": "Ils dansent.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-they.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:him",
+   "lang": "en",
+   "lemma": "him",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "lui",
+     "register": null
+    },
+    {
+     "gloss_fr": "le",
+     "register": null
+    }
+   ],
+   "ipa": "ˈhɪm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 28,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Cover him.",
+     "fr": "Couvre-le.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Shake him.",
+     "fr": "Secoue-le.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Kick him!",
+     "fr": "Donne-lui un coup de pied!",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-him.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:us",
+   "lang": "en",
+   "lemma": "us",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "nous",
+     "register": null
+    }
+   ],
+   "ipa": "əs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 30,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Protect us.",
+     "fr": "Protégez-nous.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Believe us.",
+     "fr": "Faites-nous confiance.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Trust us.",
+     "fr": "Faites-nous confiance.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-us.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:them",
+   "lang": "en",
+   "lemma": "them",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "les",
+     "register": null
+    },
+    {
+     "gloss_fr": "leur",
+     "register": null
+    }
+   ],
+   "ipa": "ˈðɛm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 31,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Approach them!",
+     "fr": "Rapproche-toi d'eux !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Take them!",
+     "fr": "Prends-les !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Reject them.",
+     "fr": "Refuse-les.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-them.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:my",
+   "lang": "en",
+   "lemma": "my",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "mon",
+     "register": null
+    },
+    {
+     "gloss_fr": "ma",
+     "register": null
+    }
+   ],
+   "ipa": "maɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 32,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "My Lord!",
+     "fr": "Seigneur !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "My Lord.",
+     "fr": "Seigneur.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "My precious.",
+     "fr": "Mon précieux.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-my.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:your",
+   "lang": "en",
+   "lemma": "your",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "ton",
+     "register": null
+    },
+    {
+     "gloss_fr": "ta",
+     "register": null
+    }
+   ],
+   "ipa": "jɔː(ɹ)",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 33,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Yours?",
+     "fr": "Le tien?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Your name?",
+     "fr": "Comment est-ce que tu t'appelles ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Your names?",
+     "fr": "Comment est-ce que tu t'appelles ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-your.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:his",
+   "lang": "en",
+   "lemma": "his",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "son",
+     "register": null
+    },
+    {
+     "gloss_fr": "sa",
+     "register": null
+    }
+   ],
+   "ipa": "ɪz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 34,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "I ate his.",
+     "fr": "C'est le sien que j'ai mangé.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hold his hand.",
+     "fr": "Tenez-lui la main.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "His stomach hurts.",
+     "fr": "Son estomac est malade.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-his.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:our",
+   "lang": "en",
+   "lemma": "our",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "notre",
+     "register": null
+    },
+    {
+     "gloss_fr": "nos",
+     "register": null
+    }
+   ],
+   "ipa": "ˈaʊə(ɹ)",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 35,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Our condolences.",
+     "fr": "Nos condoléances.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Our condolences!",
+     "fr": "Condoléances !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Our mom died.",
+     "fr": "Notre mère est morte.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:their",
+   "lang": "en",
+   "lemma": "their",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "leur",
+     "register": null
+    },
+    {
+     "gloss_fr": "leurs",
+     "register": null
+    }
+   ],
+   "ipa": "ðɛə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 36,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Their daughters died.",
+     "fr": "Leurs filles sont mortes.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Their daughter died.",
+     "fr": "Leur fille est morte.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Their sons died.",
+     "fr": "Leurs fils sont morts.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-their.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:but",
+   "lang": "en",
+   "lemma": "but",
+   "pos": "PREP",
+   "senses": [
+    {
+     "gloss_fr": "Mais, cependant ; introduit une proposition qui contraste ou contredit la proposition ou phrase précédente",
+     "register": null
+    },
+    {
+     "gloss_fr": "Sauf",
+     "register": null
+    }
+   ],
+   "ipa": "ˈbʌt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 38,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "But look!",
+     "fr": "Mais regarde !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "No buts!",
+     "fr": "Il n'y a pas de mais !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "But why?",
+     "fr": "Mais pourquoi ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-but.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:or",
+   "lang": "en",
+   "lemma": "or",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "ou",
+     "register": null
+    }
+   ],
+   "ipa": "ə(ɹ)",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 39,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Or what?",
+     "fr": "Sinon quoi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Cash or card?",
+     "fr": "En espèces ou par carte ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "All or nothing!",
+     "fr": "Tout ou rien !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-or.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:not",
+   "lang": "en",
+   "lemma": "not",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "[[ne]] ... [[pas]]",
+     "register": null
+    },
+    {
+     "gloss_fr": "pas",
+     "register": null
+    }
+   ],
+   "ipa": "nɒt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 40,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Not interested!",
+     "fr": "Cela ne m’intéresse pas !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Not quite.",
+     "fr": "Pas exactement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Not inspired?",
+     "fr": "En manque d'inspiration ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-not.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:if",
+   "lang": "en",
+   "lemma": "if",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "si",
+     "register": null
+    },
+    {
+     "gloss_fr": "que",
+     "register": null
+    }
+   ],
+   "ipa": "ɪf",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 41,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "If only.",
+     "fr": "Si seulement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "If only!",
+     "fr": "Si seulement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "If completed.",
+     "fr": "Si fait.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-if.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:when",
+   "lang": "en",
+   "lemma": "when",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "quand",
+     "register": null
+    }
+   ],
+   "ipa": "wɛn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 42,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "When?",
+     "fr": "Quand ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "\"When?\" \"Never.\"",
+     "fr": "« Lorsque ? » « Jamais. »",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Until when?",
+     "fr": "Jusqu'à quand ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-when.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:because",
+   "lang": "en",
+   "lemma": "because",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "parce que",
+     "register": null
+    },
+    {
+     "gloss_fr": "car",
+     "register": null
+    }
+   ],
+   "ipa": "bɪkəz",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 43,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "\"Why?\" \"Because!\"",
+     "fr": "« Pourquoi ? » « Parce que ! »",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Because of what?",
+     "fr": "À cause de quoi?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "\"Why?\" \"Just because.\"",
+     "fr": "« Pourquoi ? » « Juste comme ça. »",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Unignoramus-because.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:so",
+   "lang": "en",
+   "lemma": "so",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "Afin que (suivi par le subjonctif), pour que (suivi par le subjonctif)",
+     "register": null
+    }
+   ],
+   "ipa": "səʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 44,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "So?",
+     "fr": "Et alors ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "So, why?",
+     "fr": "Pourquoi, donc ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "So true.",
+     "fr": "C'est tellement vrai !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-so.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:than",
+   "lang": "en",
+   "lemma": "than",
+   "pos": "CONJ",
+   "senses": [
+    {
+     "gloss_fr": "Que (comparaison)",
+     "register": null
+    }
+   ],
+   "ipa": "ðæn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 45,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "More than you!",
+     "fr": "Plus que vous !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Better than nothing.",
+     "fr": "C'est mieux que rien.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nothing easier than that!",
+     "fr": "Rien n'est plus facile !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-than.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:then",
+   "lang": "en",
+   "lemma": "then",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "alors",
+     "register": null
+    },
+    {
+     "gloss_fr": "là",
+     "register": null
+    }
+   ],
+   "ipa": "ðɛn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 46,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Why then?",
+     "fr": "Et pourquoi ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Why, then?",
+     "fr": "Pourquoi, donc ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Speak then!",
+     "fr": "Alors parle !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-then.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:now",
+   "lang": "en",
+   "lemma": "now",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "Maintenant",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "naʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 47,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Now!",
+     "fr": "Va !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Choose now!",
+     "fr": "Choisis maintenant !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Go now!",
+     "fr": "Pars maintenant !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:there",
+   "lang": "en",
+   "lemma": "there",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "là",
+     "register": null
+    },
+    {
+     "gloss_fr": "là-bas",
+     "register": null
+    }
+   ],
+   "ipa": "ðə(ɹ)",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 48,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Dig there!",
+     "fr": "Creuse là !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Stay there!",
+     "fr": "Restes-y !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Go there!",
+     "fr": "Monte là-haut !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vivekteraiyavt-there.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:here",
+   "lang": "en",
+   "lemma": "here",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "Ici",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "hɪə̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 49,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Here.",
+     "fr": "Là !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Here!",
+     "fr": "Ici!",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Here?",
+     "fr": "Là ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vivekteraiyavt-here.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:how",
+   "lang": "en",
+   "lemma": "how",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "comment",
+     "register": null
+    },
+    {
+     "gloss_fr": "comme",
+     "register": null
+    }
+   ],
+   "ipa": "haʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 50,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "How?",
+     "fr": "Comment ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "How cruel!",
+     "fr": "Quelle cruauté !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "How beastly!",
+     "fr": "Quel acte bestial !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-how.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:be",
+   "lang": "en",
+   "lemma": "be",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "Être",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈbiː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 51,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Be ready.",
+     "fr": "Sois prêt.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Could be!",
+     "fr": "Sans doute !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Be brilliant!",
+     "fr": "Sois brillant !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-would-be.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:have",
+   "lang": "en",
+   "lemma": "have",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "avoir",
+     "register": null
+    },
+    {
+     "gloss_fr": "prendre",
+     "register": null
+    }
+   ],
+   "ipa": "hæv",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 52,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "They have.",
+     "fr": "Ils l'ont fait.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Have patience.",
+     "fr": "Sois patient.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Have mercy.",
+     "fr": "Aies pitié.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-have.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:do",
+   "lang": "en",
+   "lemma": "do",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "Exécuter, agir, faire",
+     "register": null
+    },
+    {
+     "gloss_fr": "Suffire, être suffisant",
+     "register": null
+    }
+   ],
+   "ipa": "də",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 53,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Do drugs.",
+     "fr": "Droguez-vous.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Do homework!",
+     "fr": "Faites les devoirs !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Nothing doing!",
+     "fr": "En aucune manière !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:say",
+   "lang": "en",
+   "lemma": "say",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "dire",
+     "register": null
+    },
+    {
+     "gloss_fr": "réciter",
+     "register": null
+    }
+   ],
+   "ipa": "seɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 54,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Say yes!",
+     "fr": "Dis oui !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Say \"cheese!\"",
+     "fr": "Dites « cheese » !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Say yes.",
+     "fr": "Dis oui !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-nay-say.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:get",
+   "lang": "en",
+   "lemma": "get",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "obtenir",
+     "register": null
+    },
+    {
+     "gloss_fr": "recevoir",
+     "register": null
+    }
+   ],
+   "ipa": "ɡɛt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 55,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Get changed!",
+     "fr": "Change de vêtements.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Get comfortable.",
+     "fr": "Mets-toi à l'aise.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Get cancer!",
+     "fr": "Attrapez le cancer !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-get.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:make",
+   "lang": "en",
+   "lemma": "make",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "faire",
+     "register": null
+    },
+    {
+     "gloss_fr": "créer",
+     "register": null
+    }
+   ],
+   "ipa": "meɪk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 56,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Make room!",
+     "fr": "Faites place !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Make this.",
+     "fr": "Crée ça !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Make sail!",
+     "fr": "Hissez la grand-voile !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-make.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:go",
+   "lang": "en",
+   "lemma": "go",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "Aller",
+     "register": null
+    },
+    {
+     "gloss_fr": "Se rendre",
+     "register": null
+    }
+   ],
+   "ipa": "ɡəʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 57,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Go.",
+     "fr": "Va !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Go!",
+     "fr": "Allons-y !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Go sleep!",
+     "fr": "Allez dormir !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-go.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:know",
+   "lang": "en",
+   "lemma": "know",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "savoir",
+     "register": null
+    },
+    {
+     "gloss_fr": "connaître",
+     "register": null
+    }
+   ],
+   "ipa": "nəʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 58,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ziri knows.",
+     "fr": "Ziri sait.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "They know.",
+     "fr": "Ils sont au courant.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Skura knows.",
+     "fr": "Skura est au courant.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-know.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:take",
+   "lang": "en",
+   "lemma": "take",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "Prendre, enlever (possession de quelque chose ; par opposition à donner)",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈteɪ̯k",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 59,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Take them!",
+     "fr": "Prends-les !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Take drugs.",
+     "fr": "Prenez de la drogue.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Take everything!",
+     "fr": "Prends tout !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-take.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:see",
+   "lang": "en",
+   "lemma": "see",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "voir",
+     "register": null
+    }
+   ],
+   "ipa": "siː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 60,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "See?",
+     "fr": "Tu vois ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "See ya.",
+     "fr": "À plus.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "See ya!",
+     "fr": "Salut !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-see.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:come",
+   "lang": "en",
+   "lemma": "come",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "venir",
+     "register": null
+    },
+    {
+     "gloss_fr": "arriver",
+     "register": null
+    }
+   ],
+   "ipa": "kʌm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 61,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Coming!",
+     "fr": "Je viens !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Come.",
+     "fr": "Viens.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Come!",
+     "fr": "Viens !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-come.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:think",
+   "lang": "en",
+   "lemma": "think",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "penser",
+     "register": null
+    },
+    {
+     "gloss_fr": "réfléchir",
+     "register": null
+    }
+   ],
+   "ipa": "ˈθɪŋk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 62,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Think!",
+     "fr": "Penses-tu !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Think.",
+     "fr": "Réfléchissez.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Think quickly!",
+     "fr": "Pense vite !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-think.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:want",
+   "lang": "en",
+   "lemma": "want",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "vouloir",
+     "register": null
+    }
+   ],
+   "ipa": "wɒnt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 63,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "I wanted.",
+     "fr": "Je volais.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Want it?",
+     "fr": "Vous le voulez ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Want one?",
+     "fr": "En veux-tu un ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-want.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:give",
+   "lang": "en",
+   "lemma": "give",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "donner",
+     "register": null
+    },
+    {
+     "gloss_fr": "bailler",
+     "register": null
+    }
+   ],
+   "ipa": "ˈɡɪv",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 64,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Give!",
+     "fr": "Donne !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Give up.",
+     "fr": "Laisse tomber !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "What gives?",
+     "fr": "Qu'en est-il ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-give.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:use",
+   "lang": "en",
+   "lemma": "use",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "usage",
+     "register": null
+    },
+    {
+     "gloss_fr": "emploi",
+     "register": null
+    }
+   ],
+   "ipa": "juːs",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 65,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Use it!",
+     "fr": "Utilisez-le !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Use pictures!",
+     "fr": "Utilise des images !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Use them.",
+     "fr": "Utilisez-les.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-use.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:find",
+   "lang": "en",
+   "lemma": "find",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "trouver",
+     "register": null
+    }
+   ],
+   "ipa": "ˈfɑjnd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 66,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Find.",
+     "fr": "Trouve.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Find synonyms.",
+     "fr": "Trouvez des synonymes.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Find him.",
+     "fr": "Trouvez-le.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-find.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:tell",
+   "lang": "en",
+   "lemma": "tell",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "dire",
+     "register": null
+    },
+    {
+     "gloss_fr": "se voir",
+     "register": null
+    }
+   ],
+   "ipa": "tɛl",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 67,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Tell Ziri.",
+     "fr": "Dis à Ziri.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Tell everyone.",
+     "fr": "Dis-le à tout le monde.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Tell her.",
+     "fr": "Dis-le-lui.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-tell.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:ask",
+   "lang": "en",
+   "lemma": "ask",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "demander",
+     "register": null
+    },
+    {
+     "gloss_fr": "poser",
+     "register": null
+    }
+   ],
+   "ipa": "ɑːsk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 68,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Ask.",
+     "fr": "Demande !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ask!",
+     "fr": "Demande !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ask yourselves.",
+     "fr": "Interrogez-vous.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-ask.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:need",
+   "lang": "en",
+   "lemma": "need",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "besoin",
+     "register": null
+    },
+    {
+     "gloss_fr": "nécessité",
+     "register": null
+    }
+   ],
+   "ipa": "niːd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 69,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Waiter needed.",
+     "fr": "On demande un serveur.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "We need weapons.",
+     "fr": "Nous avons besoin d'armes.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "They need us.",
+     "fr": "Elles ont besoin de nous.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-need.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:work",
+   "lang": "en",
+   "lemma": "work",
+   "pos": "VRB",
+   "senses": [
+    {
+     "gloss_fr": "Travailler, bosser",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "wɜːk",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 70,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Work!",
+     "fr": "Travaille !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Work.",
+     "fr": "Travaille !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "It works!",
+     "fr": "Ça fonctionne !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-work.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:good",
+   "lang": "en",
+   "lemma": "good",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "bon",
+     "register": null
+    },
+    {
+     "gloss_fr": "sage",
+     "register": null
+    }
+   ],
+   "ipa": "ɡʊd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 71,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Good!",
+     "fr": "Bon !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Good.",
+     "fr": "Bien.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Good-Bye!",
+     "fr": "Au revoir !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-good.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:new",
+   "lang": "en",
+   "lemma": "new",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "Nouveau, récemment apparu",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "n(j)ʉw",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 72,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Nothing new.",
+     "fr": "Rien de neuf.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Anything new?",
+     "fr": "Quoi de neuf ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Blessed New Year!",
+     "fr": "Bonne année !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Unignoramus-new.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:first",
+   "lang": "en",
+   "lemma": "first",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "premier",
+     "register": null
+    },
+    {
+     "gloss_fr": "-[[unième]]",
+     "register": null
+    }
+   ],
+   "ipa": "fɜːst",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 73,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Health first!",
+     "fr": "La santé avant tout !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Go first.",
+     "fr": "Passe en premier.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "You first!",
+     "fr": "Toi d'abord !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-first.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:big",
+   "lang": "en",
+   "lemma": "big",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "grand",
+     "register": null
+    },
+    {
+     "gloss_fr": "gros",
+     "register": null
+    }
+   ],
+   "ipa": "bɪɡ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 74,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Think big!",
+     "fr": "Vois grand !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Big deal!",
+     "fr": "Tu parles.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "How big?",
+     "fr": "Gros comment ?",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-big.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:small",
+   "lang": "en",
+   "lemma": "small",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "petit",
+     "register": null
+    },
+    {
+     "gloss_fr": "minuscule",
+     "register": null
+    }
+   ],
+   "ipa": "smɔl",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 75,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Start small.",
+     "fr": "Commencez modestement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Small world.",
+     "fr": "Le monde est petit.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Take small sips.",
+     "fr": "Prenez des petites gorgées.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-small.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:other",
+   "lang": "en",
+   "lemma": "other",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "autre",
+     "register": null
+    }
+   ],
+   "ipa": "ˈʌ.ðə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 76,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Others cried.",
+     "fr": "D'autres ont pleuré.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Respect others.",
+     "fr": "Respecte les autres.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Encourage others.",
+     "fr": "Encouragez les autres.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-SpringProof-other.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:only",
+   "lang": "en",
+   "lemma": "only",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "unique",
+     "register": null
+    },
+    {
+     "gloss_fr": "seul",
+     "register": null
+    }
+   ],
+   "ipa": "ˈoʊn.li",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 77,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "If only.",
+     "fr": "Si seulement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "If only!",
+     "fr": "Si seulement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Only joking.",
+     "fr": "Je ne fais que plaisanter.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-only.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:very",
+   "lang": "en",
+   "lemma": "very",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "très",
+     "register": null
+    },
+    {
+     "gloss_fr": "vraiment",
+     "register": null
+    }
+   ],
+   "ipa": "ˈvɛɹi",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 78,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Very!",
+     "fr": "Très !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Very delicious!",
+     "fr": "Très délicieux !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Very nice!",
+     "fr": "Vraiment sympa !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-very.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:just",
+   "lang": "en",
+   "lemma": "just",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "juste",
+     "register": null
+    }
+   ],
+   "ipa": "d͡ʒʌst",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 79,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Just come.",
+     "fr": "Viens tout simplement !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Just imagine!",
+     "fr": "Imaginez-vous !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Just apologise.",
+     "fr": "Excusez-vous simplement !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-just.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:also",
+   "lang": "en",
+   "lemma": "also",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "aussi",
+     "register": null
+    },
+    {
+     "gloss_fr": "également",
+     "register": null
+    }
+   ],
+   "ipa": "ˈɔːl.səʊ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 80,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hangmen also die!",
+     "fr": "Les bourreaux meurent aussi.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Sami also disappeared.",
+     "fr": "Sami a également disparu.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "I also cried.",
+     "fr": "J'ai également pleuré.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-also.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:well",
+   "lang": "en",
+   "lemma": "well",
+   "pos": "ADV",
+   "senses": [
+    {
+     "gloss_fr": "bien",
+     "register": null
+    },
+    {
+     "gloss_fr": "vachement",
+     "register": null
+    }
+   ],
+   "ipa": "ˈwɛl",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 81,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Well.",
+     "fr": "Bien.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Well?",
+     "fr": "Alors ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Well!",
+     "fr": "Bien.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-well.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:right",
+   "lang": "en",
+   "lemma": "right",
+   "pos": "ADJ",
+   "senses": [
+    {
+     "gloss_fr": "Correct, juste, bon, exact",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ɹaɪt",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 82,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Right?",
+     "fr": "N'est-ce pas ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Right!",
+     "fr": "C'est juste !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Yeah, right!",
+     "fr": "Mon œil !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Simplificationalizer-right.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:all",
+   "lang": "en",
+   "lemma": "all",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "tous",
+     "register": null
+    },
+    {
+     "gloss_fr": "toutes",
+     "register": null
+    }
+   ],
+   "ipa": "ɔːl",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 83,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "All right!",
+     "fr": "Ça marche !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hi all.",
+     "fr": "Bonjour à tous.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Fuck all.",
+     "fr": "Qu’ils aillent tous se faire foutre.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-all.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:some",
+   "lang": "en",
+   "lemma": "some",
+   "pos": "PRON",
+   "senses": [
+    {
+     "gloss_fr": "quelque",
+     "register": null
+    },
+    {
+     "gloss_fr": "quelques",
+     "register": null
+    }
+   ],
+   "ipa": "sʌm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 84,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Eat some!",
+     "fr": "Manges-en !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Some survived.",
+     "fr": "Quelques-uns ont survécu.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Some news.",
+     "fr": "Sacrées nouvelles !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Rachlel-some.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:most",
+   "lang": "en",
+   "lemma": "most",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "la [[plupart]] de",
+     "register": null
+    },
+    {
+     "gloss_fr": "la [[majeure]] [[partie]] de",
+     "register": null
+    }
+   ],
+   "ipa": "ˈməʊst",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 85,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Most likely.",
+     "fr": "Très vraisemblablement.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Most people agree.",
+     "fr": "La majorité des gens est d'accord.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Most volunteers are teenagers.",
+     "fr": "La plupart des volontaires sont des adolescents.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-most.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:more",
+   "lang": "en",
+   "lemma": "more",
+   "pos": "ART",
+   "senses": [
+    {
+     "gloss_fr": "plus",
+     "register": null
+    },
+    {
+     "gloss_fr": "mieux",
+     "register": null
+    }
+   ],
+   "ipa": "mɔː",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 86,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "More!",
+     "fr": "Davantage !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "More paste?",
+     "fr": "Un peu de sauce ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Much more!",
+     "fr": "Beaucoup plus !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-more.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:time",
+   "lang": "en",
+   "lemma": "time",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Temps",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "taɪm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 87,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Time!",
+     "fr": "C'est l’heure !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Time out!",
+     "fr": "Temps mort !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "About time!",
+     "fr": "Pas trop tôt !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Vealhurl-time.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:year",
+   "lang": "en",
+   "lemma": "year",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Année, durée de 365 jours correspondant à une révolution de la Terre autour du Soleil",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "jɪə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 88,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Years ago.",
+     "fr": "Les années passent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Next year.",
+     "fr": "L'année prochaine.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Years passed.",
+     "fr": "Des années ont passé.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-year.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:people",
+   "lang": "en",
+   "lemma": "people",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "gens",
+     "register": null
+    },
+    {
+     "gloss_fr": "peuple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈpi.pəl",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 89,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "People panicked.",
+     "fr": "Les gens ont paniqué.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "People lie.",
+     "fr": "Les gens mentent.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "People believed.",
+     "fr": "Les gens croyaient.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-people.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:way",
+   "lang": "en",
+   "lemma": "way",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "voie",
+     "register": null
+    },
+    {
+     "gloss_fr": "chemin",
+     "register": null
+    }
+   ],
+   "ipa": "weɪ",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 90,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Make way!",
+     "fr": "Faites place !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "That way!",
+     "fr": "Ainsi !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "This way.",
+     "fr": "Par ici.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Wodencafe-way.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:day",
+   "lang": "en",
+   "lemma": "day",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Jour",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "deɪ̯",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 91,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "G'day!",
+     "fr": "Bonjour !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Long day?",
+     "fr": "Longue journée ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Good day.",
+     "fr": "Bonjour.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Lirazelf-day.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:man",
+   "lang": "en",
+   "lemma": "man",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Homme, être humain mâle adulte",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈmæn",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 92,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Poor man.",
+     "fr": "Pauvre homme.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Which man?",
+     "fr": "Quel homme ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Man overboard!",
+     "fr": "Un homme à la mer !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-LetsgoLeeLee-man.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:woman",
+   "lang": "en",
+   "lemma": "woman",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Femme",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈwʊmən",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 93,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Some woman.",
+     "fr": "Sacré bout de femme !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Damn good woman!",
+     "fr": "Sacrée bonne femme !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "The woman works.",
+     "fr": "La femme travaille.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-SpringProof-woman.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:child",
+   "lang": "en",
+   "lemma": "child",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "enfant",
+     "register": null
+    }
+   ],
+   "ipa": "t͡ʃaɪld",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 94,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Poor child!",
+     "fr": "Mon pauvre enfant !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "The child yawns.",
+     "fr": "L'enfant baille.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "The child grows.",
+     "fr": "Le bébé grandit.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Opsylac-child.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:life",
+   "lang": "en",
+   "lemma": "life",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Vie",
+     "register": null
+    },
+    {
+     "gloss_fr": "{{exemple",
+     "register": null
+    }
+   ],
+   "ipa": "ˈlaɪ̯f",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 95,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Live life!",
+     "fr": "Vive la vie !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Life first!",
+     "fr": "La vie d'abord !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Enjoy life.",
+     "fr": "Profite de la vie.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:world",
+   "lang": "en",
+   "lemma": "world",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "monde",
+     "register": null
+    },
+    {
+     "gloss_fr": "univers",
+     "register": null
+    }
+   ],
+   "ipa": "wɜːld",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 96,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Hello world!",
+     "fr": "Bonjour la Terre !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Hello world.",
+     "fr": "Salut le monde.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Small world.",
+     "fr": "Le monde est petit.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-GonFreeaks-world.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:home",
+   "lang": "en",
+   "lemma": "home",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "foyer",
+     "register": null
+    },
+    {
+     "gloss_fr": "domicile",
+     "register": null
+    }
+   ],
+   "ipa": "həʊm",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 97,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Home!",
+     "fr": "Maison !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Phone home.",
+     "fr": "Appelle à la maison !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Ring home.",
+     "fr": "Appelle à la maison !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Grendelkhan-home.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:water",
+   "lang": "en",
+   "lemma": "water",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Eau",
+     "register": null
+    },
+    {
+     "gloss_fr": "Eaux, étendue d’eau",
+     "register": null
+    }
+   ],
+   "ipa": "ˈwɔː.tə",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 98,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Water!",
+     "fr": "De l'eau !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Bring water.",
+     "fr": "Apporte de l'eau.",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Just water.",
+     "fr": "Il veut de l'eau.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:food",
+   "lang": "en",
+   "lemma": "food",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "nourriture",
+     "register": null
+    },
+    {
+     "gloss_fr": "alimentation",
+     "register": null
+    }
+   ],
+   "ipa": "fuːd",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 99,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Food!",
+     "fr": "De la nourriture !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Food Fight!",
+     "fr": "Bagarre de nourriture !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Food arrived.",
+     "fr": "La nourriture est arrivée.",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": null,
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  },
+  {
+   "id": "en:wikt:house",
+   "lang": "en",
+   "lemma": "house",
+   "pos": "SUBST",
+   "senses": [
+    {
+     "gloss_fr": "Maison (bâtiment)",
+     "register": null
+    },
+    {
+     "gloss_fr": "Maison (famille). le « h » est parfois capitalisé",
+     "register": null
+    }
+   ],
+   "ipa": "haʊ̯s",
+   "cefr": "A1",
+   "forms": [],
+   "freq": {
+    "rank": 100,
+    "zipf": null,
+    "corpus": "wordfrequency-info-en"
+   },
+   "tier": 1,
+   "examples": [
+    {
+     "text": "Which house?",
+     "fr": "Quelle maison ?",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "A house!",
+     "fr": "Maison !",
+     "fr_status": "draft",
+     "audio": null
+    },
+    {
+     "text": "Some house.",
+     "fr": "Sacrée baraque !",
+     "fr_status": "draft",
+     "audio": null
+    }
+   ],
+   "audio": {
+    "file": "File:LL-Q1860 (eng)-Yangolin-bawdy-house.wav",
+    "kind": "native"
+   },
+   "provenance": {
+    "source": "Wiktionary",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://en.wiktionary.org"
+   },
+   "status": "draft"
+  }
+ ],
+ "normalization": {
+  "lowercase": true,
+  "fold_diacritics": {},
+  "punctuation": " .,;:!?«»\"'()-",
+  "accepted_without_diacritics": false
+ }
+}
