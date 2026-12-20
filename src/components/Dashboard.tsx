@@ -194,7 +194,7 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         </button>
       </div>
 
-      <button className="primary pill" onClick={onStartSession}>
+      <button className="primary" onClick={onStartSession}>
         Commencer la session ({stats.due} dues)
       </button>
 
@@ -227,16 +227,22 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
 
       {editing && (
         <div className="widget-picker">
-          {WIDGETS.map((w) => (
-            <label key={w.id} className="widget-toggle">
-              <input
-                type="checkbox"
-                checked={visible.includes(w.id)}
-                onChange={() => void toggleWidget(w.id)}
-              />
-              {w.label}
-            </label>
-          ))}
+          {WIDGETS.map((w) => {
+            const selected = visible.includes(w.id);
+            return (
+              <button
+                key={w.id}
+                type="button"
+                className={selected ? 'widget-row selected' : 'widget-row'}
+                onClick={() => void toggleWidget(w.id)}
+              >
+                <span className={selected ? 'check-circle filled' : 'check-circle'}>
+                  {selected && <span className="check-mark">✓</span>}
+                </span>
+                <span>{w.label}</span>
+              </button>
+            );
+          })}
         </div>
       )}
 

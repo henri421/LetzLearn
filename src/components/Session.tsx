@@ -4,7 +4,7 @@ import { audioUrl, loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { buildSession, cardId, type SessionItem } from '../engine/session';
 import { loadSettings, type SessionSettings } from '../engine/settings';
-import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
+import { answersMatchAny, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
 import { db } from '../db/database';
 import { highlightLemma } from '../engine/highlight';
@@ -62,7 +62,7 @@ export default function Session({ lang, onExit }: Props) {
 
   const submit = useCallback(() => {
     if (!pack || !item) return;
-    const ok = answersMatch(input, item.lexeme.lemma, pack.normalization);
+    const ok = answersMatchAny(input, [item.lexeme.lemma, ...(item.lexeme.accepted_answers ?? [])], pack.normalization);
     const df = isDiacriticFreeMatch(input, item.lexeme.lemma, pack.normalization);
     setCorrect(ok);
     setDiacriticFree(df);

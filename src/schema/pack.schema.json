@@ -67,6 +67,7 @@
           }
         },
         "tier": { "type": "integer", "minimum": 1, "description": "Palier de fréquence (1 = 100 premiers, 2 = 200, etc.)" },
+        "accepted_answers": { "type": "array", "items": { "type": "string" }, "description": "Réponses alternatives acceptées (synonymes) pour la saisie." },
         "examples": {
           "type": "array",
           "items": {

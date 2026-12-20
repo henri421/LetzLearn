@@ -30,3 +30,18 @@ describe('isDiacriticFreeMatch', () => {
     expect(isDiacriticFreeMatch('moien', 'Moien', lb)).toBe(false);
   });
 });
+
+describe('casse (majuscules)', () => {
+  it('accepte une réponse sans majuscule', () => {
+    expect(answersMatch('hunn', 'Hunn', lb)).toBe(true);
+    expect(answersMatch('moien', 'Moien', lb)).toBe(true);
+  });
+});
+
+describe('answersMatchAny', () => {
+  it('accepte les réponses alternatives (synonymes)', async () => {
+    const { answersMatchAny } = await import('./normalize');
+    expect(answersMatchAny('villmools', ['Merci', 'Villmools'], lb)).toBe(true);
+    expect(answersMatchAny('besoin', ['hunn'], lb)).toBe(false);
+  });
+});
