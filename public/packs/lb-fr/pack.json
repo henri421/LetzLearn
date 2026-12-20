@@ -362,7 +362,15 @@
    ],
    "ipa": "mɑn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Männer",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mann"
+     }
+    }
+   ],
    "freq": {
     "rank": 8,
     "zipf": null,
@@ -417,7 +425,15 @@
    ],
    "ipa": "fʀaː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fraen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fra"
+     }
+    }
+   ],
    "freq": {
     "rank": 9,
     "zipf": null,
@@ -468,7 +484,15 @@
    ],
    "ipa": "kɑnt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kanner",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kand"
+     }
+    }
+   ],
    "freq": {
     "rank": 10,
     "zipf": null,
@@ -523,7 +547,15 @@
    ],
    "ipa": "fʀənt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Frënn",
+     "features": {
+      "kind": "plural",
+      "lemma": "Frënd"
+     }
+    }
+   ],
    "freq": {
     "rank": 11,
     "zipf": null,
@@ -578,7 +610,15 @@
    ],
    "ipa": "num",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Nimm",
+     "features": {
+      "kind": "plural",
+      "lemma": "Numm"
+     }
+    }
+   ],
    "freq": {
     "rank": 12,
     "zipf": null,
@@ -1789,7 +1829,15 @@
    ],
    "ipa": "hæːʊs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Haiser",
+     "features": {
+      "kind": "plural",
+      "lemma": "Haus"
+     }
+    }
+   ],
    "freq": {
     "rank": 34,
     "zipf": null,
@@ -1844,7 +1892,15 @@
    ],
    "ipa": "ˈaːbəɕt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Aarbechten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Aarbecht"
+     }
+    }
+   ],
    "freq": {
     "rank": 35,
     "zipf": null,
@@ -1899,7 +1955,15 @@
    ],
    "ipa": "vˈaːsɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Waasser",
+     "features": {
+      "kind": "plural",
+      "lemma": "Waasser"
+     }
+    }
+   ],
    "freq": {
     "rank": 36,
     "zipf": null,
@@ -1954,7 +2018,15 @@
    ],
    "ipa": "kˈɑfiː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kaffien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kaffi"
+     }
+    }
+   ],
    "freq": {
     "rank": 37,
     "zipf": null,
@@ -2005,7 +2077,15 @@
    ],
    "ipa": "bʀəʊt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Brout",
+     "features": {
+      "kind": "plural",
+      "lemma": "Brout"
+     }
+    }
+   ],
    "freq": {
     "rank": 38,
     "zipf": null,
@@ -2060,7 +2140,15 @@
    ],
    "ipa": "ˈɑʊtoː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Autoen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Auto"
+     }
+    }
+   ],
    "freq": {
     "rank": 39,
     "zipf": null,
@@ -2111,7 +2199,15 @@
    ],
    "ipa": "ʃtaːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Stied",
+     "features": {
+      "kind": "plural",
+      "lemma": "Stad"
+     }
+    }
+   ],
    "freq": {
     "rank": 40,
     "zipf": null,
@@ -2166,7 +2262,15 @@
    ],
    "ipa": "daːχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Deeg",
+     "features": {
+      "kind": "plural",
+      "lemma": "Dag"
+     }
+    }
+   ],
    "freq": {
     "rank": 41,
     "zipf": null,
@@ -2221,7 +2325,15 @@
    ],
    "ipa": "nuəɕt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Nuechten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Nuecht"
+     }
+    }
+   ],
    "freq": {
     "rank": 42,
     "zipf": null,
@@ -2276,7 +2388,15 @@
    ],
    "ipa": "ˈoːvənt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Owend",
+     "features": {
+      "kind": "plural",
+      "lemma": "Owend"
+     }
+    }
+   ],
    "freq": {
     "rank": 43,
     "zipf": null,
@@ -2533,7 +2653,15 @@
    ],
    "ipa": "voχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Wochen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Woch"
+     }
+    }
+   ],
    "freq": {
     "rank": 48,
     "zipf": null,
@@ -2588,7 +2716,15 @@
    ],
    "ipa": "jˈoːɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Joren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Joer"
+     }
+    }
+   ],
    "freq": {
     "rank": 49,
     "zipf": null,
@@ -3107,7 +3243,15 @@
    ],
    "ipa": "mɑm",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mammen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mamm"
+     }
+    }
+   ],
    "freq": {
     "rank": 60,
     "zipf": null,
@@ -3162,7 +3306,15 @@
    ],
    "ipa": "pɑp",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Pappen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Papp"
+     }
+    }
+   ],
    "freq": {
     "rank": 61,
     "zipf": null,
@@ -3217,7 +3369,15 @@
    ],
    "ipa": "bʀˈudɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Bridder",
+     "features": {
+      "kind": "plural",
+      "lemma": "Brudder"
+     }
+    }
+   ],
    "freq": {
     "rank": 62,
     "zipf": null,
@@ -3268,7 +3428,15 @@
    ],
    "ipa": "ʃwˈəstɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Schwësteren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schwëster"
+     }
+    }
+   ],
    "freq": {
     "rank": 63,
     "zipf": null,
@@ -3323,7 +3491,15 @@
    ],
    "ipa": "joŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Jongen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Jong"
+     }
+    }
+   ],
    "freq": {
     "rank": 64,
     "zipf": null,
@@ -3378,7 +3554,15 @@
    ],
    "ipa": "mˈeːtɕən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Meedercher",
+     "features": {
+      "kind": "plural",
+      "lemma": "Meedchen"
+     }
+    }
+   ],
    "freq": {
     "rank": 65,
     "zipf": null,
@@ -3429,7 +3613,15 @@
    ],
    "ipa": "ɡʀˈəʊspɑp",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Grousspapper",
+     "features": {
+      "kind": "plural",
+      "lemma": "Grousspapp"
+     }
+    }
+   ],
    "freq": {
     "rank": 67,
     "zipf": null,
@@ -3468,7 +3660,15 @@
    ],
    "ipa": "ɡʀˈəʊsmɑm",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Groussmammen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Groussmamm"
+     }
+    }
+   ],
    "freq": {
     "rank": 68,
     "zipf": null,
@@ -3507,7 +3707,15 @@
    ],
    "ipa": "mˈoniː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Monnien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Monni"
+     }
+    }
+   ],
    "freq": {
     "rank": 69,
     "zipf": null,
@@ -3546,7 +3754,15 @@
    ],
    "ipa": "tˈɑtaː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Tattaen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Tatta"
+     }
+    }
+   ],
    "freq": {
     "rank": 70,
     "zipf": null,
@@ -3589,7 +3805,15 @@
    ],
    "ipa": "kˈuzɛ̃ː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Cousinen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Cousin"
+     }
+    }
+   ],
    "freq": {
     "rank": 71,
     "zipf": null,
@@ -3634,7 +3858,15 @@
    ],
    "ipa": "nˈoːpɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Noperen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Noper"
+     }
+    }
+   ],
    "freq": {
     "rank": 72,
     "zipf": null,
@@ -3689,7 +3921,15 @@
    ],
    "ipa": "lɑɪt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Leit",
+     "features": {
+      "kind": "plural",
+      "lemma": "Leit"
+     }
+    }
+   ],
    "freq": {
     "rank": 73,
     "zipf": null,
@@ -3744,7 +3984,15 @@
    ],
    "ipa": "pɛʀsˈəʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Persounen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Persoun"
+     }
+    }
+   ],
    "freq": {
     "rank": 74,
     "zipf": null,
@@ -3799,7 +4047,15 @@
    ],
    "ipa": "mənʃ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mënschen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mënsch"
+     }
+    }
+   ],
    "freq": {
     "rank": 75,
     "zipf": null,
@@ -3854,7 +4110,15 @@
    ],
    "ipa": "pˈupəlɕən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Puppelcher",
+     "features": {
+      "kind": "plural",
+      "lemma": "Puppelchen"
+     }
+    }
+   ],
    "freq": {
     "rank": 76,
     "zipf": null,
@@ -3909,7 +4173,15 @@
    ],
    "ipa": "kolˈeːɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kolleegen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kolleeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 77,
     "zipf": null,
@@ -5630,7 +5902,15 @@
    ],
    "ipa": "ɡlˈaːvən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Glawen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Glawen"
+     }
+    }
+   ],
    "freq": {
     "rank": 110,
     "zipf": null,
@@ -6345,7 +6625,15 @@
    ],
    "ipa": "nul",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Nullen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Null"
+     }
+    }
+   ],
    "freq": {
     "rank": 123,
     "zipf": null,
@@ -7257,7 +7545,15 @@
    ],
    "ipa": "mˈɜɪndəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Méindeger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Méindeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 143,
     "zipf": null,
@@ -7308,7 +7604,15 @@
    ],
    "ipa": "dˈənʃdəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Dënschdeger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Dënschdeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 144,
     "zipf": null,
@@ -7359,7 +7663,15 @@
    ],
    "ipa": "mˈətvoχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mättwocher",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mëttwoch"
+     }
+    }
+   ],
    "freq": {
     "rank": 145,
     "zipf": null,
@@ -7414,7 +7726,15 @@
    ],
    "ipa": "dˈonəʃdəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Donneschdeger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Donneschdeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 146,
     "zipf": null,
@@ -7465,7 +7785,15 @@
    ],
    "ipa": "fʀˈɑɪdəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Freidger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Freideg"
+     }
+    }
+   ],
    "freq": {
     "rank": 147,
     "zipf": null,
@@ -7516,7 +7844,15 @@
    ],
    "ipa": "zˈɑmʃdəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Samschdeger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Samschdeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 148,
     "zipf": null,
@@ -7567,7 +7903,15 @@
    ],
    "ipa": "zˈondəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Sonndeger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Sonndeg"
+     }
+    }
+   ],
    "freq": {
     "rank": 149,
     "zipf": null,
@@ -7622,7 +7966,15 @@
    ],
    "ipa": "jˈɑnuaːʀ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Januaren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Januar"
+     }
+    }
+   ],
    "freq": {
     "rank": 150,
     "zipf": null,
@@ -7671,7 +8023,15 @@
    ],
    "ipa": "fˈeːbʀuaːʀ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Februaren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Februar"
+     }
+    }
+   ],
    "freq": {
     "rank": 151,
     "zipf": null,
@@ -7714,7 +8074,15 @@
    ],
    "ipa": "mɛːɐ̯ts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mäerzer",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mäerz"
+     }
+    }
+   ],
    "freq": {
     "rank": 152,
     "zipf": null,
@@ -7757,7 +8125,15 @@
    ],
    "ipa": "ɑbʀˈəl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Abrëller",
+     "features": {
+      "kind": "plural",
+      "lemma": "Abrëll"
+     }
+    }
+   ],
    "freq": {
     "rank": 153,
     "zipf": null,
@@ -7812,7 +8188,15 @@
    ],
    "ipa": "",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Meeën",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mee"
+     }
+    }
+   ],
    "freq": {
     "rank": 154,
     "zipf": null,
@@ -7861,7 +8245,15 @@
    ],
    "ipa": "jˈuːniː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Junien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Juni"
+     }
+    }
+   ],
    "freq": {
     "rank": 155,
     "zipf": null,
@@ -7904,7 +8296,15 @@
    ],
    "ipa": "jˈuːliː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Julien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Juli"
+     }
+    }
+   ],
    "freq": {
     "rank": 156,
     "zipf": null,
@@ -7947,7 +8347,15 @@
    ],
    "ipa": "ɑʊɡˈust",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Augusten",
+     "features": {
+      "kind": "plural",
+      "lemma": "August"
+     }
+    }
+   ],
    "freq": {
     "rank": 157,
     "zipf": null,
@@ -7990,7 +8398,15 @@
    ],
    "ipa": "zæptˈæmbɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Septemberen",
+     "features": {
+      "kind": "plural",
+      "lemma": "September"
+     }
+    }
+   ],
    "freq": {
     "rank": 158,
     "zipf": null,
@@ -8033,7 +8449,15 @@
    ],
    "ipa": "oktˈoːbɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Oktoberen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Oktober"
+     }
+    }
+   ],
    "freq": {
     "rank": 159,
     "zipf": null,
@@ -8076,7 +8500,15 @@
    ],
    "ipa": "novˈæmbɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Novemberen",
+     "features": {
+      "kind": "plural",
+      "lemma": "November"
+     }
+    }
+   ],
    "freq": {
     "rank": 160,
     "zipf": null,
@@ -8119,7 +8551,15 @@
    ],
    "ipa": "detsˈæmbɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Dezemberen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Dezember"
+     }
+    }
+   ],
    "freq": {
     "rank": 161,
     "zipf": null,
@@ -8162,7 +8602,15 @@
    ],
    "ipa": "ʃton",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Stonnen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Stonn"
+     }
+    }
+   ],
    "freq": {
     "rank": 162,
     "zipf": null,
@@ -8213,7 +8661,15 @@
    ],
    "ipa": "minˈut",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Minutten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Minutt"
+     }
+    }
+   ],
    "freq": {
     "rank": 163,
     "zipf": null,
@@ -8268,7 +8724,15 @@
    ],
    "ipa": "məʊnt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Méint",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mount"
+     }
+    }
+   ],
    "freq": {
     "rank": 164,
     "zipf": null,
@@ -8323,7 +8787,15 @@
    ],
    "ipa": "momˈænt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Momenter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Moment"
+     }
+    }
+   ],
    "freq": {
     "rank": 165,
     "zipf": null,
@@ -8378,7 +8850,15 @@
    ],
    "ipa": "mˈətəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mëtteger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mëtteg"
+     }
+    }
+   ],
    "freq": {
     "rank": 166,
     "zipf": null,
@@ -8429,7 +8909,15 @@
    ],
    "ipa": "noːmˈətəɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Nomëtteger",
+     "features": {
+      "kind": "plural",
+      "lemma": "Nomëtteg"
+     }
+    }
+   ],
    "freq": {
     "rank": 167,
     "zipf": null,
@@ -8472,7 +8960,15 @@
    ],
    "ipa": "mˈuːɐ̯ʀən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mueren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mueren"
+     }
+    }
+   ],
    "freq": {
     "rank": 168,
     "zipf": null,
@@ -8523,7 +9019,15 @@
    ],
    "ipa": "mˈətɐnuəɕt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mëtternuechten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mëtternuecht"
+     }
+    }
+   ],
    "freq": {
     "rank": 169,
     "zipf": null,
@@ -8666,7 +9170,15 @@
    ],
    "ipa": "tsæːɪt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Zäiten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Zäit"
+     }
+    }
+   ],
    "freq": {
     "rank": 172,
     "zipf": null,
@@ -8721,7 +9233,15 @@
    ],
    "ipa": "tɜɪ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Téien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Téi"
+     }
+    }
+   ],
    "freq": {
     "rank": 173,
     "zipf": null,
@@ -8776,7 +9296,15 @@
    ],
    "ipa": "bˈɜɪɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Béieren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Béier"
+     }
+    }
+   ],
    "freq": {
     "rank": 174,
     "zipf": null,
@@ -8831,7 +9359,15 @@
    ],
    "ipa": "væːɪn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Wäiner",
+     "features": {
+      "kind": "plural",
+      "lemma": "Wäin"
+     }
+    }
+   ],
    "freq": {
     "rank": 175,
     "zipf": null,
@@ -8882,7 +9418,15 @@
    ],
    "ipa": "mˈələɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Mëllech",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mëllech"
+     }
+    }
+   ],
    "freq": {
     "rank": 176,
     "zipf": null,
@@ -8931,7 +9475,15 @@
    ],
    "ipa": "kɜɪs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kéisen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kéis"
+     }
+    }
+   ],
    "freq": {
     "rank": 177,
     "zipf": null,
@@ -8986,7 +9538,15 @@
    ],
    "ipa": "fleːʃ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fleesch",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fleesch"
+     }
+    }
+   ],
    "freq": {
     "rank": 178,
     "zipf": null,
@@ -9041,7 +9601,15 @@
    ],
    "ipa": "fəʃ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fëscher",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fësch"
+     }
+    }
+   ],
    "freq": {
     "rank": 179,
     "zipf": null,
@@ -9096,7 +9664,15 @@
    ],
    "ipa": "uəpst",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Uebst",
+     "features": {
+      "kind": "plural",
+      "lemma": "Uebst"
+     }
+    }
+   ],
    "freq": {
     "rank": 180,
     "zipf": null,
@@ -9147,7 +9723,15 @@
    ],
    "ipa": "ɡəmˈɜɪs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Geméiser",
+     "features": {
+      "kind": "plural",
+      "lemma": "Geméis"
+     }
+    }
+   ],
    "freq": {
     "rank": 181,
     "zipf": null,
@@ -9196,7 +9780,15 @@
    ],
    "ipa": "tsˈokɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Zocker",
+     "features": {
+      "kind": "plural",
+      "lemma": "Zocker"
+     }
+    }
+   ],
    "freq": {
     "rank": 182,
     "zipf": null,
@@ -9247,7 +9839,15 @@
    ],
    "ipa": "zɑlts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Salzer",
+     "features": {
+      "kind": "plural",
+      "lemma": "Salz"
+     }
+    }
+   ],
    "freq": {
     "rank": 183,
     "zipf": null,
@@ -9298,7 +9898,15 @@
    ],
    "ipa": "eː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Eeër",
+     "features": {
+      "kind": "plural",
+      "lemma": "Ee"
+     }
+    }
+   ],
    "freq": {
     "rank": 184,
     "zipf": null,
@@ -9353,7 +9961,15 @@
    ],
    "ipa": "tsop",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Zoppen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Zopp"
+     }
+    }
+   ],
    "freq": {
     "rank": 185,
     "zipf": null,
@@ -9408,7 +10024,15 @@
    ],
    "ipa": "tsˈɑloːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Zaloten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Zalot"
+     }
+    }
+   ],
    "freq": {
     "rank": 186,
     "zipf": null,
@@ -9463,7 +10087,15 @@
    ],
    "ipa": "ɡʀˈompɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Gromperen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Gromper"
+     }
+    }
+   ],
    "freq": {
     "rank": 187,
     "zipf": null,
@@ -9514,7 +10146,15 @@
    ],
    "ipa": "ˈaːpəl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Apellen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Apel"
+     }
+    }
+   ],
    "freq": {
     "rank": 188,
     "zipf": null,
@@ -9565,7 +10205,15 @@
    ],
    "ipa": "bɑnˈɑn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Banannen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Banann"
+     }
+    }
+   ],
    "freq": {
     "rank": 189,
     "zipf": null,
@@ -9608,7 +10256,15 @@
    ],
    "ipa": "ʃˈokəlaː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Schockelaen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schockela"
+     }
+    }
+   ],
    "freq": {
     "rank": 190,
     "zipf": null,
@@ -9659,7 +10315,15 @@
    ],
    "ipa": "bˈotɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Botter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Botter"
+     }
+    }
+   ],
    "freq": {
     "rank": 191,
     "zipf": null,
@@ -9704,7 +10368,15 @@
    ],
    "ipa": "kuχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kuchen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kuch"
+     }
+    }
+   ],
    "freq": {
     "rank": 192,
     "zipf": null,
@@ -9755,7 +10427,15 @@
    ],
    "ipa": "dˈeːɕvuːɐ̯ʀən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Deegwueren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Deegwueren"
+     }
+    }
+   ],
    "freq": {
     "rank": 193,
     "zipf": null,
@@ -9800,6 +10480,13 @@
      "features": {
       "lemma": "Fritt",
       "kind": "inflected"
+     }
+    },
+    {
+     "form": "Fritten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fritt"
      }
     }
    ],
@@ -9857,7 +10544,15 @@
    ],
    "ipa": "vˈuneŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Wunnengen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Wunneng"
+     }
+    }
+   ],
    "freq": {
     "rank": 195,
     "zipf": null,
@@ -9912,7 +10607,15 @@
    ],
    "ipa": "diːɐ̯",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Dieren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Dier"
+     }
+    }
+   ],
    "freq": {
     "rank": 196,
     "zipf": null,
@@ -9967,7 +10670,15 @@
    ],
    "ipa": "fˈənstɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fënsteren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fënster"
+     }
+    }
+   ],
    "freq": {
     "rank": 197,
     "zipf": null,
@@ -10022,7 +10733,15 @@
    ],
    "ipa": "dəʃ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Dëscher",
+     "features": {
+      "kind": "plural",
+      "lemma": "Dësch"
+     }
+    }
+   ],
    "freq": {
     "rank": 198,
     "zipf": null,
@@ -10077,7 +10796,15 @@
    ],
    "ipa": "ʃtul",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Still",
+     "features": {
+      "kind": "plural",
+      "lemma": "Stull"
+     }
+    }
+   ],
    "freq": {
     "rank": 199,
     "zipf": null,
@@ -10128,7 +10855,15 @@
    ],
    "ipa": "bæt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Better",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bett"
+     }
+    }
+   ],
    "freq": {
     "rank": 200,
     "zipf": null,
@@ -10179,7 +10914,15 @@
    ],
    "ipa": "kˈiɕən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kichen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kichen"
+     }
+    }
+   ],
    "freq": {
     "rank": 201,
     "zipf": null,
@@ -10328,7 +11071,15 @@
    ],
    "ipa": "luːχt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Luuchten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Luucht"
+     }
+    }
+   ],
    "freq": {
     "rank": 204,
     "zipf": null,
@@ -10383,7 +11134,15 @@
    ],
    "ipa": "tˈələfoːn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Telefonen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Telefon"
+     }
+    }
+   ],
    "freq": {
     "rank": 205,
     "zipf": null,
@@ -10587,7 +11346,15 @@
    ],
    "ipa": "pɑbˈɑɪɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Pabeieren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Pabeier"
+     }
+    }
+   ],
    "freq": {
     "rank": 209,
     "zipf": null,
@@ -10697,7 +11464,15 @@
    ],
    "ipa": "ˈɑʊɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Aueren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Auer"
+     }
+    }
+   ],
    "freq": {
     "rank": 211,
     "zipf": null,
@@ -10909,7 +11684,15 @@
    ],
    "ipa": "plaːts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Plazen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Plaz"
+     }
+    }
+   ],
    "freq": {
     "rank": 215,
     "zipf": null,
@@ -10964,7 +11747,15 @@
    ],
    "ipa": "bˈutek",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Butteker",
+     "features": {
+      "kind": "plural",
+      "lemma": "Buttek"
+     }
+    }
+   ],
    "freq": {
     "rank": 216,
     "zipf": null,
@@ -11019,7 +11810,15 @@
    ],
    "ipa": "ɡəʃˈæft",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Geschäfter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Geschäft"
+     }
+    }
+   ],
    "freq": {
     "rank": 217,
     "zipf": null,
@@ -11315,7 +12114,15 @@
    ],
    "ipa": "ʃəʊl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Schoulen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schoul"
+     }
+    }
+   ],
    "freq": {
     "rank": 223,
     "zipf": null,
@@ -11731,7 +12538,15 @@
    ],
    "ipa": "bʀek",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Brécken",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bréck"
+     }
+    }
+   ],
    "freq": {
     "rank": 231,
     "zipf": null,
@@ -11786,7 +12601,15 @@
    ],
    "ipa": "lɑnt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Länner",
+     "features": {
+      "kind": "plural",
+      "lemma": "Land"
+     }
+    }
+   ],
    "freq": {
     "rank": 232,
     "zipf": null,
@@ -11841,7 +12664,15 @@
    ],
    "ipa": "bˈyːʀoː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Büroen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Büro"
+     }
+    }
+   ],
    "freq": {
     "rank": 233,
     "zipf": null,
@@ -12096,7 +12927,15 @@
    ],
    "ipa": "bətʀˈiːp",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Betriber",
+     "features": {
+      "kind": "plural",
+      "lemma": "Betrib"
+     }
+    }
+   ],
    "freq": {
     "rank": 238,
     "zipf": null,
@@ -12158,6 +12997,13 @@
       "lemma": "Su",
       "kind": "inflected"
      }
+    },
+    {
+     "form": "Suen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Su"
+     }
     }
    ],
    "freq": {
@@ -12214,7 +13060,15 @@
    ],
    "ipa": "ləʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Léin",
+     "features": {
+      "kind": "plural",
+      "lemma": "Loun"
+     }
+    }
+   ],
    "freq": {
     "rank": 240,
     "zipf": null,
@@ -12630,7 +13484,15 @@
    ],
    "ipa": "fəʊs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Féiss",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fouss"
+     }
+    }
+   ],
    "freq": {
     "rank": 248,
     "zipf": null,
@@ -14831,7 +15693,15 @@
    ],
    "ipa": "vˈiədɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Wiederen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Wieder"
+     }
+    }
+   ],
    "freq": {
     "rank": 290,
     "zipf": null,
@@ -14882,7 +15752,15 @@
    ],
    "ipa": "zon",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Sonnen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Sonn"
+     }
+    }
+   ],
    "freq": {
     "rank": 291,
     "zipf": null,
@@ -15401,7 +16279,15 @@
    ],
    "ipa": "ˈoːdɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Oderen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Oder"
+     }
+    }
+   ],
    "freq": {
     "rank": 301,
     "zipf": null,
@@ -16518,7 +17404,15 @@
    ],
    "ipa": "ɡlaːs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Glieser",
+     "features": {
+      "kind": "plural",
+      "lemma": "Glas"
+     }
+    }
+   ],
    "freq": {
     "rank": 322,
     "zipf": null,
@@ -16675,7 +17569,15 @@
    ],
    "ipa": "pʀoduktsi̯ˈəʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Produktiounen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Produktioun"
+     }
+    }
+   ],
    "freq": {
     "rank": 325,
     "zipf": null,
@@ -16865,7 +17767,15 @@
    ],
    "ipa": "kʀiːps",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kriibsen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kriibs"
+     }
+    }
+   ],
    "freq": {
     "rank": 329,
     "zipf": null,
@@ -17052,7 +17962,15 @@
    ],
    "ipa": "ɡəvˈiːɕt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Gewiichter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Gewiicht"
+     }
+    }
+   ],
    "freq": {
     "rank": 333,
     "zipf": null,
@@ -17505,7 +18423,15 @@
    ],
    "ipa": "mɑʒoʀitˈɜɪt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Majoritéiten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Majoritéit"
+     }
+    }
+   ],
    "freq": {
     "rank": 342,
     "zipf": null,
@@ -17705,7 +18631,15 @@
    ],
    "ipa": "zaːk",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Säck",
+     "features": {
+      "kind": "plural",
+      "lemma": "Sak"
+     }
+    }
+   ],
    "freq": {
     "rank": 346,
     "zipf": null,
@@ -17880,7 +18814,15 @@
    ],
    "ipa": "biːɐ̯ɕ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Biergen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bierg"
+     }
+    }
+   ],
    "freq": {
     "rank": 350,
     "zipf": null,
@@ -18774,7 +19716,15 @@
    ],
    "ipa": "tələvizi̯ˈəʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Televisiounen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Televisioun"
+     }
+    }
+   ],
    "freq": {
     "rank": 368,
     "zipf": null,
@@ -18825,7 +19775,15 @@
    ],
    "ipa": "ʀˈaːdi̯oː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Radioen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Radio"
+     }
+    }
+   ],
    "freq": {
     "rank": 369,
     "zipf": null,
@@ -21689,7 +22647,15 @@
    ],
    "ipa": "ˈufɑŋk",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Ufäng",
+     "features": {
+      "kind": "plural",
+      "lemma": "Ufank"
+     }
+    }
+   ],
    "freq": {
     "rank": 428,
     "zipf": null,
@@ -21901,7 +22867,15 @@
    ],
    "ipa": "komunikɑsi̯ˈəʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kommunikatiounen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kommunikatioun"
+     }
+    }
+   ],
    "freq": {
     "rank": 432,
     "zipf": null,
@@ -22223,7 +23197,15 @@
    ],
    "ipa": "veː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Weeër",
+     "features": {
+      "kind": "plural",
+      "lemma": "Wee"
+     }
+    }
+   ],
    "freq": {
     "rank": 441,
     "zipf": null,
@@ -23222,7 +24204,15 @@
    ],
    "ipa": "hˈiməl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Himmelen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Himmel"
+     }
+    }
+   ],
    "freq": {
     "rank": 462,
     "zipf": null,
@@ -24092,7 +25082,15 @@
    ],
    "ipa": "ʃteːn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Steng",
+     "features": {
+      "kind": "plural",
+      "lemma": "Steen"
+     }
+    }
+   ],
    "freq": {
     "rank": 482,
     "zipf": null,
@@ -25603,7 +26601,15 @@
    ],
    "ipa": "klˈiːmaː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Klimaen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Klima"
+     }
+    }
+   ],
    "freq": {
     "rank": 514,
     "zipf": null,
@@ -25949,7 +26955,15 @@
    ],
    "ipa": "teˈaːtɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Theateren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Theater"
+     }
+    }
+   ],
    "freq": {
     "rank": 521,
     "zipf": null,
@@ -26765,7 +27779,15 @@
    ],
    "ipa": "ʀeɑksi̯ˈəʊn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Reaktiounen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Reaktioun"
+     }
+    }
+   ],
    "freq": {
     "rank": 539,
     "zipf": null,
@@ -28002,7 +29024,15 @@
    ],
    "ipa": "tˈæɕnik",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Techniken",
+     "features": {
+      "kind": "plural",
+      "lemma": "Technik"
+     }
+    }
+   ],
    "freq": {
     "rank": 564,
     "zipf": null,
@@ -29058,7 +30088,15 @@
    ],
    "ipa": "dˈəmɑ̃ːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Demanden",
+     "features": {
+      "kind": "plural",
+      "lemma": "Demande"
+     }
+    }
+   ],
    "freq": {
     "rank": 588,
     "zipf": null,
@@ -29113,7 +30151,15 @@
    ],
    "ipa": "fɐzˈuχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Versich",
+     "features": {
+      "kind": "plural",
+      "lemma": "Versuch"
+     }
+    }
+   ],
    "freq": {
     "rank": 590,
     "zipf": null,
@@ -29268,7 +30314,15 @@
    ],
    "ipa": "konzekwˈænts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Konsequenzen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Konsequenz"
+     }
+    }
+   ],
    "freq": {
     "rank": 594,
     "zipf": null,
@@ -29727,7 +30781,15 @@
    ],
    "ipa": "tuːɐ̯",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Tier",
+     "features": {
+      "kind": "plural",
+      "lemma": "Tour"
+     }
+    }
+   ],
    "freq": {
     "rank": 604,
     "zipf": null,
@@ -29967,7 +31029,15 @@
    ],
    "ipa": "pˈuleː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Pouleten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Poulet"
+     }
+    }
+   ],
    "freq": {
     "rank": 610,
     "zipf": null,
@@ -30055,7 +31125,15 @@
    ],
    "ipa": "bæːʊ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Bauten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bau"
+     }
+    }
+   ],
    "freq": {
     "rank": 612,
     "zipf": null,
@@ -31913,7 +32991,15 @@
    ],
    "ipa": "demokʀɑsˈiː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Demokratien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Demokratie"
+     }
+    }
+   ],
    "freq": {
     "rank": 655,
     "zipf": null,
@@ -32011,7 +33097,15 @@
    ],
    "ipa": "ˈɑʃtæluŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Astellungen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Astellung"
+     }
+    }
+   ],
    "freq": {
     "rank": 658,
     "zipf": null,
@@ -32790,7 +33884,15 @@
    ],
    "ipa": "minoʀitˈɜɪt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Minoritéiten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Minoritéit"
+     }
+    }
+   ],
    "freq": {
     "rank": 680,
     "zipf": null,
@@ -32845,7 +33947,15 @@
    ],
    "ipa": "ɡəvˈən",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Gewënner",
+     "features": {
+      "kind": "plural",
+      "lemma": "Gewënn"
+     }
+    }
+   ],
    "freq": {
     "rank": 681,
     "zipf": null,
@@ -33237,7 +34347,15 @@
    ],
    "ipa": "zaːts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Sätz",
+     "features": {
+      "kind": "plural",
+      "lemma": "Saz"
+     }
+    }
+   ],
    "freq": {
     "rank": 690,
     "zipf": null,
@@ -33392,7 +34510,15 @@
    ],
    "ipa": "ʃˈɜɪnheːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Schéinheeten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schéinheet"
+     }
+    }
+   ],
    "freq": {
     "rank": 693,
     "zipf": null,
@@ -34658,7 +35784,15 @@
    ],
    "ipa": "ˈɑflos",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Aflëss",
+     "features": {
+      "kind": "plural",
+      "lemma": "Afloss"
+     }
+    }
+   ],
    "freq": {
     "rank": 721,
     "zipf": null,
@@ -35197,7 +36331,15 @@
    ],
    "ipa": "ɕiʀuʀʑˈiː",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Chirurgien",
+     "features": {
+      "kind": "plural",
+      "lemma": "Chirurgie"
+     }
+    }
+   ],
    "freq": {
     "rank": 738,
     "zipf": null,
@@ -35950,7 +37092,15 @@
    ],
    "ipa": "bˈɑʊɐ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Baueren",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bauer"
+     }
+    }
+   ],
    "freq": {
     "rank": 754,
     "zipf": null,
@@ -36248,7 +37398,15 @@
    ],
    "ipa": "bʀoʃt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Brëscht",
+     "features": {
+      "kind": "plural",
+      "lemma": "Broscht"
+     }
+    }
+   ],
    "freq": {
     "rank": 761,
     "zipf": null,
@@ -37078,7 +38236,15 @@
    ],
    "ipa": "ɡəbˈuːɐ̯tsdaːχ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Gebuertsdeeg",
+     "features": {
+      "kind": "plural",
+      "lemma": "Gebuertsdag"
+     }
+    }
+   ],
    "freq": {
     "rank": 780,
     "zipf": null,
@@ -37278,7 +38444,15 @@
    ],
    "ipa": "læŋt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Längten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Längt"
+     }
+    }
+   ],
    "freq": {
     "rank": 785,
     "zipf": null,
@@ -37333,7 +38507,15 @@
    ],
    "ipa": "blaːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Blieder",
+     "features": {
+      "kind": "plural",
+      "lemma": "Blat"
+     }
+    }
+   ],
    "freq": {
     "rank": 786,
     "zipf": null,
@@ -39115,7 +40297,15 @@
    ],
    "ipa": "mɑs",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Massen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Mass"
+     }
+    }
+   ],
    "freq": {
     "rank": 829,
     "zipf": null,
@@ -39414,7 +40604,15 @@
    ],
    "ipa": "pʀˈizoŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Prisongen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Prisong"
+     }
+    }
+   ],
    "freq": {
     "rank": 835,
     "zipf": null,
@@ -40128,7 +41326,15 @@
    ],
    "ipa": "ˈyːbuŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Übungen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Übung"
+     }
+    }
+   ],
    "freq": {
     "rank": 850,
     "zipf": null,
@@ -40609,7 +41815,15 @@
    ],
    "ipa": "ɡˈeːʃt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Geeschter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Geescht"
+     }
+    }
+   ],
    "freq": {
     "rank": 859,
     "zipf": null,
@@ -40864,7 +42078,15 @@
    ],
    "ipa": "tsˈəʊɡɑŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Zougäng",
+     "features": {
+      "kind": "plural",
+      "lemma": "Zougang"
+     }
+    }
+   ],
    "freq": {
     "rank": 865,
     "zipf": null,
@@ -41202,7 +42424,15 @@
    ],
    "ipa": "ivəʀˈɑʃuŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Iwwerraschungen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Iwwerraschung"
+     }
+    }
+   ],
    "freq": {
     "rank": 872,
     "zipf": null,
@@ -41416,7 +42646,15 @@
    ],
    "ipa": "ʃuət",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Schied",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schued"
+     }
+    }
+   ],
    "freq": {
     "rank": 876,
     "zipf": null,
@@ -41816,7 +43054,15 @@
    ],
    "ipa": "ɑ̃ːɡaːʒəmˈænt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Engagementer",
+     "features": {
+      "kind": "plural",
+      "lemma": "Engagement"
+     }
+    }
+   ],
    "freq": {
     "rank": 887,
     "zipf": null,
@@ -42352,7 +43598,15 @@
    ],
    "ipa": "bədˈɑɪtuŋ",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Bedeitungen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Bedeitung"
+     }
+    }
+   ],
    "freq": {
     "rank": 899,
     "zipf": null,
@@ -42407,7 +43661,15 @@
    ],
    "ipa": "zəts",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Sëtzer",
+     "features": {
+      "kind": "plural",
+      "lemma": "Sëtz"
+     }
+    }
+   ],
    "freq": {
     "rank": 900,
     "zipf": null,
@@ -42678,7 +43940,15 @@
    ],
    "ipa": "fˈusbɑl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fussbäll",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fussball"
+     }
+    }
+   ],
    "freq": {
     "rank": 905,
     "zipf": null,
@@ -43921,7 +45191,15 @@
    ],
    "ipa": "hˈɑndəl",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Händel",
+     "features": {
+      "kind": "plural",
+      "lemma": "Handel"
+     }
+    }
+   ],
    "freq": {
     "rank": 933,
     "zipf": null,
@@ -44241,7 +45519,15 @@
    ],
    "ipa": "fæt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Fetter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Fett"
+     }
+    }
+   ],
    "freq": {
     "rank": 939,
     "zipf": null,
@@ -44753,7 +46039,15 @@
    ],
    "ipa": "kʀeːdˈit",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Kreditter",
+     "features": {
+      "kind": "plural",
+      "lemma": "Kredit"
+     }
+    }
+   ],
    "freq": {
     "rank": 950,
     "zipf": null,
@@ -44802,7 +46096,15 @@
    ],
    "ipa": "ˈeːnheːt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Eenheeten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Eenheet"
+     }
+    }
+   ],
    "freq": {
     "rank": 951,
     "zipf": null,
@@ -46051,7 +47353,15 @@
    ],
    "ipa": "hətst",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Hëtzten",
+     "features": {
+      "kind": "plural",
+      "lemma": "Hëtzt"
+     }
+    }
+   ],
    "freq": {
     "rank": 982,
     "zipf": null,
@@ -46827,7 +48137,15 @@
    ],
    "ipa": "hˈələf",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Hëllefen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Hëllef"
+     }
+    }
+   ],
    "freq": {
     "rank": 999,
     "zipf": null,
@@ -46992,7 +48310,15 @@
    ],
    "ipa": "ʃolt",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Scholden",
+     "features": {
+      "kind": "plural",
+      "lemma": "Schold"
+     }
+    }
+   ],
    "freq": {
     "rank": 1004,
     "zipf": null,
@@ -47075,7 +48401,15 @@
    ],
    "ipa": "ʀomˈaːn",
    "cefr": null,
-   "forms": [],
+   "forms": [
+    {
+     "form": "Romanen",
+     "features": {
+      "kind": "plural",
+      "lemma": "Roman"
+     }
+    }
+   ],
    "freq": {
     "rank": 1008,
     "zipf": null,

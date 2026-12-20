@@ -29,6 +29,8 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## Exercices
 - [x] Quiz vocabulaire style Anki (répétition espacée,iyo FSRS)
+- [x] Quiz : option « Question suivante auto » dans Paramètres (manuel / 1 s / 2 s / 3 s) après la réponse notée
+- [x] Quiz : les noms communs affichent singulier + pluriel dans le feedback (pluriels LOD + dictionnaire vérifié, scripts/add_plurals.py)
 - [x] Écoute (mot) et écoute de phrases
 - [x] Phrases à trous / remise en ordre
 - [x] Prononciation : audio modèle en autoplay, enregistrement micro, reconnaissance vocale automatique (Whisper tiny LB, dans le navigateur) — PAS d'auto-évaluation manuelle

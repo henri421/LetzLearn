@@ -6,6 +6,7 @@ import { loadPack } from '../engine/packLoader';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import AudioButton from './AudioButton';
 import { db } from '../db/database';
+import { loadSettings, type SessionSettings } from '../engine/settings';
 import { highlightLemma } from '../engine/highlight';
 
 interface Props {
@@ -22,11 +23,13 @@ export default function Quiz({ lang, onExit }: Props) {
   const [picked, setPicked] = useState<number | null>(null);
   const [rated, setRated] = useState(false);
   const [score, setScore] = useState(0);
+  const [settings, setSettings] = useState<SessionSettings | null>(null);
 
   useEffect(() => {
     void (async () => {
       const p = await loadPack(lang);
       setPack(p);
+      setSettings(await loadSettings(lang));
       const withExamples = p.lexemes;
       const qs: QuizQuestion[] = [];
       const used = new Set<string>();
@@ -42,6 +45,25 @@ export default function Quiz({ lang, onExit }: Props) {
   }, [lang]);
 
   const q = questions[index];
+
+  function advance() {
+    setPicked(null);
+    setRated(false);
+    setIndex((i) => i + 1);
+  }
+
+  // Passage automatique à la question suivante après le délai réglé dans les options.
+  useEffect(() => {
+    if (!rated || !settings || settings.quizNextDelaySec <= 0) return;
+    const t = setTimeout(advance, settings.quizNextDelaySec * 1000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [rated, index, settings]);
+
+  const pluralForm =
+    q?.lexeme.pos === 'SUBST'
+      ? q.lexeme.forms.find((f) => f.features && f.features.kind === 'plural')?.form
+      : undefined;
 
   async function pick(i: number) {
     if (picked !== null || !q || !pack) return;
@@ -118,9 +140,16 @@ export default function Quiz({ lang, onExit }: Props) {
         <div className={picked === q.answerIndex ? 'feedback ok' : 'feedback ko'}>
           <p>
             <strong>{q.lexeme.lemma}</strong>
-            
             {' — '}
             {q.lexeme.senses[0].gloss_fr}
+            {pluralForm && (
+              <>
+                {' ; '}
+                <strong>{pluralForm}</strong>
+                {' — '}
+                {q.lexeme.senses[0].gloss_fr} (pl.)
+              </>
+            )}
           </p>
           {q.lexeme.examples[0] && (
             <p className="example-line">
@@ -144,8 +173,11 @@ export default function Quiz({ lang, onExit }: Props) {
           )}
         </div>
       )}
+      {picked !== null && rated && settings && settings.quizNextDelaySec > 0 && (
+        <p className="info">Question suivante dans {settings.quizNextDelaySec} s…</p>
+      )}
       {picked !== null && (
-        <button className="primary" onClick={() => { setPicked(null); setRated(false); setIndex(index + 1); }}>
+        <button className="primary" onClick={advance}>
           {index + 1 >= questions.length ? 'Voir le score' : 'Suivant'}
         </button>
       )}

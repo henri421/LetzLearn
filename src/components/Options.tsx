@@ -164,6 +164,20 @@ export default function Options({ lang }: Props) {
           ))}
         </div>
       </div>
+      <div className="setting-row">
+        <span>Question suivante auto (quiz)</span>
+        <div className="segmented">
+          {[0, 1, 2, 3].map((n) => (
+            <button
+              key={n}
+              className={settings.quizNextDelaySec === n ? 'active' : ''}
+              onClick={() => void updateSettings({ quizNextDelaySec: n })}
+            >
+              {n === 0 ? 'manuel' : `${n} s`}
+            </button>
+          ))}
+        </div>
+      </div>
 
       <h3 className="section-title">Hors ligne</h3>
       <div className="io-row">
