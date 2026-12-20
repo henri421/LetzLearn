@@ -10,6 +10,49 @@ interface Props {
 
 const EXPORT_MAX_BYTES = 5 * 1024 * 1024;
 
+
+interface NumberSettingProps {
+  label: string;
+  presets: number[];
+  min: number;
+  max: number;
+  value: number;
+  onChange: (v: number) => void;
+}
+
+// Réglage numérique : presets cliquables + valeur personnalisée libre.
+function NumberSetting({ label, presets, min, max, value, onChange }: NumberSettingProps) {
+  const isPreset = presets.includes(value);
+  return (
+    <div className="setting-row">
+      <span>{label}</span>
+      <div className="segmented">
+        {presets.map((n) => (
+          <button
+            key={n}
+            className={value === n ? 'active' : ''}
+            onClick={() => onChange(n)}
+          >
+            {n}
+          </button>
+        ))}
+        <input
+          type="number"
+          min={min}
+          max={max}
+          className={isPreset ? 'num-input' : 'num-input custom active'}
+          value={value}
+          aria-label={`${label} — valeur personnalisée`}
+          onChange={(e) => {
+            const v = Number(e.target.value);
+            if (Number.isFinite(v)) onChange(Math.max(min, Math.min(max, Math.round(v))));
+          }}
+        />
+      </div>
+    </div>
+  );
+}
+
 export default function Options({ lang }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
   const [settings, setSettings] = useState<SessionSettings | null>(null);
@@ -122,48 +165,30 @@ export default function Options({ lang }: Props) {
       <h2>Options</h2>
 
       <h3 className="section-title">Révision</h3>
-      <div className="setting-row">
-        <span>Nouvelles cartes / jour</span>
-        <div className="segmented">
-          {[5, 10, 15, 20].map((n) => (
-            <button
-              key={n}
-              className={settings.newPerDay === n ? 'active' : ''}
-              onClick={() => void updateSettings({ newPerDay: n })}
-            >
-              {n}
-            </button>
-          ))}
-        </div>
-      </div>
-      <div className="setting-row">
-        <span>Carte ratée revient après (min)</span>
-        <div className="segmented">
-          {[1, 5, 10, 30].map((n) => (
-            <button
-              key={n}
-              className={settings.againDelayMin === n ? 'active' : ''}
-              onClick={() => void updateSettings({ againDelayMin: n })}
-            >
-              {n}
-            </button>
-          ))}
-        </div>
-      </div>
-      <div className="setting-row">
-        <span>Durée max de session (min)</span>
-        <div className="segmented">
-          {[5, 10, 15, 30].map((n) => (
-            <button
-              key={n}
-              className={settings.maxMinutes === n ? 'active' : ''}
-              onClick={() => void updateSettings({ maxMinutes: n })}
-            >
-              {n}
-            </button>
-          ))}
-        </div>
-      </div>
+      <NumberSetting
+        label="Nouvelles cartes / jour"
+        presets={[5, 10, 15, 20]}
+        min={1}
+        max={200}
+        value={settings.newPerDay}
+        onChange={(v) => void updateSettings({ newPerDay: v })}
+      />
+      <NumberSetting
+        label="Carte ratée revient après (min)"
+        presets={[1, 5, 10, 30]}
+        min={1}
+        max={120}
+        value={settings.againDelayMin}
+        onChange={(v) => void updateSettings({ againDelayMin: v })}
+      />
+      <NumberSetting
+        label="Durée max de session (min)"
+        presets={[5, 10, 15, 30]}
+        min={1}
+        max={240}
+        value={settings.maxMinutes}
+        onChange={(v) => void updateSettings({ maxMinutes: v })}
+      />
       <div className="setting-row">
         <span>Question suivante auto (quiz), en secondes (0 = manuel)</span>
         <input

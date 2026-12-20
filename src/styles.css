@@ -1022,6 +1022,18 @@ h2 {
   color: var(--muted);
 }
 
+.num-input.custom {
+  width: 4rem;
+  border-color: var(--border);
+}
+
+.num-input.custom.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .gear-btn {
   border: 1px solid var(--border);
   background: var(--surface);
