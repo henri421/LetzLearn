@@ -33,9 +33,14 @@ export default function App() {
     };
     void check();
     const t = setInterval(check, 60 * 60 * 1000); // toutes les heures
+    const onSwUpdated = () => {
+      if (alive) setUpdateAvailable(true);
+    };
+    window.addEventListener('sw-updated', onSwUpdated);
     return () => {
       alive = false;
       clearInterval(t);
+      window.removeEventListener('sw-updated', onSwUpdated);
     };
   }, []);
   const [themeFromParcours, setThemeFromParcours] = useState<string | null>(null);
