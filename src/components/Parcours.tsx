@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { validateParcours, type Parcours, type Unit } from '../schema/parcours';
 import { themePackSchema, type Theme } from '../schema/theme';
 import { db } from '../db/database';
+import { currentUnit, isUnitDone } from '../engine/parcoursProgress';
 
 interface Props {
   lang: string;
@@ -46,15 +47,6 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   if (error) return <p className="error">{error}</p>;
   if (!parcours || !themes) return <p>Chargement du parcours…</p>;
 
-  function isUnitDone(u: Unit): boolean {
-    if (done.includes(u.id)) return true;
-    if (u.kind === 'themes' && u.theme_category && themes) {
-      const subs = themes.filter((t) => t.category === u.theme_category);
-      return subs.length > 0 && subs.every((t) => (themeDone[t.id] ?? 0) > 0);
-    }
-    return false;
-  }
-
   async function markDone(u: Unit) {
     const next = [...done, u.id];
     setDone(next);
@@ -62,8 +54,9 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
     setSelected(null);
   }
 
-  const firstUndone = parcours.units.findIndex((u) => !isUnitDone(u));
-  const completedCount = parcours.units.filter(isUnitDone).length;
+  const current = currentUnit(parcours, done, themes, themeDone);
+  const firstUndone = current?.index ?? parcours.units.length;
+  const completedCount = parcours.units.filter((unit) => isUnitDone(unit, done, themes, themeDone)).length;
 
   if (selected) {
     return (
@@ -94,12 +87,12 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
           </div>
         )}
 
-        {!isUnitDone(selected) && (
+        {!isUnitDone(selected, done, themes, themeDone) && (
           <button className="primary" onClick={() => void markDone(selected)}>
             Marquer comme fait
           </button>
         )}
-        {isUnitDone(selected) && <p className="info">Unité terminée ✓</p>}
+        {isUnitDone(selected, done, themes, themeDone) && <p className="info">Unité terminée ✓</p>}
       </section>
     );
   }
@@ -120,7 +113,7 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
       </div>
       <div className="theme-list">
         {parcours.units.map((u, i) => {
-          const uDone = isUnitDone(u);
+          const uDone = isUnitDone(u, done, themes, themeDone);
           const locked = i > firstUndone;
           return (
             <button
@@ -134,6 +127,7 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
                 <strong>{u.title}<span className="level-badge">{u.cefr}</span></strong>
                 <span className="theme-context">{u.subtitle}</span>
               </span>
+              {i === firstUndone && <span className="unit-cta">Reprendre</span>}
             </button>
           );
         })}
