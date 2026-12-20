@@ -140,6 +140,7 @@ def main() -> int:
         str(REPO / "content-src/words/en/mots_base.txt"),
         str(REPO / "content-src/words/en/mots_250.txt"),
         str(REPO / "content-src/words/en/mots_500.txt"),
+        str(REPO / "content-src/words/en/mots_1000.txt"),
     ])
     ap.add_argument("--out", default=str(REPO / "public/packs/en-fr"))
     ap.add_argument("--max-workers", type=int, default=3)
