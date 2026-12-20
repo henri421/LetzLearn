@@ -662,12 +662,6 @@ h2 {
   overflow-wrap: anywhere;
 }
 
-.menu-card .unit-cta {
-  display: inline-flex;
-  color: var(--accent-ink);
-  font-size: 0.85rem;
-}
-
 /* --- volets thèmes (catégories -> sous-thèmes) --- */
 .category-card {
   display: flex;
@@ -780,9 +774,9 @@ h2 {
   opacity: 1;
 }
 
-.unit-card.locked {
-  opacity: 0.45;
-  cursor: default;
+.unit-card .level-badge {
+  margin-left: auto;
+  flex-shrink: 0;
 }
 
 .unit-state {
@@ -803,31 +797,12 @@ h2 {
   color: var(--accent);
 }
 
-.unit-card.locked .unit-state {
-  background: #c9c5ba;
-  color: var(--accent-ink);
-}
-
 .unit-body {
   display: flex;
   flex: 1;
   flex-direction: column;
   min-width: 0;
   overflow-wrap: anywhere;
-}
-
-.unit-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  background: var(--accent);
-  color: var(--accent-ink);
-  border-radius: 999px;
-  padding: 0.35rem 0.75rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  white-space: nowrap;
 }
 
 .lesson-point {
