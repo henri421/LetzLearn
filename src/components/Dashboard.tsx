@@ -189,9 +189,6 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         </div>
       ))}
 
-      <div className="io-row">
-        <button onClick={() => void downloadOffline()}>Télécharger le palier 1 hors ligne</button>
-      </div>
       {message && <p className="info">{message}</p>}
     </section>
   );
