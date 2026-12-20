@@ -145,6 +145,7 @@ def main() -> int:
     ap.add_argument("--out", default=str(REPO / "public/packs/en-fr"))
     ap.add_argument("--max-workers", type=int, default=3)
     ap.add_argument("--max-lexemes", type=int, default=0, help="0 = tout")
+    ap.add_argument("--skip", type=int, default=0, help="ignorer les N premiers mots (pour découper le build en paquets)")
     args = ap.parse_args()
 
     out = Path(args.out)
@@ -152,6 +153,8 @@ def main() -> int:
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     words = read_words(args.words)
+    if args.skip:
+        words = words[args.skip:]
     if args.max_lexemes:
         words = words[: args.max_lexemes]
     print(f"{len(words)} mots à traiter...")
