@@ -190,6 +190,49 @@ button.link {
   margin: 0 0 0.5rem;
 }
 
+.segments-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.segments {
+  flex: 1;
+  display: flex;
+  gap: 3px;
+  min-width: 0;
+}
+
+.segment {
+  flex: 1;
+  height: 6px;
+  border-radius: 2px;
+  background: #efede6;
+}
+
+.segment.done {
+  background: var(--accent);
+}
+
+.segment.current {
+  background: #93b3a8;
+}
+
+.segments-count {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.segments-continuous {
+  flex: 1;
+  width: auto;
+}
+
+.segments-row + .progress-line {
+  margin: 0.4rem 0 0;
+}
+
 .feedback {
   margin-top: 1rem;
   padding: 1rem;
