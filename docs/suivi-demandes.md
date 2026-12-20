@@ -30,6 +30,7 @@ Cocher / dater chaque ligne quand c'est livré et poussé sur `main`.
 
 ## Exercices
 - [x] Quiz vocabulaire style Anki (répétition espacée,iyo FSRS)
+- [x] Quiz : filtre par thème (sélecteur « Tous les mots » + chaque thème avec son niveau CEFR)
 - [x] Quiz : option « Question suivante auto » dans Paramètres (manuel / 1 s / 2 s / 3 s) après la réponse notée
 - [x] Quiz : les noms communs affichent singulier + pluriel dans le feedback (pluriels LOD + dictionnaire vérifié, scripts/add_plurals.py)
 - [x] Écoute (mot) et écoute de phrases

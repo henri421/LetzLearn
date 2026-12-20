@@ -8,6 +8,7 @@ import AudioButton from './AudioButton';
 import { db } from '../db/database';
 import { loadSettings, type SessionSettings } from '../engine/settings';
 import { highlightLemma } from '../engine/highlight';
+import { themePackSchema, type Theme } from '../schema/theme';
 
 interface Props {
   lang: string;
@@ -24,25 +25,44 @@ export default function Quiz({ lang, onExit }: Props) {
   const [rated, setRated] = useState(false);
   const [score, setScore] = useState(0);
   const [settings, setSettings] = useState<SessionSettings | null>(null);
+  const [themes, setThemes] = useState<Theme[]>([]);
+  const [themeFilter, setThemeFilter] = useState<string>('all');
 
   useEffect(() => {
     void (async () => {
       const p = await loadPack(lang);
       setPack(p);
       setSettings(await loadSettings(lang));
-      const withExamples = p.lexemes;
+      try {
+        const tRes = await fetch(`${BASE}packs/${lang}-fr/themes.json`);
+        if (tRes.ok) setThemes(themePackSchema.parse(await tRes.json()).themes);
+      } catch {
+        setThemes([]);
+      }
+    })();
+  }, [lang]);
+
+  useEffect(() => {
+    void (async () => {
+      if (!pack) return;
+      const theme = themes.find((t) => t.id === themeFilter);
+      const pool = theme ? pack.lexemes.filter((l) => theme.word_ids.includes(l.id)) : pack.lexemes;
       const qs: QuizQuestion[] = [];
       const used = new Set<string>();
       let guard = 0;
-      while (qs.length < NB_QUESTIONS && guard++ < 200) {
-        const lex = withExamples[Math.floor(Math.random() * withExamples.length)];
-        if (used.has(lex.id)) continue;
+      while (qs.length < NB_QUESTIONS && guard++ < 500) {
+        const lex = pool[Math.floor(Math.random() * pool.length)];
+        if (!lex || used.has(lex.id)) continue;
         used.add(lex.id);
-        qs.push(makeQuizQuestion(p, lex));
+        qs.push(makeQuizQuestion(pack, lex));
       }
       setQuestions(qs);
+      setIndex(0);
+      setPicked(null);
+      setRated(false);
+      setScore(0);
     })();
-  }, [lang]);
+  }, [pack, lang, themeFilter, themes]);
 
   const q = questions[index];
 
@@ -111,6 +131,23 @@ export default function Quiz({ lang, onExit }: Props) {
 
   return (
     <section className="panel">
+      {themes.length > 0 && (
+        <div className="setting-row">
+          <span>Thème du quiz</span>
+          <select
+            className="theme-select"
+            value={themeFilter}
+            onChange={(e) => setThemeFilter(e.target.value)}
+          >
+            <option value="all">Tous les mots</option>
+            {themes.map((t) => (
+              <option key={t.id} value={t.id}>
+                {t.title} ({t.cefr})
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
       <p className="progress-line">
         Question {index + 1} / {questions.length}
       </p>
