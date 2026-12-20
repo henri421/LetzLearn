@@ -5,6 +5,7 @@ import Themes from './components/Themes';
 import Practice from './components/Practice';
 import Parcours from './components/Parcours';
 import Dashboard from './components/Dashboard';
+import { dismissUpdate, fetchRemoteVersion, isNewerVersionAvailable } from './engine/version';
 
 const AVAILABLE_LANGS = [{ code: 'lb', name: 'Lëtzebuergesch' }] as const;
 
@@ -21,6 +22,22 @@ const TABS: { id: View; label: string }[] = [
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
+  const [updateAvailable, setUpdateAvailable] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    const check = async () => {
+      if (await isNewerVersionAvailable()) {
+        if (alive) setUpdateAvailable(true);
+      }
+    };
+    void check();
+    const t = setInterval(check, 60 * 60 * 1000); // toutes les heures
+    return () => {
+      alive = false;
+      clearInterval(t);
+    };
+  }, []);
   const [themeFromParcours, setThemeFromParcours] = useState<string | null>(null);
 
   useEffect(() => {
@@ -52,6 +69,23 @@ export default function App() {
       </header>
 
       {!activeLang && <p className="tagline">Choisis une langue pour commencer.</p>}
+
+      {updateAvailable && (
+        <div className="update-banner">
+          <span>Nouvelle version disponible.</span>
+          <button onClick={() => location.reload()}>Recharger</button>
+          <button
+            className="link"
+            onClick={async () => {
+              const v = await fetchRemoteVersion();
+              if (v) await dismissUpdate(v.id);
+              setUpdateAvailable(false);
+            }}
+          >
+            Plus tard
+          </button>
+        </div>
+      )}
 
       {activeLang && view === 'dashboard' && (
         <Dashboard lang={activeLang} onStartSession={() => setView('session')} onOpenParcours={() => setView('parcours')} />

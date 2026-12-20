@@ -801,3 +801,34 @@ h2 {
   color: var(--muted);
   margin-left: 0.25rem;
 }
+
+.update-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 0.7rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.update-banner button {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 0.65rem;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.update-banner .link {
+  border: none;
+  background: none;
+  color: var(--muted);
+  text-decoration: underline;
+  margin: 0;
+  padding: 0.4rem;
+}

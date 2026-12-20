@@ -2,7 +2,17 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+import { readFileSync } from 'node:fs';
+
+let buildId = 'dev';
+try {
+  buildId = JSON.parse(readFileSync('public/version.json', 'utf-8')).id;
+} catch {}
+
 export default defineConfig({
+  define: {
+    'import.meta.env.VITE_BUILD_ID': JSON.stringify(buildId),
+  },
   // Déploiement GitHub Pages : https://henri421.github.io/LetzLearn/
   base: '/LetzLearn/',
   plugins: [
