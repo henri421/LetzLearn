@@ -5,11 +5,13 @@
  "themes": [
   {
    "id": "theme-cafe",
+   "grammar": "Présentation : heeschen, sinn, kommen aus.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Une première rencontre au café",
    "context": "Tu croises une connaissance d'une connaissance. Registre informel, tutoiement.",
    "word_ids": [
-    "lb:lod:moien1",
+    "lb:lod:moien2",
     "lb:lod:kommen1"
    ],
    "key_phrases": [
@@ -90,15 +92,17 @@
   },
   {
    "id": "theme-boulangerie",
+   "grammar": "Demande polie : ech hätt gär …, wann ech gelift.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "À la boulangerie",
    "context": "Tu commandes. On emploie la tournure polie « ech hätt gär ».",
    "word_ids": [
-    "lb:lod:moien1",
+    "lb:lod:moien2",
     "lb:lod:brout1",
     "lb:lod:kaffi1",
     "lb:lod:hunn1",
-    "lb:lod:merci1"
+    "lb:lod:merci2"
    ],
    "key_phrases": [
     {
@@ -181,6 +185,8 @@
   },
   {
    "id": "theme-chemin",
+   "grammar": "Questions de lieu : wou ass …?, inversion sujet-verbe.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Demander son chemin",
    "context": "Tu cherches la gare dans une ville que tu ne connais pas.",
@@ -262,6 +268,8 @@
   },
   {
    "id": "theme-medecin",
+   "grammar": "Règle de l'Eifel (hu → hu) ; modal mussen.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Chez le médecin",
    "context": "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
@@ -341,11 +349,13 @@
   },
   {
    "id": "theme-bureau-matin",
+   "grammar": "Infinitif rejeté en fin avec un modal (muss … schreiwen).",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Arriver au bureau le matin",
    "context": "Échange bref avec un collègue en début de journée.",
    "word_ids": [
-    "lb:lod:moien1",
+    "lb:lod:moien2",
     "lb:lod:schaffen3",
     "lb:lod:reunioun1",
     "lb:lod:mussen1"
@@ -408,10 +418,13 @@
   },
   {
    "id": "theme-reunion",
+   "grammar": "Verbe à particule séparable (fänken un) ; formules de secours.",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Pendant une réunion",
    "context": "Tu ne saisis pas tout et tu interviens poliment.",
    "word_ids": [
+    "lb:lod:widderhuelen1",
     "lb:lod:froen1"
    ],
    "key_phrases": [
@@ -481,6 +494,8 @@
   },
   {
    "id": "theme-rendezvous",
+   "grammar": "ech hätt gär + Termin ; geet dat? / dat passt.",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Fixer un rendez-vous",
    "context": "Tu conviens d'un horaire, au téléphone ou en personne.",
@@ -562,6 +577,8 @@
   },
   {
    "id": "theme-conge",
+   "grammar": "muss elo goen ; formules de salutation (bis muer).",
+   "cefr": "A1",
    "category": "Travail",
    "title": "Prendre congé en fin de journée",
    "context": "Tu quittes le bureau.",
@@ -616,6 +633,232 @@
       "speaker": "A",
       "text_lb": "Merci, dir och. Bis muer!",
       "text_fr": "Merci, à toi aussi. À demain !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-marche",
+   "grammar": "Politeness et prix : wéi vill kascht dat?",
+   "cefr": "A1",
+   "category": "Vie quotidienne",
+   "title": "Au marché",
+   "context": "Tu fais tes courses au marché.",
+   "word_ids": [
+    "lb:lod:verkafen1",
+    "lb:lod:fresch1",
+    "lb:lod:titel1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéi vill kascht dat?",
+     "fr": "Combien ça coûte ?"
+    },
+    {
+     "lb": "Hutt dir nach ...?",
+     "fr": "Avez-vous encore ... ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-marche-n0",
+      "speaker": "A",
+      "text_lb": "Moien! Wat kaaft Dir haut?",
+      "text_fr": "Bonjour ! Qu'achetez-vous aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-marche-n1",
+      "speaker": "B",
+      "text_lb": "Ech hätt gär zwee Pond Äppel, wann ech gelift.",
+      "text_fr": "Je voudrais deux livres de pommes, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-marche-n2",
+      "speaker": "A",
+      "text_lb": "Soss nach eppes?",
+      "text_fr": "Autre chose ?",
+      "choices": null
+     },
+     {
+      "id": "theme-marche-n3",
+      "speaker": "B",
+      "text_lb": "Jo, nach e Pak Zopp. Wéi vill kascht dat zesummen?",
+      "text_fr": "Oui, aussi un paquet de soupe. Combien ça fait en tout ?",
+      "choices": null
+     },
+     {
+      "id": "theme-marche-n4",
+      "speaker": "A",
+      "text_lb": "Dat mécht siwen Euro.",
+      "text_fr": "Ça fait sept euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-marche-n5",
+      "speaker": "B",
+      "text_lb": "Merci villmols!",
+      "text_fr": "Merci beaucoup !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-transport",
+   "grammar": "Futur proche avec goen/kommen + heure.",
+   "cefr": "A2",
+   "category": "Vie quotidienne",
+   "title": "Bus et train",
+   "context": "Tu prends le bus ou le train.",
+   "word_ids": [
+    "lb:lod:bus1",
+    "lb:lod:zuch1",
+    "lb:lod:gare1",
+    "lb:lod:ophalen1",
+    "lb:lod:fueren1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Wéini fiert den nächsten Zuch?",
+     "fr": "Quand part le prochain train ?"
+    },
+    {
+     "lb": "Wou ass d'Statioun?",
+     "fr": "Où est l'arrêt ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-transport-n0",
+      "speaker": "A",
+      "text_lb": "Moien, ee Billjee fir op Lëtzebuerg, wann ech gelift.",
+      "text_fr": "Bonjour, un billet pour Luxembourg, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n1",
+      "speaker": "B",
+      "text_lb": "Simple ou aller-retour?",
+      "text_fr": "Aller simple ou aller-retour ?",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n2",
+      "speaker": "A",
+      "text_lb": "Aller-retour, wann ech gelift.",
+      "text_fr": "Aller-retour, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n3",
+      "speaker": "B",
+      "text_lb": "Vun deem Gleis fiert den Zuch an 10 Minutten.",
+      "text_fr": "Le train part de la voie du quai dans 10 minutes.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n4",
+      "speaker": "A",
+      "text_lb": "Merci! Wou klëmmt een an?",
+      "text_fr": "Merci ! Où monte-t-on ?",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n5",
+      "speaker": "B",
+      "text_lb": "Um Gleis dräi.",
+      "text_fr": "Au quai trois.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (content-src/fiches/mini_dialogues.pdf)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "validated"
+  },
+  {
+   "id": "theme-telephone",
+   "grammar": "Se présenter au téléphone ; fixer un rendez-vous.",
+   "cefr": "A2",
+   "category": "Vie quotidienne",
+   "title": "Un appel téléphonique",
+   "context": "Tu appelles quelqu'un et tu laisses un message.",
+   "word_ids": [
+    "lb:lod:telefon1",
+    "lb:lod:schwatzen1"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Hei ass den Tom.",
+     "fr": "C'est Tom à l'appareil."
+    },
+    {
+     "lb": "Kënnt ech de X schwätzen?",
+     "fr": "Puis-je parler à X ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-telephone-n0",
+      "speaker": "A",
+      "text_lb": "Moien, hei ass den Tom.",
+      "text_fr": "Bonjour, c'est Tom.",
+      "choices": null
+     },
+     {
+      "id": "theme-telephone-n1",
+      "speaker": "B",
+      "text_lb": "Salut Tom! Wéi geet et?",
+      "text_fr": "Salut Tom ! Comment ça va ?",
+      "choices": null
+     },
+     {
+      "id": "theme-telephone-n2",
+      "speaker": "A",
+      "text_lb": "Gutt, merci. Ech wollt froen, ob mer eis de Mëtteg gesinn.",
+      "text_fr": "Bien, merci. Je voulais demander si on se voit cet après-midi.",
+      "choices": null
+     },
+     {
+      "id": "theme-telephone-n3",
+      "speaker": "B",
+      "text_lb": "Jo, dat passt. Wéini a wou?",
+      "text_fr": "Oui, ça va. À quelle heure et où ?",
+      "choices": null
+     },
+     {
+      "id": "theme-telephone-n4",
+      "speaker": "A",
+      "text_lb": "Géint fënnef Auer beim Café um Knuedler.",
+      "text_fr": "À cinq heures au café sur la place Guillaume.",
+      "choices": null
+     },
+     {
+      "id": "theme-telephone-n5",
+      "speaker": "B",
+      "text_lb": "Perfekt, bis do!",
+      "text_fr": "Parfait, à tout à l'heure !",
       "choices": null
      }
     ]

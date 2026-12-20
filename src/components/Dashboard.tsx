@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
-import { computeStats, levelRank, type LangStats } from '../engine/progress';
+import { computeStats, type LangStats } from '../engine/progress';
 import { db } from '../db/database';
 import { loadSettings, saveSettings, type SessionSettings } from '../engine/settings';
 
@@ -24,6 +24,9 @@ const WIDGETS = [
 ] as const;
 
 type WidgetId = (typeof WIDGETS)[number]['id'];
+
+// Libellés des paliers de fréquence (le palier N = les N premiers mots les plus fréquents).
+const TIER_LABELS: Record<number, number> = { 1: 100, 2: 250, 3: 500, 4: 1000 };
 
 export default function Dashboard({ lang, onStartSession, onOpenParcours }: Props) {
   const [pack, setPack] = useState<Pack | null>(null);
@@ -194,28 +197,10 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         ))}
       </div>
 
-      <h3 className="section-title">Niveaux (CECR)</h3>
-      <p className="info">Tous les niveaux sont visibles, quel que soit ton niveau actuel.</p>
-      {Object.entries(stats.byLevel)
-        .sort(([a], [b]) => levelRank(a) - levelRank(b))
-        .map(([level, s]) => (
-          <div key={level} className="tier-row">
-            <div className="tier-head">
-              <span>Niveau {level}</span>
-              <span>
-                {s.known}/{s.total} connus
-              </span>
-            </div>
-            <div className="bar">
-              <div className="bar-fill" style={{ width: `${Math.round((s.known / s.total) * 100)}%` }} />
-            </div>
-          </div>
-        ))}
-
       {Object.entries(stats.byTier).map(([tier, s]) => (
         <div key={tier} className="tier-row">
           <div className="tier-head">
-            <span>Palier {tier}</span>
+            <span>Top {TIER_LABELS[Number(tier)] ?? Number(tier) * 100} mots</span>
             <span>
               {s.known}/{s.total} connus
             </span>

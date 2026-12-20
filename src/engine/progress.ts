@@ -2,12 +2,6 @@ import type { Pack } from '../schema/pack';
 import { db } from '../db/database';
 import { isKnown, isMastered, type Card } from './fsrs';
 
-export interface LevelStat {
-  total: number;
-  known: number;
-  mastered: number;
-}
-
 export interface LangStats {
   due: number;
   total: number;
@@ -18,22 +12,6 @@ export interface LangStats {
   totalReviews: number;
   successRate: number | null;
   byTier: Record<number, { total: number; known: number; mastered: number }>;
-  byLevel: Record<string, LevelStat>; // ex. "A1.1", "A1.2", ..., "C2"
-}
-
-const LEVEL_ORDER = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1.1', 'C1.2', 'C2'];
-
-// Un niveau macro (A1, A2...) est découpé en deux sous-niveaux (.1/.2) par rang de fréquence.
-export function subLevel(cefr: string | null, rankInLevel: number, countInLevel: number): string {
-  if (!cefr) return '—';
-  if (cefr === 'C2') return 'C2';
-  const half = Math.ceil(countInLevel / 2);
-  return `${cefr}.${rankInLevel <= half ? 1 : 2}`;
-}
-
-export function levelRank(level: string): number {
-  const i = LEVEL_ORDER.indexOf(level);
-  return i === -1 ? 99 : i;
 }
 
 export function currentStreak(timestamps: number[]): number {
@@ -66,26 +44,6 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
     byTier[l.tier].total += 1;
   }
 
-  // Niveaux CECR : regrouper les lexèmes par niveau macro, découper en sous-niveaux (.1/.2),
-  // et mémoriser le sous-niveau de chaque lexème pour la boucle des cartes.
-  const byLevel: Record<string, LevelStat> = {};
-  const levelOf = new Map<string, string>();
-  const byMacro = new Map<string, typeof pack.lexemes>();
-  for (const l of pack.lexemes) {
-    if (!l.cefr) continue;
-    if (!byMacro.has(l.cefr)) byMacro.set(l.cefr, []);
-    byMacro.get(l.cefr)!.push(l);
-  }
-  for (const [macro, list] of byMacro) {
-    const sorted = [...list].sort((a, b) => a.freq.rank - b.freq.rank);
-    sorted.forEach((l, i) => {
-      const sub = subLevel(macro, i + 1, sorted.length);
-      if (!byLevel[sub]) byLevel[sub] = { total: 0, known: 0, mastered: 0 };
-      byLevel[sub].total += 1;
-      levelOf.set(l.id, sub);
-    });
-  }
-
   let due = 0;
   let known = 0;
   let mastered = 0;
@@ -94,18 +52,15 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
     if (c.due <= now) due += 1;
     const card = c.fsrs as Card;
     const lex = lexById.get(c.lexemeId);
-    const sub = levelOf.get(c.lexemeId);
     if (isKnown(card, new Date(now))) {
       known += 1;
       const t = lex?.tier;
       if (t && byTier[t]) byTier[t].known += 1;
-      if (sub && byLevel[sub]) byLevel[sub].known += 1;
     }
     if (isMastered(card)) {
       mastered += 1;
       const t = lex?.tier;
       if (t && byTier[t]) byTier[t].mastered += 1;
-      if (sub && byLevel[sub]) byLevel[sub].mastered += 1;
     }
   }
 
@@ -126,6 +81,5 @@ export async function computeStats(pack: Pack, lang: string): Promise<LangStats>
     totalReviews: langReviews.length,
     successRate: totalPractice > 0 ? Math.round((successCount / totalPractice) * 100) : null,
     byTier,
-    byLevel,
   };
 }

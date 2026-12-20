@@ -7,7 +7,6 @@ import { loadSettings, type SessionSettings } from '../engine/settings';
 import { answersMatch, isDiacriticFreeMatch } from '../engine/normalize';
 import { newCard, schedule, type Card, type Grade } from '../engine/fsrs';
 import { db } from '../db/database';
-import { lexemeLevel } from '../engine/levels';
 
 interface Props {
   lang: string;
@@ -142,7 +141,7 @@ export default function Session({ lang, onExit }: Props) {
       <p className="progress-line">
         Carte {index + 1} / {items.length} — {item.kind === 'new' ? 'nouveau mot' : 'à revoir'}
       </p>
-      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}<span className="level-badge">Niveau {lexemeLevel(item.lexeme)}</span></h2>
+      <h2 className="gloss">{item.lexeme.senses[0].gloss_fr}</h2>
       {phase === 'feedback' && (
         <>
           {item.lexeme.ipa && <p className="ipa">[{item.lexeme.ipa}]</p>}

@@ -4,7 +4,6 @@ import { loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import { db } from '../db/database';
-import { lexemeLevel } from '../engine/levels';
 
 interface Props {
   lang: string;
@@ -101,7 +100,7 @@ export default function Listening({ lang, onExit }: Props) {
       </div>
       {picked !== null && (
         <p className="sentence">
-          {q.lexeme.lemma}<span className="level-badge">Niveau {lexemeLevel(q.lexeme)}</span> — {q.lexeme.senses[0].gloss_fr}
+          {q.lexeme.lemma} — {q.lexeme.senses[0].gloss_fr}
         </p>
       )}
       {picked !== null && (

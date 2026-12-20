@@ -18,6 +18,34 @@ REPO = Path(__file__).resolve().parent.parent
 
 # (id, titre, contexte, [lemmes liés], [phrases clés lb/fr],
 #  [étapes du dialogue : (locuteur, lb, fr, choix?) ])
+THEME_CEFR = {
+    "theme-cafe": "A1",
+    "theme-boulangerie": "A1",
+    "theme-chemin": "A1",
+    "theme-medecin": "A1",
+    "theme-marche": "A1",
+    "theme-transport": "A2",
+    "theme-telephone": "A2",
+    "theme-bureau-matin": "A2",
+    "theme-reunion": "A2",
+    "theme-rendezvous": "A2",
+    "theme-conge": "A1"
+}
+
+GRAMMAR_POINTS = {
+    "theme-cafe": "Présentation : heeschen, sinn, kommen aus.",
+    "theme-boulangerie": "Demande polie : ech hätt gär …, wann ech gelift.",
+    "theme-chemin": "Questions de lieu : wou ass …?, inversion sujet-verbe.",
+    "theme-medecin": "Règle de l'Eifel (hu → hu) ; modal mussen.",
+    "theme-bureau-matin": "Infinitif rejeté en fin avec un modal (muss … schreiwen).",
+    "theme-reunion": "Verbe à particule séparable (fänken un) ; formules de secours.",
+    "theme-rendezvous": "ech hätt gär + Termin ; geet dat? / dat passt.",
+    "theme-conge": "muss elo goen ; formules de salutation (bis muer).",
+    "theme-marche": "Politeness et prix : wéi vill kascht dat?",
+    "theme-transport": "Futur proche avec goen/kommen + heure.",
+    "theme-telephone": "Se présenter au téléphone ; fixer un rendez-vous.",
+}
+
 SCENES = [
     (
         "theme-cafe",
@@ -165,6 +193,57 @@ SCENES = [
             ("A", "Merci, dir och. Bis muer!", "Merci, à toi aussi. À demain !"),
         ],
     ),
+    (
+        "theme-marche",
+        "Vie quotidienne",
+        "Au marché",
+        "Tu fais tes courses au marché.",
+        ["kaaft", "verkafen", "präis", "frësch", "euro", "titel"],
+        [("Wéi vill kascht dat?", "Combien ça coûte ?"),
+         ("Hutt dir nach ...?", "Avez-vous encore ... ?")],
+        [
+            ("A", "Moien! Wat kaaft Dir haut?", "Bonjour ! Qu'achetez-vous aujourd'hui ?"),
+            ("B", "Ech hätt gär zwee Pond Äppel, wann ech gelift.", "Je voudrais deux livres de pommes, s'il vous plaît."),
+            ("A", "Soss nach eppes?", "Autre chose ?"),
+            ("B", "Jo, nach e Pak Zopp. Wéi vill kascht dat zesummen?", "Oui, aussi un paquet de soupe. Combien ça fait en tout ?"),
+            ("A", "Dat mécht siwen Euro.", "Ça fait sept euros."),
+            ("B", "Merci villmols!", "Merci beaucoup !"),
+        ],
+    ),
+    (
+        "theme-transport",
+        "Vie quotidienne",
+        "Bus et train",
+        "Tu prends le bus ou le train.",
+        ["bus", "zuch", "bilet", "gare", "ophalen", "fueren"],
+        [("Wéini fiert den nächsten Zuch?", "Quand part le prochain train ?"),
+         ("Wou ass d'Statioun?", "Où est l'arrêt ?")],
+        [
+            ("A", "Moien, ee Billjee fir op Lëtzebuerg, wann ech gelift.", "Bonjour, un billet pour Luxembourg, s'il vous plaît."),
+            ("B", "Simple ou aller-retour?", "Aller simple ou aller-retour ?"),
+            ("A", "Aller-retour, wann ech gelift.", "Aller-retour, s'il vous plaît."),
+            ("B", "Vun deem Gleis fiert den Zuch an 10 Minutten.", "Le train part de la voie du quai dans 10 minutes."),
+            ("A", "Merci! Wou klëmmt een an?", "Merci ! Où monte-t-on ?"),
+            ("B", "Um Gleis dräi.", "Au quai trois."),
+        ],
+    ),
+    (
+        "theme-telephone",
+        "Vie quotidienne",
+        "Un appel téléphonique",
+        "Tu appelles quelqu'un et tu laisses un message.",
+        ["telefon", "uruffen", "schwätzen", "message", "zeréckruffen"],
+        [("Hei ass den Tom.", "C'est Tom à l'appareil."),
+         ("Kënnt ech de X schwätzen?", "Puis-je parler à X ?")],
+        [
+            ("A", "Moien, hei ass den Tom.", "Bonjour, c'est Tom."),
+            ("B", "Salut Tom! Wéi geet et?", "Salut Tom ! Comment ça va ?"),
+            ("A", "Gutt, merci. Ech wollt froen, ob mer eis de Mëtteg gesinn.", "Bien, merci. Je voulais demander si on se voit cet après-midi."),
+            ("B", "Jo, dat passt. Wéini a wou?", "Oui, ça va. À quelle heure et où ?"),
+            ("A", "Géint fënnef Auer beim Café um Knuedler.", "À cinq heures au café sur la place Guillaume."),
+            ("B", "Perfekt, bis do!", "Parfait, à tout à l'heure !"),
+        ],
+    ),
 ]
 
 
@@ -207,6 +286,8 @@ def main() -> int:
         themes.append(
             {
                 "id": tid,
+                "grammar": GRAMMAR_POINTS.get(tid),
+                "cefr": THEME_CEFR.get(tid, "A1"),
                 "category": category,
                 "title": title,
                 "context": context,

@@ -15,6 +15,25 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 
+UNIT_CEFR = {
+    "u1-salutations": "A1",
+    "u2-prononciation": "A1",
+    "u3-sinn-hunn": "A1",
+    "u4-present": "A1",
+    "u5-questions": "A1",
+    "u6-articles": "A1",
+    "u7-nombres": "A1",
+    "u8-modaux": "A2",
+    "u9-travail": "A2",
+    "u10-particules": "A2",
+    "u11-futur": "A2",
+    "u12-themes-quotidien": "A1",
+    "u13-themes-travail": "A2",
+    "u14-pronoms": "A1",
+    "u15-perfekt": "A2",
+    "u16-negation": "A1"
+}
+
 UNITS = [
     {
         "id": "u1-salutations",
@@ -45,10 +64,19 @@ UNITS = [
         "title": "sinn et hunn",
         "subtitle": "Les deux verbes les plus fréquents",
         "points": [
-            "sinn : ech sinn, du bass, hien/si/hatt ass, mir sinn, dir sidd, si sinn.",
-            "hunn : ech hunn, du hues, hien/si/hatt huet, mir hunn, dir hutt, si hunn.",
             "Phrases modèles : Ech sinn midd. Mir hunn Zäit. Hatt huet en Hond.",
         ],
+        "table": {
+            "headers": ["", "sinn (être)", "hunn (avoir)"],
+            "rows": [
+                ["ech", "sinn", "hunn"],
+                ["du", "bass", "hues"],
+                ["hien/si/hatt", "ass", "huet"],
+                ["mir", "sinn", "hunn"],
+                ["dir", "sidd", "hutt"],
+                ["si", "sinn", "hunn"],
+            ],
+        },
     },
     {
         "id": "u4-present",
@@ -56,10 +84,20 @@ UNITS = [
         "title": "Le présent des verbes réguliers",
         "subtitle": "Une régularité remarquable",
         "points": [
-            "Radical = infinitif moins -en ; ech, mir, si = infinitif (kucken).",
-            "du kucks, hien/si/hatt kuckt, dir kuckt.",
+            "Radical = infinitif moins -en ; ech, mir, si = infinitif.",
             "Quelques verbes changent de voyelle à du/hien : du känns (kommen), du gees (goen).",
         ],
+        "table": {
+            "headers": ["", "kucken (regarder)"],
+            "rows": [
+                ["ech", "kucken"],
+                ["du", "kucks"],
+                ["hien/si/hatt", "kuckt"],
+                ["mir", "kucken"],
+                ["dir", "kuckt"],
+                ["si", "kucken"],
+            ],
+        },
     },
     {
         "id": "u5-questions",
@@ -100,10 +138,20 @@ UNITS = [
         "title": "Les verbes modaux",
         "subtitle": "kënnen, mussen, wëllen, däerfen, sollen, wäerten",
         "points": [
-            "Deux formes par modal : singulier (ech kann, du kanns) et pluriel = infinitif (mir kënnen).",
             "Infinitif du verbe principal rejeté en fin : Ech kann Lëtzebuergesch schwätzen.",
             "Demande polie : Kënnt dir mir hëllefen? ; Ech hätt gär e Kaffi (plus poli que wëllen).",
         ],
+        "table": {
+            "headers": ["", "kënnen", "mussen", "wëllen"],
+            "rows": [
+                ["ech", "kann", "muss", "wëll"],
+                ["du", "kanns", "muss", "wëlls"],
+                ["hien/si/hatt", "kann", "muss", "wëllt"],
+                ["mir", "kënnen", "mussen", "wëllen"],
+                ["dir", "kënnt", "musst", "wëllt"],
+                ["si", "kënnen", "mussen", "wëllen"],
+            ],
+        },
     },
     {
         "id": "u9-travail",
@@ -151,6 +199,49 @@ UNITS = [
         "title": "Scènes au travail",
         "subtitle": "Bureau, réunion, rendez-vous, congé",
         "theme_category": "Travail",
+    },
+    {
+        "id": "u14-pronoms",
+        "kind": "lesson",
+        "title": "Pronoms personnels",
+        "subtitle": "ech, du, hien, si, hatt, mir, dir, si",
+        "points": [
+            "hatt = neutre (d'Meedchen, grammaticalement neutre), sans équivalent français direct.",
+            "Le vouvoiement se fait avec dir, comme le pluriel (à la manière de l'allemand).",
+        ],
+        "table": {
+            "headers": ["", "pronom sujet"],
+            "rows": [
+                ["ech", "je"],
+                ["du", "tu"],
+                ["hien", "il"],
+                ["si", "elle / ils"],
+                ["hatt", "il/elle (neutre)"],
+                ["mir", "nous"],
+                ["dir", "vous"],
+            ],
+        },
+    },
+    {
+        "id": "u15-perfekt",
+        "kind": "lesson",
+        "title": "Le passé composé (Perfekt)",
+        "subtitle": "Le temps du passé parlé",
+        "points": [
+            "Auxiliaire sinn ou hunn au présent + participe passé en fin de phrase.",
+            "Ech si mam Bus komm (venir). Ech hunn e Buch kaaft (kafen).",
+            "Attention :hun + participe, sinn + participe selon le verbe (mouvement/état -> sinn).",
+        ],
+    },
+    {
+        "id": "u16-negation",
+        "kind": "lesson",
+        "title": "La négation",
+        "subtitle": "net, keen, keng",
+        "points": [
+            "net = ne … pas, placé après le verbe : Ech verstinn net.",
+            "Pour nier un nom : keen (masc.), keng (fém.), keen (neutre) : Ech hunn keng Zäit.",
+        ],
     },
 ]
 

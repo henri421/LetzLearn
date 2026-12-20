@@ -8,7 +8,9 @@ export const unitSchema = z.object({
   title: z.string().min(1),
   subtitle: z.string(),
   points: z.array(z.string()).optional(),
+  table: z.object({ headers: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
   theme_category: z.string().optional(),
+  cefr: z.string().min(1),
 });
 
 export const parcoursSchema = z.object({

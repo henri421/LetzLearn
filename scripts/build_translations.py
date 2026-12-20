@@ -86,6 +86,73 @@ SEED = {
 }
 
 
+
+# Phrases modèles des fiches semaines 1-2 (content-src/fiches/*.pdf)
+SEED.update({
+    "Ech sinn midd": "Je suis fatigué.",
+    "Du bass frëndlech": "Tu es aimable.",
+    "Mir hunn Zäit": "Nous avons le temps.",
+    "Hatt huet en Hond": "Il/elle a un chien.",
+    "Ech wunnen": "J'habite (je vis)",
+    "du wunns": "tu habites",
+    "hie wunnt": "il habite",
+    "ech schaffe": "je travaille",
+    "du schaffs": "tu travailles",
+    "hie schafft": "il travaille",
+    "ech spillen": "je joue",
+    "du känns": "tu viens",
+    "hie kännt": "il vient",
+    "du gees": "tu vas",
+    "hie geet": "il va",
+    "Ech schaffen haut": "Je travaille aujourd'hui.",
+    "Haut schaffen ech": "Aujourd'hui, je travaille.",
+    "Schaffs du haut?": "Tu travailles aujourd'hui ?",
+    "Wat maachs du?": "Que fais-tu ?",
+    "Wien ass dat?": "Qui est-ce ?",
+    "Wou wunns du?": "Où habites-tu ?",
+    "Wéini kënns du?": "Quand viens-tu ?",
+    "Firwat net?": "Pourquoi pas ?",
+    "Ech verstinn net": "Je ne comprends pas.",
+    "de Mann": "l'homme",
+    "d'Fra": "la femme",
+    "d'Kand": "l'enfant",
+    "den Auto": "la voiture (le n tombe : de Bus)",
+    "de Bus": "le bus",
+    "Et ass dräi Auer": "Il est trois heures.",
+    "Ech kann Lëtzebuergesch schwätzen": "Je peux parler luxembourgeois.",
+    "Kanns du mir hëllefen?": "Peux-tu m'aider ?",
+    "Ech muss elo goen": "Je dois partir maintenant.",
+    "Mir mussen de Projet fäerdeg maachen": "Nous devons terminer le projet.",
+    "Kënnt dir dat widderhuelen?": "Pouvez-vous répéter cela ?",
+    "Ech wëll e Kaffi": "Je veux un café.",
+    "Wëlls du eppes drénken?": "Veux-tu boire quelque chose ?",
+    "Däerf ech eran?": "Puis-je entrer ?",
+    "Du solls méi lues schwätzen": "Tu devrais parler plus lentement.",
+    "Ech kann muer de Rapport schreiwen": "Je peux écrire le rapport demain.",
+    "Muer kann ech de Rapport schreiwen": "Demain, je peux écrire le rapport.",
+    "Kanns du de Rapport schreiwen?": "Peux-tu écrire le rapport ?",
+    "Ech kann haut net kommen": "Je ne peux pas venir aujourd'hui.",
+    "Ech hunn keng Zäit": "Je n'ai pas le temps.",
+    "Ech schaffen op engem Projet": "Je travaille sur un projet.",
+    "Ech hunn eng Fro": "J'ai une question.",
+    "Mir hunn haut eng Reunioun": "Nous avons une réunion aujourd'hui.",
+    "Ech verstinn dat net ganz": "Je ne comprends pas tout à fait.",
+    "Kënnt dir dat widderhuelen, wann ech gelift?": "Pouvez-vous répéter, s'il vous plaît ?",
+    "Wéini ass den Termin?": "Quand est le rendez-vous ?",
+    "Ech schécken dir d'Dokument": "Je t'envoie le document.",
+    "Ech muss mam Chef schwätzen": "Je dois parler au chef.",
+    "Kee Problem": "Pas de problème.",
+    "Ech fänken um aacht Auer un": "Je commence à huit heures.",
+    "Ech stinn fréi op": "Je me lève tôt.",
+    "Ech halen elo op": "J'arrête maintenant.",
+    "Ech kommen muer zeréck": "Je reviens demain.",
+    "Ech muss fréi opstoen": "Je dois me lever tôt.",
+    "Ech schaffen muer": "Je travaille demain.",
+    "Ech ginn elo schaffen": "Je vais travailler maintenant.",
+    "Ech wäert muer do sinn": "Je serai là demain.",
+    "Kënnt dir mir dat erklären?": "Pouvez-vous m'expliquer cela ?",
+})
+
 def norm(s: str) -> str:
     import re
 
@@ -102,14 +169,37 @@ def main() -> int:
     for lex in pack["lexemes"]:
         for ex in lex.get("examples", []):
             key = norm(ex["text"])
-            if key in seed:
+            hit = seed.get(key)
+            if not hit:
+                # repli : une phrase seed contenue dans l'exemple -> sa traduction
+                for sk, sv in seed.items():
+                    if len(sk) > 8 and sk in key:
+                        hit = sv
+                        break
+            if hit:
                 doc["examples_fr"].setdefault(lex["id"], {})[ex["text"].strip()] = {
-                    "fr": seed[key],
+                    "fr": hit,
                     "status": "draft",
                 }
                 count += 1
     out.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{count} traductions (draft) écrites dans {out}")
+    # File de relecture : exemples du palier 1 sans traduction, à traduire puis à valider.
+    queue = REPO / "content-src/examples_palier1_a_traduire.txt"
+    lines = ["# Exemples du palier 1 à traduire (FR) — compléter la colonne après « => »",
+             "# Format : phrase luxembourgeoise => traduction française", ""]
+    seen_q = set()
+    for lex in pack["lexemes"]:
+        if lex["tier"] != 1:
+            continue
+        for ex in lex.get("examples", []):
+            t = ex["text"].strip()
+            if t in seen_q or t in doc["examples_fr"].get(lex["id"], {}):
+                continue
+            seen_q.add(t)
+            lines.append(f"{t} =>")
+    queue.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"file de relecture palier 1 : {len(seen_q)} exemples dans {queue}")
     return 0
 
 
