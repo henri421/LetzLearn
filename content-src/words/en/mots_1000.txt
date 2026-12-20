@@ -1,0 +1,503 @@
+# English vocabulary — tier 4 (words 501-1000, cumulative 1000)
+# Same format as mots_base.txt.
+
+whisper
+wonder
+shiver
+sneeze
+cough
+yawn
+blink
+stare
+glance
+nod
+shrug
+wave
+clap
+whistle
+hum
+murmur
+scream
+mutter
+argue
+debate
+discuss
+suggest
+recommend
+advise
+warn
+promise
+apologize
+complain
+protest
+refuse
+accept
+deny
+admit
+confess
+reveal
+search
+check
+test
+examine
+inspect
+observe
+notice
+recognize
+realize
+imagine
+invent
+design
+draw | VRB
+paint
+sketch
+fix
+repair
+mend
+improve
+develop
+increase
+decrease
+reduce
+tiny
+huge
+vast
+giant
+miniature
+broad
+shallow
+deep
+slim
+skinny
+plump
+chubby
+bald
+curly
+straight | ADJ
+wavy
+smooth
+rough
+sticky
+slippery
+sharp
+blunt
+dull
+shiny
+dirty
+spotless
+tidy
+messy
+neat
+cozy
+comfy
+luxurious
+cheap | ADJ
+costly
+priceless
+valuable
+useless
+useful
+helpful
+harmless
+harmful
+dangerous
+risky
+brave
+cowardly
+shy
+bold | ADJ
+polite
+rude
+cruel | ADJ
+generous
+selfish
+modest
+proud
+bedroom
+bathroom
+living room
+wall | SUBST
+ceiling
+stairs | SUBST
+basement
+attic
+garage
+fence
+chimney
+fireplace
+cupboard
+wardrobe
+drawer
+shelf
+cushion
+blanket
+pillow
+towel
+soap | SUBST
+shampoo
+toothbrush
+toothpaste
+comb
+razor
+scissors
+needle
+thread
+hammer
+screwdriver
+wrench
+nail
+saw
+drill
+ladder
+bucket
+broom
+vacuum
+iron
+breakfast | SUBST
+lunch | SUBST
+dinner | SUBST
+supper
+snack
+appetizer
+dessert
+recipe
+ingredient
+flour
+sugar | SUBST
+pepper
+mustard
+ketchup
+mayonnaise
+sandwich
+burger
+hamburger
+hot dog
+pizza
+pasta
+spaghetti
+noodles
+soup | SUBST
+stew
+roast
+grill
+fries
+omelette
+pancake
+waffle
+cereal
+yogurt
+cream
+honey
+jam
+marmalade
+toast
+biscuit
+cookie
+candy
+chocolate | SUBST
+lollipop
+chewing gum
+lemon
+lime
+melon
+grape
+peach
+pear
+plum
+cherry
+apricot
+airport
+station | SUBST
+harbor
+port | SUBST
+dock
+pier
+coast
+shore
+cliff
+canyon
+valley | SUBST
+desert
+jungle
+forest
+meadow
+village | SUBST
+town | SUBST
+suburb
+capital
+border
+customs
+passport
+visa
+luggage
+baggage
+suitcase
+backpack
+ticket
+fare
+timetable
+schedule
+destination
+journey | SUBST
+trip | SUBST
+tour
+voyage | SUBST
+expedition
+cruise
+flight
+landing
+takeoff
+runway
+pilot
+captain
+crew
+passenger
+tourist
+traveler
+guide
+compass
+souvenir
+office | SUBST
+factory
+workshop
+warehouse
+business | SUBST
+boss
+manager
+employee
+colleague
+client
+customer
+contract
+salary
+wage
+bonus
+interview
+meeting
+deadline
+project
+task
+report
+presentation
+budget
+invoice
+receipt
+account
+loan
+debt
+tax
+insurance
+pension
+retirement
+unemployment
+strike
+union
+party | SUBST
+election
+vote
+candidate
+minister
+president
+parliament
+government
+lawyer
+judge
+court
+trial
+witness
+prison
+jail
+body | SUBST
+head | SUBST
+face | SUBST
+ear
+tongue
+tooth | SUBST
+chin
+cheek
+forehead
+eyebrow
+eyelash
+shoulder
+elbow
+wrist
+finger
+thumb
+chest
+back | SUBST
+stomach
+hip
+waist
+ankle
+toe
+skin
+bone
+muscle
+blood
+brain
+nerve
+lung
+liver
+kidney
+health | SUBST
+sickness
+disease
+fever
+pain
+ache
+wound
+bruise
+scar
+ago
+tonight | ADV
+afterwards
+beforehand
+lately
+recently
+currently
+suddenly
+immediately
+gradually
+slowly | ADV
+quickly | ADV
+carefully
+carelessly
+easily
+hardly | ADV
+scarcely
+barely
+merely
+simply
+especially
+particularly
+actually
+really | ADV
+indeed
+perhaps
+probably | ADV
+certainly
+definitely
+absolutely
+relatively
+fairly | ADV
+nearly
+approximately
+roughly
+anywhere
+everywhere
+somewhere
+nowhere
+upstairs
+downstairs
+indoors
+outdoors
+abroad
+upward
+downward
+forward
+backward | ADV
+meanwhile
+otherwise
+instead
+besides | PREP
+dozen
+score
+half | NB
+quarter | NB
+percent
+degree
+temperature
+century
+decade
+millennium
+moment | SUBST
+minute | SUBST
+second
+midnight
+noon
+dawn
+dusk
+sunrise
+sunset
+season
+spring | SUBST
+summer | SUBST
+autumn
+winter | SUBST
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+weekend | SUBST
+vacation | SUBST
+birthday
+wedding
+funeral
+anniversary
+celebration
+gift | SUBST
+surprise
+secret | SUBST
+mystery
+riddle
+joke
+story | SUBST
+novel
+poem
+song | SUBST
+message
+email
+phone | SUBST
+accompany
+achieve
+admire
+annoy
+bother
+disturb
+interrupt
+prevent
+protect
+rescue
+punish
+reward
+blame
+praise
+criticize
+compare
+contrast
+combine
+separate
+divide
+multiply
+subtract
+calculate
+measure
+weigh
+own
+possess
+owe
+depend
+rely
+forgive
+hurry
+rush
+linger
+delay
+postpone
+cancel
+confirm
