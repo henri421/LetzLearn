@@ -167,7 +167,6 @@ def build_lexeme(word: str, pos: str | None, rank: int) -> dict | None:
         } else "PART",
         "senses": senses,
         "ipa": entry.ipa,
-        "cefr": entry.cefr or cefr_from_rank(rank),
         "forms": ([{"form": inflected_form, "features": {"lemma": entry.lemma, "kind": "inflected"}}] if inflected_form else []),
         "freq": {"rank": rank, "zipf": None, "corpus": "wordfrequency-info-lb"},
         "tier": tier_of(rank),

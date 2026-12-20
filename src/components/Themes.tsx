@@ -3,7 +3,6 @@ import { themePackSchema, type Theme, type DialogueNode } from '../schema/theme'
 import { loadPack, audioUrl } from '../engine/packLoader';
 import type { Pack } from '../schema/pack';
 import { db } from '../db/database';
-import { themeLevel } from '../engine/levels';
 import AudioButton from './AudioButton';
 
 interface Props {
@@ -114,7 +113,7 @@ export default function Themes({ lang, onExit, initialThemeId }: Props) {
                       <button key={t.id} className="theme-card" onClick={() => setSelected(t)}>
                         <span className="theme-icon">{t.title.charAt(0)}</span>
                         <span className="theme-body">
-                          <strong>{t.title}<span className="level-badge">Niveau {pack ? themeLevel(pack, t.word_ids) : '—'}</span></strong>
+                          <strong>{t.title}<span className="level-badge">{t.cefr}</span></strong>
                           <span className="theme-context">{t.context}</span>
                           <span className="theme-progress">
                             {done > 0 ? `Rejoué ${done}/${total} étapes` : `${total} étapes de dialogue`}
@@ -171,7 +170,7 @@ function ThemeDetail({
   return (
     <section className="panel">
       <div className="dashboard-head">
-        <h2>{theme.title}<span className="level-badge">Niveau {themeLevel(pack, theme.word_ids)}</span></h2>
+        <h2>{theme.title}<span className="level-badge">{theme.cefr}</span></h2>
         <button className="link" onClick={onBack}>
           Tous les thèmes
         </button>

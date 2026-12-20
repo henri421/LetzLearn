@@ -26,6 +26,7 @@ export const themeSchema = z.object({
   title: z.string().min(1),
   context: z.string(),
   grammar: z.string().nullable().optional(),
+  cefr: z.string().min(1),
   word_ids: z.array(z.string()),
   key_phrases: z.array(keyPhraseSchema),
   dialogue: z.object({ nodes: z.array(dialogueNodeSchema) }),

@@ -6,6 +6,7 @@
   {
    "id": "theme-cafe",
    "grammar": "Présentation : heeschen, sinn, kommen aus.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Une première rencontre au café",
    "context": "Tu croises une connaissance d'une connaissance. Registre informel, tutoiement.",
@@ -92,6 +93,7 @@
   {
    "id": "theme-boulangerie",
    "grammar": "Demande polie : ech hätt gär …, wann ech gelift.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "À la boulangerie",
    "context": "Tu commandes. On emploie la tournure polie « ech hätt gär ».",
@@ -184,6 +186,7 @@
   {
    "id": "theme-chemin",
    "grammar": "Questions de lieu : wou ass …?, inversion sujet-verbe.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Demander son chemin",
    "context": "Tu cherches la gare dans une ville que tu ne connais pas.",
@@ -266,6 +269,7 @@
   {
    "id": "theme-medecin",
    "grammar": "Règle de l'Eifel (hu → hu) ; modal mussen.",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Chez le médecin",
    "context": "Tu ne te sens pas bien. Vocabulaire du corps et de la santé.",
@@ -346,6 +350,7 @@
   {
    "id": "theme-bureau-matin",
    "grammar": "Infinitif rejeté en fin avec un modal (muss … schreiwen).",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Arriver au bureau le matin",
    "context": "Échange bref avec un collègue en début de journée.",
@@ -414,6 +419,7 @@
   {
    "id": "theme-reunion",
    "grammar": "Verbe à particule séparable (fänken un) ; formules de secours.",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Pendant une réunion",
    "context": "Tu ne saisis pas tout et tu interviens poliment.",
@@ -489,6 +495,7 @@
   {
    "id": "theme-rendezvous",
    "grammar": "ech hätt gär + Termin ; geet dat? / dat passt.",
+   "cefr": "A2",
    "category": "Travail",
    "title": "Fixer un rendez-vous",
    "context": "Tu conviens d'un horaire, au téléphone ou en personne.",
@@ -571,6 +578,7 @@
   {
    "id": "theme-conge",
    "grammar": "muss elo goen ; formules de salutation (bis muer).",
+   "cefr": "A1",
    "category": "Travail",
    "title": "Prendre congé en fin de journée",
    "context": "Tu quittes le bureau.",
@@ -639,6 +647,7 @@
   {
    "id": "theme-marche",
    "grammar": "Politeness et prix : wéi vill kascht dat?",
+   "cefr": "A1",
    "category": "Vie quotidienne",
    "title": "Au marché",
    "context": "Tu fais tes courses au marché.",
@@ -713,6 +722,7 @@
   {
    "id": "theme-transport",
    "grammar": "Futur proche avec goen/kommen + heure.",
+   "cefr": "A2",
    "category": "Vie quotidienne",
    "title": "Bus et train",
    "context": "Tu prends le bus ou le train.",
@@ -789,6 +799,7 @@
   {
    "id": "theme-telephone",
    "grammar": "Se présenter au téléphone ; fixer un rendez-vous.",
+   "cefr": "A2",
    "category": "Vie quotidienne",
    "title": "Un appel téléphonique",
    "context": "Tu appelles quelqu'un et tu laisses un message.",

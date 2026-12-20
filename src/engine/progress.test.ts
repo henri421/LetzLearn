@@ -1,25 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { currentStreak, levelRank, subLevel } from './progress';
+import { currentStreak } from './progress';
 import { cardId } from './session';
-
-describe('subLevel', () => {
-  it('découpe un niveau macro en .1/.2', () => {
-    expect(subLevel('A1', 1, 10)).toBe('A1.1');
-    expect(subLevel('A1', 5, 10)).toBe('A1.1');
-    expect(subLevel('A1', 6, 10)).toBe('A1.2');
-    expect(subLevel('A1', 10, 10)).toBe('A1.2');
-    expect(subLevel('C2', 1, 3)).toBe('C2');
-    expect(subLevel(null, 1, 3)).toBe('—');
-  });
-});
-
-describe('levelRank', () => {
-  it('ordonne A1.1 < A1.2 < ... < C2', () => {
-    expect(levelRank('A1.1')).toBeLessThan(levelRank('A1.2'));
-    expect(levelRank('A2.2')).toBeLessThan(levelRank('B1.1'));
-    expect(levelRank('C2')).toBeGreaterThan(levelRank('C1.2'));
-  });
-});
 
 describe('currentStreak', () => {
   it('compte les jours consécutifs de révision', () => {

@@ -131,7 +131,7 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
             >
               <span className="unit-state">{uDone ? '✓' : locked ? '🔒' : `${i + 1}`}</span>
               <span className="unit-body">
-                <strong>{u.title}</strong>
+                <strong>{u.title}<span className="level-badge">{u.cefr}</span></strong>
                 <span className="theme-context">{u.subtitle}</span>
               </span>
             </button>

@@ -15,6 +15,25 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 
+UNIT_CEFR = {
+    "u1-salutations": "A1",
+    "u2-prononciation": "A1",
+    "u3-sinn-hunn": "A1",
+    "u4-present": "A1",
+    "u5-questions": "A1",
+    "u6-articles": "A1",
+    "u7-nombres": "A1",
+    "u8-modaux": "A2",
+    "u9-travail": "A2",
+    "u10-particules": "A2",
+    "u11-futur": "A2",
+    "u12-themes-quotidien": "A1",
+    "u13-themes-travail": "A2",
+    "u14-pronoms": "A1",
+    "u15-perfekt": "A2",
+    "u16-negation": "A1"
+}
+
 UNITS = [
     {
         "id": "u1-salutations",

@@ -18,6 +18,20 @@ REPO = Path(__file__).resolve().parent.parent
 
 # (id, titre, contexte, [lemmes liés], [phrases clés lb/fr],
 #  [étapes du dialogue : (locuteur, lb, fr, choix?) ])
+THEME_CEFR = {
+    "theme-cafe": "A1",
+    "theme-boulangerie": "A1",
+    "theme-chemin": "A1",
+    "theme-medecin": "A1",
+    "theme-marche": "A1",
+    "theme-transport": "A2",
+    "theme-telephone": "A2",
+    "theme-bureau-matin": "A2",
+    "theme-reunion": "A2",
+    "theme-rendezvous": "A2",
+    "theme-conge": "A1"
+}
+
 GRAMMAR_POINTS = {
     "theme-cafe": "Présentation : heeschen, sinn, kommen aus.",
     "theme-boulangerie": "Demande polie : ech hätt gär …, wann ech gelift.",
@@ -273,6 +287,7 @@ def main() -> int:
             {
                 "id": tid,
                 "grammar": GRAMMAR_POINTS.get(tid),
+                "cefr": THEME_CEFR.get(tid, "A1"),
                 "category": category,
                 "title": title,
                 "context": context,
