@@ -1,8 +1,4 @@
-# Basiswortschatz Deutsch — Stufe 1 (100 Wörter)
-# Ein Wort (oder eine Form) pro Zeile. Zeilen mit # werden ignoriert.
-# Homographen: « | POS » anhängen (SUBST, VRB, ADJ, ADV, PRON, KONJ, PREP, NB, INTERJ, PART, ART).
-
-# Gruß und Höflichkeit
+# palier 1
 hallo
 schüss
 danke
@@ -11,8 +7,6 @@ ja
 nein
 sorry
 entschuldigung
-
-# Artikel und Pronomen
 der
 die
 das
@@ -25,16 +19,12 @@ sie
 es
 wir
 ihr
-sie | PRON
 mich
 mir
 mein
 dein
 sein
-ihr | PRON
 unser
-
-# Fragewörter und Bindewörter
 und
 aber
 oder
@@ -48,9 +38,6 @@ wer
 wo
 wann
 warum
-
-# Häufige Verben
-sein | VRB
 haben | VRB
 werden | VRB
 machen
@@ -64,8 +51,6 @@ finden
 geben
 brauchen
 arbeiten
-
-# Adjektive und Adverbien
 gut
 neu
 erst
@@ -79,8 +64,6 @@ so
 jetzt
 hier
 dort
-
-# Nomen des Alltags
 Zeit
 Jahr
 Leute
@@ -95,3 +78,5 @@ Haus
 Wasser
 Essen
 Tisch
+ufen
+Stuhl | SUBST

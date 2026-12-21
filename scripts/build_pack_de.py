@@ -127,6 +127,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--words", nargs="+", default=[
         str(REPO / "content-src/words/de/mots_base.txt"),
+        str(REPO / "content-src/words/de/mots_250.txt"),
+        str(REPO / "content-src/words/de/mots_500.txt"),
+        str(REPO / "content-src/words/de/mots_1000.txt"),
     ])
     ap.add_argument("--out", default=str(REPO / "public/packs/de-fr"))
     ap.add_argument("--max-workers", type=int, default=3)

@@ -1,0 +1,251 @@
+# palier 3
+aufstehen
+sich setzen
+sich legen
+aufwachen
+sich anziehen
+sich ausziehen
+sich waschen
+sich duschen
+sich kämmen
+frühstücken
+zu Mittag essen
+zu Abend essen
+kochen
+backen
+braten
+schneiden
+würzen
+servieren
+aufräumen
+putzen
+waschen | VRB
+bügeln
+einkaufen
+geschäft | SUBST
+spazieren
+wandern
+reisen
+fliegen
+Radfahren
+turnen
+spielen | VRB
+lernen
+lehren
+üben
+prüfen
+bestehen
+korrigieren
+vorstellen
+treffen
+besuchen
+einladen
+schenken
+feiern
+gratulieren
+sich freuen
+sich ärgern
+sich wundern
+sich erinnern
+vergessen
+hoffen
+wünschen
+planen
+organisieren
+vorbereiten
+anfangen
+weitermachen
+aufhören
+zurückkommen
+weggehen
+ankommen
+abfahren
+abfliegen
+umsteigen
+reservieren
+buchen
+checken
+glücklich
+traurig
+müde
+krank
+gesund
+hungrig
+durstig
+zufrieden
+nervös
+ruhig
+laut
+leise
+einsam
+verliebt
+verärgert
+überrascht
+interessiert
+gelangweilt
+besorgt
+heute
+gestern
+morgen
+bald
+später
+früher
+immer
+nie
+oft
+manchmal
+gewöhnlich
+plötzlich
+zusammen
+allein
+wieder
+weiter
+nirgendwo
+überall
+irgendwo
+Brot
+Brötchen
+Butter
+Käse
+Ei
+Milch
+Joghurt
+Fleisch
+Wurst
+Fisch
+Hähnchen
+Reis
+Nudeln
+Kartoffel
+Gemüse
+Obst
+Apfel
+Banane
+Orange
+Zitrone
+Traube
+Erdbeere
+Suppe
+Eintopf
+Salat
+Pommes
+Pizza
+Pasta
+Kuchen
+Torte
+Eis
+Schokolade
+Bonbon
+Kaffee
+Tee
+Saft
+Bier
+Wein
+Tasse
+Glas
+Teller
+Messer
+Gabel
+Löffel
+Topf
+Pfanne
+Herd
+Ofen
+Kühlschrank
+Kopf
+Gesicht
+Auge
+Ohr
+Nase
+Mund
+Zahn
+Zunge
+Hals
+Hand
+Finger
+Rücken
+Bauch
+Bein
+Fuß
+Zehe
+Haar
+Haut
+Knochen
+Muskel
+Blut
+Gehirn
+Herz
+Lunge
+Magen
+Gesundheit
+Krankenheit
+Fieber
+Schmerz
+Wunde
+Arzt
+Krankenhaus
+Medizin
+Tablet | SUBST
+Rezept
+Termin | SUBST
+supermarkt
+Sofa | SUBST
+Uhr | SUBST
+Wecker | SUBST
+Schlüssel | SUBST
+Regenschirm | SUBST
+Brille | SUBST
+Hut | SUBST
+Schal | SUBST
+Handschuh | SUBST
+Schuh | SUBST
+Stiefel | SUBST
+Hemd | SUBST
+Hose | SUBST
+Kleid | SUBST
+Rock | SUBST
+Jacke | SUBST
+Mantel | SUBST
+Mütze | SUBST
+Socke
+grün
+blau
+rot
+gelb
+schwarz
+weiß
+braun
+grau
+rosa
+lila
+bunt
+doch | ADV
+vielleicht | ADV
+wahrscheinlich | ADV
+bestimmt | ADV
+leider | ADV
+zum Glück
+natürlich | ADV
+abholen
+anrufen
+aufpassen
+ausruhen
+baden
+bauen
+beeilen
+begegnen
+begrüßen
+behalten
+bekommen
+benutzen
+berichten
+beschreiben
+besitzen
+betrachten
+bewegen
+bewerben
+bitten
+bleiben
+drucken
+duschen
+einpacken

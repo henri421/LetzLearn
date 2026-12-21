@@ -1,0 +1,170 @@
+# palier 2
+trinken
+schlafen
+sprechen
+lesen
+schreiben
+hören
+laufen
+fahren
+schwimmen
+tanzen
+singen
+lachen
+weinen
+kaufen
+verkaufen
+bezahlen
+kosten
+öffnen
+schließen
+beginnen
+enden
+verstehen
+erklären
+fragen
+antworten
+helfen
+suchen
+gewinnen
+verlieren
+halten
+tragen
+setzen
+stellen
+legen
+liegen | VRB
+sitzen
+stehen
+fallen | VRB
+springen | VRB
+ziehen
+schieben
+werfen
+fangen
+lassen
+alt
+jung
+schlecht
+schnell
+langsam
+warm
+kalt
+heiß
+kühl
+hell
+dunkel
+sauber
+schmutzig
+reich
+arm
+stark
+schwach
+voll
+leer
+weich
+hart
+leicht
+schwer
+einfach
+schwierig
+wichtig
+richtig
+falsch
+schön
+hässlich
+Familie
+Mutter
+Vater
+Bruder
+Schwester
+Sohn
+Tochter
+Eltern
+Freund
+Freundin
+Nachbar
+Name
+Adresse
+Telefon
+E-Mail
+Brief
+Stadt
+Land
+Dorf
+Straße
+Wohnung
+Zimmer
+Küche
+Bad
+Bett
+Tür
+Fenster
+Arbeit
+Büro
+Schule
+Universität
+Lehrer
+Schüler
+Student
+Buch
+Heft
+Stift
+Computer
+Tasche
+Geld
+Euro
+Preis
+Rechnung
+Bank
+Konto
+Markt
+Laden
+Kunde
+Chef
+Kollege
+Auto | SUBST
+Bus | SUBST
+Zug | SUBST
+Flugzeug | SUBST
+Schiff | SUBST
+Fahrrad | SUBST
+Hund | SUBST
+Katze | SUBST
+Vogel | SUBST
+Pferd | SUBST
+Kuh | SUBST
+Schwein | SUBST
+Tomate | SUBST
+Zwiebel | SUBST
+Karotte | SUBST
+Huhn | SUBST
+Berg | SUBST
+Fluss | SUBST
+See | SUBST
+Meer | SUBST
+Sonne | SUBST
+Mond | SUBST
+Stern | SUBST
+Wolke | SUBST
+Regen | SUBST
+Schnee | SUBST
+Wind | SUBST
+Feuer | SUBST
+Licht | SUBST
+Schatten | SUBST
+Musik | SUBST
+Lied | SUBST
+Film | SUBST
+Spiel | SUBST
+Sport | SUBST
+Fußball | SUBST
+Tennis | SUBST
+Klavier | SUBST
+Gitarre | SUBST
+Apotheke | SUBST
+Feuerwehr | SUBST
+Post | SUBST
+Restaurant | SUBST
+Café | SUBST
+Hotel | SUBST

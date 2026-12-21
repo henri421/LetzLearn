@@ -1,0 +1,501 @@
+# palier 4
+flüstern
+wundern
+zittern
+niesen
+husten
+gähnen
+blinzeln
+starren
+blicken
+nicken
+zucken
+zeigen
+winken
+klatschen
+pfeifen
+summen
+schreien
+murmeln
+streiten
+debattieren
+diskutieren
+vorschlagen
+empfehlen
+raten
+warnen
+versprechen
+sich entschuldigen
+sich beschweren
+protestieren
+zustimmen
+ablehnen
+zugeben
+verneinen
+behaupten
+eingestehen
+enthüllen
+verstecken
+testen
+untersuchen
+inspizieren
+beobachten
+bemerken
+erkennen
+realisieren
+sich vorstellen
+erfinden
+entwerfen
+zeichnen
+malen
+skizzieren
+reparieren
+ausbessern
+verbessern
+entwickeln
+erhöhen
+verringern
+reduzieren
+zählen
+rechnen
+messen
+wiegen
+winzig
+riesig
+weit
+eng
+flach
+tief
+dick
+dünn
+schlank
+glatt
+rau
+klebrig
+scharf
+stumpf
+matt
+glänzend
+ordentlich
+unordentlich
+heimelig
+gemütlich
+luxuriös
+billig
+teuer
+wertvoll
+wertlos
+nützlich
+hilfreich
+harmlos
+schädlich
+gefährlich
+sicher
+riskant
+mutig
+feige
+schüchtern
+frech
+höflich
+unhöflich
+freundlich
+unfreundlich
+nett
+grausam
+fair
+freigebig
+geizig
+bescheiden
+stolz
+Wohnzimmer
+Schlafzimmer
+Badezimmer
+Dach
+Wand
+Decke
+Treppe
+Keller
+Dachboden
+Garage
+Garten
+Zaun
+Schornstein
+Kamin
+Schrank
+Kleiderschrank
+Schublade
+Regal
+Spiegel
+Kissen
+Kopfkissen
+Handtuch
+Seife
+Shampoo
+Zahnbürste
+Zahnpasta
+Kamm
+Rasierer
+Schere
+Nadel
+Faden
+Hammer
+Schraubenzieher
+Schraubenschlüssel
+Nagel
+Säge
+Bohrer
+Leiter
+Eimer
+Besen
+Staubsauger
+Bügeleisen
+Steckdose
+Schalter
+Lampe | SUBST
+Glühbirne
+Vorhang
+Teppich
+Flughafen
+Bahnhof
+Hafen
+Anleger
+Kai
+Strand
+Insel
+Küste
+Ufer
+Klippe
+Schlucht
+Tal
+Wüste
+Dschungel
+Wald
+Wiese
+Feld
+Bauernhof
+Vorort
+Hauptstadt
+Grenze
+Zoll
+Reisepass
+Visum
+Gepäck
+Koffer
+Rucksack
+Ticket | SUBST
+Fahrpreis
+Fahrplan
+Zeitplan
+Ziel
+Reise | SUBST
+Fahrt | SUBST
+Tour
+Rundreise
+Fähre
+Flug
+Landung
+Start | SUBST
+Landebahn
+Pilot
+Kapitän
+Besatzung
+Passagier
+Tourist
+Reiseleiter
+Landkarte
+Kompass
+Souvenir
+Regierung
+Parlament
+Minister
+Präsident
+Wahl
+Stimme
+Kandidat
+Gesetz
+Anwalt
+Richter
+Gericht
+Prozess
+Zeuge
+Polizei
+Gefängnis
+Vertrag
+Gehalt
+Lohn
+Prämie
+Vorstellungsgespräch
+Besprechung
+Frist
+Projekt
+Aufgabe
+Bericht
+Vortrag
+Budget
+Quittung
+Kredit
+Darlehen
+Schulden
+Steuer
+Versicherung
+Rente
+Arbeitslosigkeit
+Streik
+Gewerkschaft
+Partei | SUBST
+einsteigen
+einziehen
+empfangen
+entscheiden
+entschuldigen | VRB
+erlauben
+erreichen
+erwarten
+erzählen
+festival
+festhalten
+fliehen
+fließen
+fotografieren
+frieren
+funktionieren
+gießen
+glauben
+grillen
+hageln
+handeln
+h überwinden
+heiraten
+herstellen
+informieren
+interessieren
+kämmen
+kaputtmachen
+kennen
+klopfen
+kontrollieren
+kühlen
+küssen
+leihen
+leiten
+lieben
+liefern
+lösen
+meinen
+merken
+mieten
+mitbringen
+mitkommen
+mitnehmen
+nachdenken
+nähen
+packen
+parken
+passen
+passieren
+pflegen
+produzieren
+rauchen
+reden
+regnen
+reinigen
+reiten
+rennen
+retten
+riechen
+rufen
+sammeln
+schaffen | VRB
+schicken
+schlagen
+schmecken
+senden
+sollen
+sparen
+speichern
+stattfinden
+stehlen
+steigen
+sterben
+stinken
+stoßen
+streiken
+studieren
+teilen
+töten
+träumen
+trennen
+treten
+trocknen
+tun
+übernachten
+überraschen
+überweisen
+umziehen
+unterbrechen
+unterschreiben
+unterstützen
+verbieten
+verbinden
+verbringen
+verdienen
+verlassen
+versuchen
+verteilen
+vertrauen
+verwenden
+verzeihen
+vorbeikommen
+vorlesen
+wachsen
+warten
+wechseln
+wecken
+wohnen
+wollen
+zahlen
+zubereiten
+zurückgeben
+zustand
+zusammenfassen
+Anzug | SUBST
+Arbeitszimmer | SUBST
+Badewanne | SUBST
+Balkon | SUBST
+Bibliothek | SUBST
+Bild | SUBST
+Blume | SUBST
+Brücke | SUBST
+Brunnen | SUBST
+Burg | SUBST
+Diskothek | SUBST
+Ecke | SUBST
+Fabrik | SUBST
+Fernseher | SUBST
+Flohmarkt | SUBST
+Friedhof | SUBST
+Friseur | SUBST
+Gebäude | SUBST
+Geburtstag | SUBST
+Gedicht | SUBST
+Gefahr | SUBST
+Gegend | SUBST
+Gelegenheit | SUBST
+Gemälde | SUBST
+Geschichte | SUBST
+Gespräch | SUBST
+Gewicht | SUBST
+Glocke | SUBST
+Glück | SUBST
+Gruß | SUBST
+Halle | SUBST
+Himmel | SUBST
+Hobby | SUBST
+Hof | SUBST
+Höhle | SUBST
+Holz | SUBST
+Hütte | SUBST
+Idee | SUBST
+Jahrhundert | SUBST
+Journal | SUBST
+Kamera | SUBST
+Karte | SUBST
+Kasse | SUBST
+Kino | SUBST
+Kirche | SUBST
+Klima | SUBST
+Knie | SUBST
+Kolonie | SUBST
+Komfort | SUBST
+Konzert | SUBST
+Kraft | SUBST
+Krankheit | SUBST
+Kreis | SUBST
+Kreuzung | SUBST
+Krieg | SUBST
+Kultur | SUBST
+Kunst | SUBST
+Lager | SUBST
+Landschaft | SUBST
+Lärm | SUBST
+Liebe | SUBST
+Luft | SUBST
+Lust | SUBST
+Macht | SUBST
+Mahlzeit | SUBST
+Maschine | SUBST
+Meinung | SUBST
+Messe | SUBST
+Miete | SUBST
+Militär | SUBST
+Ministerium | SUBST
+Mitglied | SUBST
+Mittel | SUBST
+Moment | SUBST
+Monat | SUBST
+Motiv | SUBST
+Museum | SUBST
+Musical | SUBST
+Nachricht | SUBST
+Nacht | SUBST
+Nähe | SUBST
+Natur | SUBST
+Nebel | SUBST
+Netz | SUBST
+Niveau | SUBST
+Norden | SUBST
+Note | SUBST
+Nummer | SUBST
+Oberfläche | SUBST
+Ozean | SUBST
+Paar | SUBST
+Papier | SUBST
+Park | SUBST
+Pass | SUBST
+Pause | SUBST
+Person | SUBST
+Philosophie | SUBST
+PKW | SUBST
+Platz | SUBST
+Politik | SUBST
+Presse | SUBST
+Prinzip | SUBST
+Problem | SUBST
+Produkt | SUBST
+Programm | SUBST
+Protest | SUBST
+Prüfung | SUBST
+Punkt | SUBST
+Qualität | SUBST
+Quelle | SUBST
+Radio | SUBST
+Rathaus | SUBST
+Raucher | SUBST
+Raum | SUBST
+Recht | SUBST
+Rede | SUBST
+Religion | SUBST
+Rest | SUBST
+Resultat | SUBST
+Revolution | SUBST
+Richtung | SUBST
+Rolle | SUBST
+Ruine | SUBST
+Sache | SUBST
+Saison | SUBST
+Sammlung | SUBST
+Satz | SUBST
+Schloss | SUBST
+Schritt | SUBST
+Schuld | SUBST
+Sekunde | SUBST
+Seite | SUBST
+Sieg | SUBST
+Sorge | SUBST
+Sprache | SUBST
+Stadium | SUBST
+Staat | SUBST
+Stahl | SUBST
+Standpunkt | SUBST
+Station | SUBST
+Stau | SUBST
