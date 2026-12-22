@@ -1,0 +1,1285 @@
+{
+ "schema_version": 1,
+ "lang": "en",
+ "source_lang": "fr",
+ "themes": [
+  {
+   "id": "theme-cafe",
+   "grammar": "Greetings: Hi / Hello. How are you? I'm ... Nice to meet you.",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "Meeting at a café",
+   "context": "You meet an acquaintance. Informal register.",
+   "word_ids": [
+    "en:wikt:hello",
+    "en:wikt:good",
+    "en:wikt:know",
+    "en:wikt:come",
+    "en:wikt:happy"
+   ],
+   "key_phrases": [
+    {
+     "lb": "How are you?",
+     "fr": "Comment ça va ?"
+    },
+    {
+     "lb": "I come from ...",
+     "fr": "Je viens de ..."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-cafe-n0",
+      "speaker": "A",
+      "text_lb": "Hi! How are you?",
+      "text_fr": "Salut ! Comment ça va ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n1",
+      "speaker": "B",
+      "text_lb": "Fine, thanks. And you?",
+      "text_fr": "Bien, merci. Et toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n2",
+      "speaker": "A",
+      "text_lb": "I'm good too. What's your name?",
+      "text_fr": "Moi aussi. Comment tu t'appelles ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n3",
+      "speaker": "B",
+      "text_lb": "I'm Tom. And you?",
+      "text_fr": "Je m'appelle Tom. Et toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-cafe-n4",
+      "speaker": "A",
+      "text_lb": "I'm Anne. Nice to meet you.",
+      "text_fr": "Moi c'est Anne. Enchantée.",
+      "choices": [
+       {
+        "text_lb": "I come from Belgium.",
+        "text_fr": "Je viens de Belgique."
+       },
+       {
+        "text_lb": "I come from France.",
+        "text_fr": "Je viens de France."
+       }
+      ]
+     },
+     {
+      "id": "theme-cafe-n5",
+      "speaker": "B",
+      "text_lb": "Where are you from?",
+      "text_fr": "D'où viens-tu ?",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-bakery",
+   "grammar": "Polite request: I'd like ... please. How much is it?",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "At the bakery",
+   "context": "You order. Polite form: I'd like ... please.",
+   "word_ids": [
+    "en:wikt:hello",
+    "en:wikt:bread",
+    "en:wikt:coffee",
+    "en:wikt:have",
+    "en:wikt:cost",
+    "en:wikt:thank"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I'd like some bread, please.",
+     "fr": "Je voudrais du pain, s'il vous plaît."
+    },
+    {
+     "lb": "How much is it?",
+     "fr": "Combien ça coûte ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-bakery-n0",
+      "speaker": "A",
+      "text_lb": "Hi, what would you like?",
+      "text_fr": "Bonjour, que désirez-vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bakery-n1",
+      "speaker": "B",
+      "text_lb": "I'd like some bread, please.",
+      "text_fr": "Je voudrais du pain, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "I'd like a coffee, please.",
+        "text_fr": "Je voudrais un café, s'il vous plaît."
+       },
+       {
+        "text_lb": "I'd like a soup, please.",
+        "text_fr": "Je voudrais une soupe, s'il vous plaît."
+       }
+      ]
+     },
+     {
+      "id": "theme-bakery-n2",
+      "speaker": "A",
+      "text_lb": "Anything else?",
+      "text_fr": "Autre chose ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bakery-n3",
+      "speaker": "B",
+      "text_lb": "Yes, two coffees. How much is that?",
+      "text_fr": "Oui, deux cafés. Combien ça fait ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bakery-n4",
+      "speaker": "A",
+      "text_lb": "That's five euros.",
+      "text_fr": "Cela fait cinq euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-bakery-n5",
+      "speaker": "B",
+      "text_lb": "Here you are. Thank you very much.",
+      "text_fr": "Voici. Merci beaucoup.",
+      "choices": null
+     },
+     {
+      "id": "theme-bakery-n6",
+      "speaker": "A",
+      "text_lb": "You're welcome. Have a nice day!",
+      "text_fr": "De rien. Bonne journée !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-directions",
+   "grammar": "Where is ...? Go straight ahead, then turn left.",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "Asking for directions",
+   "context": "You are looking for the station in an unfamiliar city.",
+   "word_ids": [
+    "en:wikt:sorry",
+    "en:wikt:help",
+    "en:wikt:where",
+    "en:wikt:minute"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Where is the station, please?",
+     "fr": "Où est la gare, s'il vous plaît ?"
+    },
+    {
+     "lb": "Go straight ahead, then turn left.",
+     "fr": "Tout droit, puis à gauche."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-directions-n0",
+      "speaker": "A",
+      "text_lb": "Excuse me, can you help me?",
+      "text_fr": "Pardon, pouvez-vous m'aider ?",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n1",
+      "speaker": "B",
+      "text_lb": "Yes, of course.",
+      "text_fr": "Oui, bien sûr.",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n2",
+      "speaker": "A",
+      "text_lb": "Where is the station, please?",
+      "text_fr": "Où est la gare, s'il vous plaît ?",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n3",
+      "speaker": "B",
+      "text_lb": "Go straight ahead, then turn left.",
+      "text_fr": "Tout droit, puis à gauche.",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n4",
+      "speaker": "A",
+      "text_lb": "Is it far?",
+      "text_fr": "Est-ce loin ?",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n5",
+      "speaker": "B",
+      "text_lb": "No, it's five minutes on foot.",
+      "text_fr": "Non, cinq minutes à pied.",
+      "choices": null
+     },
+     {
+      "id": "theme-directions-n6",
+      "speaker": "A",
+      "text_lb": "Thank you very much!",
+      "text_fr": "Merci beaucoup !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-doctor",
+   "grammar": "I don't feel well. I have a headache. Since when?",
+   "cefr": "A1",
+   "category": "Health",
+   "title": "At the doctor's",
+   "context": "You don't feel well. Body and health vocabulary.",
+   "word_ids": [
+    "en:wikt:problem",
+    "en:wikt:feel",
+    "en:wikt:since",
+    "en:wikt:drink",
+    "en:wikt:rest"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I don't feel well.",
+     "fr": "Je ne me sens pas bien."
+    },
+    {
+     "lb": "You should drink a lot and rest.",
+     "fr": "Vous devez boire beaucoup et vous reposer."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-doctor-n0",
+      "speaker": "A",
+      "text_lb": "Hello, what's the problem?",
+      "text_fr": "Bonjour, quel est le problème ?",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n1",
+      "speaker": "B",
+      "text_lb": "I don't feel well.",
+      "text_fr": "Je ne me sens pas bien.",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n2",
+      "speaker": "A",
+      "text_lb": "What exactly is wrong?",
+      "text_fr": "Qu'est-ce qui ne va pas exactement ?",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n3",
+      "speaker": "B",
+      "text_lb": "I have a headache and I'm tired.",
+      "text_fr": "J'ai mal à la tête et je suis fatigué.",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n4",
+      "speaker": "A",
+      "text_lb": "Since when?",
+      "text_fr": "Depuis quand ?",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n5",
+      "speaker": "B",
+      "text_lb": "Since yesterday.",
+      "text_fr": "Depuis hier.",
+      "choices": null
+     },
+     {
+      "id": "theme-doctor-n6",
+      "speaker": "A",
+      "text_lb": "You should drink a lot and rest.",
+      "text_fr": "Vous devez boire beaucoup et vous reposer.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-office-morning",
+   "grammar": "I have to write a report. We have a meeting today.",
+   "cefr": "A2",
+   "category": "Work",
+   "title": "Arriving at the office in the morning",
+   "context": "Short exchange with a colleague at the start of the day.",
+   "word_ids": [
+    "en:wikt:hello",
+    "en:wikt:work",
+    "en:wikt:make",
+    "en:wikt:report",
+    "en:wikt:meeting",
+    "en:wikt:need"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I have to write a report.",
+     "fr": "Je dois écrire un rapport."
+    },
+    {
+     "lb": "We have a meeting today.",
+     "fr": "Nous avons une réunion aujourd'hui."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-office-morning-n0",
+      "speaker": "A",
+      "text_lb": "Hi! Everything good?",
+      "text_fr": "Salut ! Tout va bien ?",
+      "choices": null
+     },
+     {
+      "id": "theme-office-morning-n1",
+      "speaker": "B",
+      "text_lb": "Yes, thanks. Lots of work today?",
+      "text_fr": "Oui, merci. Beaucoup de travail aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-office-morning-n2",
+      "speaker": "A",
+      "text_lb": "A bit. I have to write a report.",
+      "text_fr": "Un peu. Je dois écrire un rapport.",
+      "choices": null
+     },
+     {
+      "id": "theme-office-morning-n3",
+      "speaker": "B",
+      "text_lb": "And we have a meeting at ten.",
+      "text_fr": "Et nous avons une réunion à dix heures.",
+      "choices": null
+     },
+     {
+      "id": "theme-office-morning-n4",
+      "speaker": "A",
+      "text_lb": "Right. See you later!",
+      "text_fr": "D'accord. À tout à l'heure !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-meeting",
+   "grammar": "I don't quite understand. Could you repeat that, please?",
+   "cefr": "A2",
+   "category": "Work",
+   "title": "During a meeting",
+   "context": "You didn't catch everything and you intervene politely.",
+   "word_ids": [
+    "en:wikt:understand",
+    "en:wikt:slow",
+    "en:wikt:ask",
+    "en:wikt:explain"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I don't quite understand.",
+     "fr": "Je ne comprends pas tout à fait."
+    },
+    {
+     "lb": "Could you repeat that, please?",
+     "fr": "Pouvez-vous répéter, s'il vous plaît ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-meeting-n0",
+      "speaker": "A",
+      "text_lb": "OK, let's start.",
+      "text_fr": "Bon, on commence.",
+      "choices": null
+     },
+     {
+      "id": "theme-meeting-n1",
+      "speaker": "B",
+      "text_lb": "Sorry, I don't quite understand.",
+      "text_fr": "Pardon, je ne comprends pas tout à fait.",
+      "choices": null
+     },
+     {
+      "id": "theme-meeting-n2",
+      "speaker": "A",
+      "text_lb": "No problem. I'll explain it again.",
+      "text_fr": "Pas de problème. Je l'explique encore une fois.",
+      "choices": [
+       {
+        "text_lb": "Could you speak more slowly, please?",
+        "text_fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?"
+       },
+       {
+        "text_lb": "Could you repeat that, please?",
+        "text_fr": "Pouvez-vous répéter, s'il vous plaît ?"
+       }
+      ]
+     },
+     {
+      "id": "theme-meeting-n3",
+      "speaker": "B",
+      "text_lb": "Of course. Is it clearer now?",
+      "text_fr": "Bien sûr. Est-ce plus clair maintenant ?",
+      "choices": null
+     },
+     {
+      "id": "theme-meeting-n4",
+      "speaker": "A",
+      "text_lb": "Yes, thanks. I have one more question.",
+      "text_fr": "Oui, merci. J'ai encore une question.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-appointment",
+   "grammar": "I'd like an appointment next week. Does that work? / That works.",
+   "cefr": "A2",
+   "category": "Work",
+   "title": "Making an appointment",
+   "context": "You agree on a time, on the phone or in person.",
+   "word_ids": [
+    "en:wikt:want",
+    "en:wikt:week",
+    "en:wikt:when",
+    "en:wikt:send",
+    "en:wikt:thank"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I'd like an appointment next week.",
+     "fr": "Je voudrais un rendez-vous la semaine prochaine."
+    },
+    {
+     "lb": "Does that work?",
+     "fr": "Ça convient ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-appointment-n0",
+      "speaker": "A",
+      "text_lb": "Hi, it's Tom.",
+      "text_fr": "Bonjour, c'est Tom.",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n1",
+      "speaker": "B",
+      "text_lb": "Hi Tom, what can I do for you?",
+      "text_fr": "Bonjour Tom, que puis-je faire pour toi ?",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n2",
+      "speaker": "A",
+      "text_lb": "I'd like an appointment next week.",
+      "text_fr": "Je voudrais un rendez-vous la semaine prochaine.",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n3",
+      "speaker": "B",
+      "text_lb": "Monday at nine, does that work?",
+      "text_fr": "Lundi à neuf heures, ça convient ?",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n4",
+      "speaker": "A",
+      "text_lb": "Yes, that works.",
+      "text_fr": "Oui, ça convient.",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n5",
+      "speaker": "B",
+      "text_lb": "Perfect. I'll send you a confirmation.",
+      "text_fr": "Parfait. Je t'envoie une confirmation.",
+      "choices": null
+     },
+     {
+      "id": "theme-appointment-n6",
+      "speaker": "A",
+      "text_lb": "Thanks. See you Monday!",
+      "text_fr": "Merci. À lundi !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-leaving-work",
+   "grammar": "I have to go now. Have a nice evening! See you tomorrow.",
+   "cefr": "A1",
+   "category": "Work",
+   "title": "Leaving work at the end of the day",
+   "context": "You are leaving the office.",
+   "word_ids": [
+    "en:wikt:go",
+    "en:wikt:now",
+    "en:wikt:need",
+    "en:wikt:nice"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I have to go now.",
+     "fr": "Je dois partir maintenant."
+    },
+    {
+     "lb": "Have a nice evening!",
+     "fr": "Bonne soirée !"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-leaving-work-n0",
+      "speaker": "A",
+      "text_lb": "Well, I have to go now.",
+      "text_fr": "Bon, je dois partir maintenant.",
+      "choices": null
+     },
+     {
+      "id": "theme-leaving-work-n1",
+      "speaker": "B",
+      "text_lb": "Already? It's only five o'clock.",
+      "text_fr": "Déjà ? Il n'est que cinq heures.",
+      "choices": null
+     },
+     {
+      "id": "theme-leaving-work-n2",
+      "speaker": "A",
+      "text_lb": "Yes, I still have something to do.",
+      "text_fr": "Oui, j'ai encore quelque chose à faire.",
+      "choices": null
+     },
+     {
+      "id": "theme-leaving-work-n3",
+      "speaker": "B",
+      "text_lb": "No problem. Have a nice evening!",
+      "text_fr": "Pas de problème. Bonne soirée !",
+      "choices": null
+     },
+     {
+      "id": "theme-leaving-work-n4",
+      "speaker": "A",
+      "text_lb": "Thanks, you too. See you tomorrow!",
+      "text_fr": "Merci, toi aussi. À demain !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-market",
+   "grammar": "How much is it? Do you have any more ...?",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "At the market",
+   "context": "You are shopping at the market.",
+   "word_ids": [
+    "en:wikt:buy",
+    "en:wikt:sell",
+    "en:wikt:fresh",
+    "en:wikt:thank"
+   ],
+   "key_phrases": [
+    {
+     "lb": "How much is it?",
+     "fr": "Combien ça coûte ?"
+    },
+    {
+     "lb": "Do you have any more ...?",
+     "fr": "Avez-vous encore ... ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-market-n0",
+      "speaker": "A",
+      "text_lb": "Hi! What are you buying today?",
+      "text_fr": "Bonjour ! Qu'achetez-vous aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-market-n1",
+      "speaker": "B",
+      "text_lb": "I'd like two pounds of apples, please.",
+      "text_fr": "Je voudrais deux livres de pommes, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-market-n2",
+      "speaker": "A",
+      "text_lb": "Anything else?",
+      "text_fr": "Autre chose ?",
+      "choices": null
+     },
+     {
+      "id": "theme-market-n3",
+      "speaker": "B",
+      "text_lb": "Yes, a packet of soup too. How much is that altogether?",
+      "text_fr": "Oui, aussi un paquet de soupe. Combien ça fait en tout ?",
+      "choices": null
+     },
+     {
+      "id": "theme-market-n4",
+      "speaker": "A",
+      "text_lb": "That's seven euros.",
+      "text_fr": "Ça fait sept euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-market-n5",
+      "speaker": "B",
+      "text_lb": "Thank you very much!",
+      "text_fr": "Merci beaucoup !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-transport",
+   "grammar": "What time does the next train leave? Which platform?",
+   "cefr": "A2",
+   "category": "Daily life",
+   "title": "Bus and train",
+   "context": "You take the bus or the train.",
+   "word_ids": [
+    "en:wikt:bus",
+    "en:wikt:ticket",
+    "en:wikt:station",
+    "en:wikt:arrive",
+    "en:wikt:leave",
+    "en:wikt:go"
+   ],
+   "key_phrases": [
+    {
+     "lb": "What time does the next train leave?",
+     "fr": "À quelle heure part le prochain train ?"
+    },
+    {
+     "lb": "Where is the stop?",
+     "fr": "Où est l'arrêt ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-transport-n0",
+      "speaker": "A",
+      "text_lb": "Hi, one ticket to the city centre, please.",
+      "text_fr": "Bonjour, un billet pour le centre-ville, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n1",
+      "speaker": "B",
+      "text_lb": "Single or return?",
+      "text_fr": "Aller simple ou aller-retour ?",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n2",
+      "speaker": "A",
+      "text_lb": "Return, please.",
+      "text_fr": "Aller-retour, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n3",
+      "speaker": "B",
+      "text_lb": "The bus leaves in ten minutes.",
+      "text_fr": "Le bus part dans dix minutes.",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n4",
+      "speaker": "A",
+      "text_lb": "Thanks! Where does it leave from?",
+      "text_fr": "Merci ! D'où part-il ?",
+      "choices": null
+     },
+     {
+      "id": "theme-transport-n5",
+      "speaker": "B",
+      "text_lb": "Stop number three.",
+      "text_fr": "Arrêt numéro trois.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-phone",
+   "grammar": "Hi, it's Tom. Could I speak to X? I'll call you back tomorrow.",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "A phone call",
+   "context": "You call someone and leave a message.",
+   "word_ids": [
+    "en:wikt:phone",
+    "en:wikt:call",
+    "en:wikt:speak",
+    "en:wikt:call",
+    "en:wikt:message"
+   ],
+   "key_phrases": [
+    {
+     "lb": "Hi, it's Tom.",
+     "fr": "Bonjour, c'est Tom."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-phone-n0",
+      "speaker": "A",
+      "text_lb": "Hi, it's Tom.",
+      "text_fr": "Bonjour, c'est Tom.",
+      "choices": null
+     },
+     {
+      "id": "theme-phone-n1",
+      "speaker": "B",
+      "text_lb": "Hi Tom! How are you?",
+      "text_fr": "Salut Tom ! Comment ça va ?",
+      "choices": null
+     },
+     {
+      "id": "theme-phone-n2",
+      "speaker": "A",
+      "text_lb": "Good. I'm calling to ask if we can meet this afternoon.",
+      "text_fr": "Bien. J'appelle pour demander si on peut se voir cet après-midi.",
+      "choices": null
+     },
+     {
+      "id": "theme-phone-n3",
+      "speaker": "B",
+      "text_lb": "Yes, that works. What time and where?",
+      "text_fr": "Oui, ça va. À quelle heure et où ?",
+      "choices": null
+     },
+     {
+      "id": "theme-phone-n4",
+      "speaker": "A",
+      "text_lb": "At five at the café downtown.",
+      "text_fr": "À cinq heures au café en ville.",
+      "choices": null
+     },
+     {
+      "id": "theme-phone-n5",
+      "speaker": "B",
+      "text_lb": "Perfect, see you then!",
+      "text_fr": "Parfait, à tout à l'heure !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-weather",
+   "grammar": "What's the weather like today? It's sunny / raining.",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "Talking about the weather",
+   "context": "You talk about the weather.",
+   "word_ids": [
+    "en:wikt:make",
+    "en:wikt:rain"
+   ],
+   "key_phrases": [
+    {
+     "lb": "What's the weather like today?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "lb": "It's going to be colder tomorrow.",
+     "fr": "Demain il fera plus froid."
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-weather-n0",
+      "speaker": "A",
+      "text_lb": "What's the weather like today?",
+      "text_fr": "Quel temps fait-il aujourd'hui ?",
+      "choices": null
+     },
+     {
+      "id": "theme-weather-n1",
+      "speaker": "B",
+      "text_lb": "It's sunny.",
+      "text_fr": "Il fait soleil.",
+      "choices": [
+       {
+        "text_lb": "It's raining and cold.",
+        "text_fr": "Il pleut et il fait froid."
+       },
+       {
+        "text_lb": "It's overcast.",
+        "text_fr": "Le ciel est couvert."
+       }
+      ]
+     },
+     {
+      "id": "theme-weather-n2",
+      "speaker": "A",
+      "text_lb": "It's going to be colder tomorrow.",
+      "text_fr": "Demain il fera plus froid.",
+      "choices": null
+     },
+     {
+      "id": "theme-weather-n3",
+      "speaker": "B",
+      "text_lb": "Then I'd rather stay at home!",
+      "text_fr": "Alors je préfère rester à la maison !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-hotel",
+   "grammar": "I'd like a room for two nights. Is breakfast included?",
+   "cefr": "A2",
+   "category": "Travel",
+   "title": "Booking a hotel room",
+   "context": "You book a room and confirm the details.",
+   "word_ids": [
+    "en:wikt:hotel",
+    "en:wikt:night",
+    "en:wikt:room",
+    "en:wikt:breakfast"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I'd like a room for two nights.",
+     "fr": "Je voudrais une chambre pour deux nuits."
+    },
+    {
+     "lb": "Is breakfast included?",
+     "fr": "Le petit-déjeuner est-il inclus ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-hotel-n0",
+      "speaker": "A",
+      "text_lb": "Good evening, welcome. What can I do for you?",
+      "text_fr": "Bonsoir, bienvenue. Que puis-je faire pour vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n1",
+      "speaker": "B",
+      "text_lb": "I'd like a room for two nights.",
+      "text_fr": "Je voudrais une chambre pour deux nuits.",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n2",
+      "speaker": "A",
+      "text_lb": "For how many people?",
+      "text_fr": "Pour combien de personnes ?",
+      "choices": null
+     },
+     {
+      "id": "theme-hotel-n3",
+      "speaker": "B",
+      "text_lb": "For two people, please.",
+      "text_fr": "Pour deux personnes, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "For one person.",
+        "text_fr": "Pour une personne."
+       },
+       {
+        "text_lb": "For three people.",
+        "text_fr": "Pour trois personnes."
+       }
+      ]
+     },
+     {
+      "id": "theme-hotel-n4",
+      "speaker": "A",
+      "text_lb": "All right. Here's your key, please.",
+      "text_fr": "C'est en ordre. Voici votre clé, s'il vous plaît.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-restaurant",
+   "grammar": "I'd like the dish of the day. Could we have the bill?",
+   "cefr": "A1",
+   "category": "Daily life",
+   "title": "At the restaurant",
+   "context": "You order a meal. Polite form: I'd like ...",
+   "word_ids": [
+    "en:wikt:eat",
+    "en:wikt:drink",
+    "en:wikt:pay"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I'd like the dish of the day.",
+     "fr": "Je voudrais le plat du jour."
+    },
+    {
+     "lb": "Could we have the bill?",
+     "fr": "Pouvons-nous avoir l'addition ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-restaurant-n0",
+      "speaker": "A",
+      "text_lb": "Good evening! Have you booked?",
+      "text_fr": "Bonsoir ! Avez-vous réservé ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n1",
+      "speaker": "B",
+      "text_lb": "Yes, under the name Muller.",
+      "text_fr": "Oui, au nom de Muller.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n2",
+      "speaker": "A",
+      "text_lb": "I'd like the dish of the day.",
+      "text_fr": "Je voudrais le plat du jour.",
+      "choices": [
+       {
+        "text_lb": "I'd like a soup.",
+        "text_fr": "Je voudrais une soupe."
+       },
+       {
+        "text_lb": "I'd like a steak.",
+        "text_fr": "Je voudrais un steak."
+       }
+      ]
+     },
+     {
+      "id": "theme-restaurant-n3",
+      "speaker": "A",
+      "text_lb": "What would you like to drink?",
+      "text_fr": "Que voulez-vous boire ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n4",
+      "speaker": "B",
+      "text_lb": "A glass of water, please.",
+      "text_fr": "Un verre d'eau, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n5",
+      "speaker": "B",
+      "text_lb": "Could we have the bill?",
+      "text_fr": "Pouvons-nous avoir l'addition ?",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n6",
+      "speaker": "A",
+      "text_lb": "Of course. That's 38 euros.",
+      "text_fr": "Bien sûr. Cela fait 38 euros.",
+      "choices": null
+     },
+     {
+      "id": "theme-restaurant-n7",
+      "speaker": "B",
+      "text_lb": "Thanks. Have a nice evening!",
+      "text_fr": "Merci. Bonne soirée !",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-station",
+   "grammar": "One ticket to Paris, please. What time / which platform?",
+   "cefr": "A2",
+   "category": "Travel",
+   "title": "At the train station",
+   "context": "You ask for a ticket. Watch the times.",
+   "word_ids": [
+    "en:wikt:station",
+    "en:wikt:bus",
+    "en:wikt:ticket",
+    "en:wikt:time",
+    "en:wikt:arrive",
+    "en:wikt:go"
+   ],
+   "key_phrases": [
+    {
+     "lb": "What time does the next train to Paris leave?",
+     "fr": "À quelle heure part le prochain train pour Paris ?"
+    },
+    {
+     "lb": "Which platform does the train leave from?",
+     "fr": "De quel quai part le train ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-station-n0",
+      "speaker": "A",
+      "text_lb": "Hi, I'd like a ticket to Paris, please.",
+      "text_fr": "Bonjour, je voudrais un billet pour Paris, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-station-n1",
+      "speaker": "B",
+      "text_lb": "For today or for tomorrow?",
+      "text_fr": "Pour aujourd'hui ou pour demain ?",
+      "choices": null
+     },
+     {
+      "id": "theme-station-n2",
+      "speaker": "A",
+      "text_lb": "For tomorrow morning, please.",
+      "text_fr": "Pour demain matin, s'il vous plaît.",
+      "choices": [
+       {
+        "text_lb": "For this evening.",
+        "text_fr": "Pour ce soir."
+       },
+       {
+        "text_lb": "Return, please.",
+        "text_fr": "Aller-retour, s'il vous plaît."
+       }
+      ]
+     },
+     {
+      "id": "theme-station-n3",
+      "speaker": "B",
+      "text_lb": "The train leaves tomorrow at eight. From platform two.",
+      "text_fr": "Le train part demain à huit heures. Quai deux.",
+      "choices": null
+     },
+     {
+      "id": "theme-station-n4",
+      "speaker": "A",
+      "text_lb": "How much is the ticket?",
+      "text_fr": "Combien coûte le billet ?",
+      "choices": null
+     },
+     {
+      "id": "theme-station-n5",
+      "speaker": "B",
+      "text_lb": "Forty-four euros.",
+      "text_fr": "Quarante-quatre euros.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  },
+  {
+   "id": "theme-bank",
+   "grammar": "I'd like to deposit money into my account. How much can I withdraw?",
+   "cefr": "A2",
+   "category": "Daily life",
+   "title": "At the bank",
+   "context": "You open an account or withdraw money. Polite forms.",
+   "word_ids": [
+    "en:wikt:bank",
+    "en:wikt:pay",
+    "en:wikt:account",
+    "en:wikt:money",
+    "en:wikt:come"
+   ],
+   "key_phrases": [
+    {
+     "lb": "I'd like to deposit money into my account.",
+     "fr": "Je voudrais verser de l'argent sur mon compte."
+    },
+    {
+     "lb": "How much can I withdraw here?",
+     "fr": "Combien puis-je retirer ici ?"
+    }
+   ],
+   "dialogue": {
+    "nodes": [
+     {
+      "id": "theme-bank-n0",
+      "speaker": "A",
+      "text_lb": "Good morning, how can I help you?",
+      "text_fr": "Bonjour, que puis-je faire pour vous ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bank-n1",
+      "speaker": "B",
+      "text_lb": "I'd like to deposit money into my account.",
+      "text_fr": "Je voudrais verser de l'argent sur mon compte.",
+      "choices": null
+     },
+     {
+      "id": "theme-bank-n2",
+      "speaker": "A",
+      "text_lb": "Of course. How much?",
+      "text_fr": "Volontiers. Combien ?",
+      "choices": null
+     },
+     {
+      "id": "theme-bank-n3",
+      "speaker": "B",
+      "text_lb": "A hundred euros, please.",
+      "text_fr": "Cent euros, s'il vous plaît.",
+      "choices": null
+     },
+     {
+      "id": "theme-bank-n4",
+      "speaker": "A",
+      "text_lb": "Done. Next, please.",
+      "text_fr": "C'est fait. Suivant, s'il vous plaît.",
+      "choices": null
+     }
+    ]
+   },
+   "provenance": {
+    "source": "projet-manuel (traduction des scènes lb)",
+    "license": "All rights reserved",
+    "url": null
+   },
+   "status": "draft"
+  }
+ ]
+}
