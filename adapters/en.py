@@ -99,6 +99,15 @@ FR_POS_SECTIONS = {
     "PART": {"Particule"},
 }
 
+# Gloses FR de secours pour les mots-outils dont fr.wiktionary n'a pas de section
+# « Anglais » exploitable (homonymes avec le français, p. ex. « an » = nom français).
+GLOSS_OVERRIDES = {
+    "an": ["un, une"],
+    "and": ["et"],
+    "fries": ["frites"],
+    "ago": ["il y a"],
+}
+
 # fr.wiktionary : modèles utilisés dans les titres de sections.
 FR_LANG_NAME = {"en": "Anglais"}
 FR_S_MAP = {
@@ -108,6 +117,7 @@ FR_S_MAP = {
     "adjectif": "Adjectif",
     "adverbe": "Adverbe",
     "pronom": "Pronom",
+    "pronom personnel": "Pronom",
     "conjonction": "Conjonction",
     "préposition": "Préposition",
     "numéral": "Numéral",
@@ -121,12 +131,12 @@ def _expand_fr_headers(wt: str) -> str:
     """Remplace {{langue|en}} et {{S|nom|en}} dans les titres de sections par du texte."""
     def repl(m: re.Match) -> str:
         eq, inner = m.group(1), m.group(2)
-        for part in inner.split("|"):
-            part = part.strip()
-            if part in FR_LANG_NAME:
-                return f"{eq}{FR_LANG_NAME[part]}{eq}"
-            if part.lower() in FR_S_MAP:
-                return f"{eq}{FR_S_MAP[part.lower()]}{eq}"
+        parts = [p.strip() for p in inner.split("|")]
+        key = parts[1].lower() if len(parts) > 1 else ""
+        if parts and parts[0].lower() == "langue" and key in FR_LANG_NAME:
+            return f"{eq}{FR_LANG_NAME[key]}{eq}"
+        if key in FR_S_MAP:
+            return f"{eq}{FR_S_MAP[key]}{eq}"
         return m.group(0)
     return re.sub(r"(?m)^(=+)\s*\{\{([^{}]*)\}\}\s*(\1)\s*$", repl, wt)
 
@@ -306,7 +316,7 @@ def _parse_fr_wikitext(wt: str, pos: str | None) -> list[str]:
             ls = line.strip()
             if ls.startswith("#") and not ls.startswith("##"):
                 text = _clean_wikitext_line(ls.lstrip("#"))
-                if text and len(text) > 1:
+                if text and len(text) > 1 and "{{" not in text:
                     glosses.append(text)
             if len(glosses) >= 2:
                 break
@@ -386,6 +396,13 @@ def fetch_lingua_libre_audio(word: str) -> tuple[str | None, str | None]:
 
 def fetch_entry(word: str, pos: str | None = None) -> EnEntry | None:
     """Retrouve l'entrée anglaise d'un mot : Wiktionary + Tatoeba + Lingua Libre."""
+    entry = _fetch_entry_pos(word, pos)
+    if entry is None and pos is not None:
+        entry = _fetch_entry_pos(word, None)  # repli sans POS (ex. « half | NB »)
+    return entry
+
+
+def _fetch_entry_pos(word: str, pos: str | None) -> EnEntry | None:
     time.sleep(0.3)  # rate-limiting poli entre les appels
     wt = _get_wikitext(word)
     if wt is None:
@@ -405,6 +422,8 @@ def fetch_entry(word: str, pos: str | None = None) -> EnEntry | None:
         wt_fr = _get_wikitext(word, api=FR_WIKTIONARY_API)
         if wt_fr:
             entry.glosses_fr = _parse_fr_wikitext(wt_fr, pos)
+    if entry is not None and not entry.glosses_fr:
+        entry.glosses_fr = GLOSS_OVERRIDES.get(word.lower(), [])
     if entry is None or not entry.glosses_fr:
         return None
     entry.examples = fetch_tatoeba_examples(word)
