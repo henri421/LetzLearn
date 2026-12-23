@@ -6,6 +6,7 @@ import Practice from './components/Practice';
 import Parcours from './components/Parcours';
 import Dashboard from './components/Dashboard';
 import Options from './components/Options';
+import Dictionary from './components/Dictionary';
 import { dismissUpdate, fetchRemoteVersion, isNewerVersionAvailable } from './engine/version';
 
 const AVAILABLE_LANGS = [
@@ -14,9 +15,9 @@ const AVAILABLE_LANGS = [
   { code: 'de', name: 'Deutsch' },
 ] as const;
 
-type View = 'dashboard' | 'session' | 'themes' | 'practice' | 'parcours' | 'options';
+type View = 'dashboard' | 'session' | 'themes' | 'practice' | 'parcours' | 'options' | 'dictionary';
 
-// Maximum 4 onglets en bas, options limitées en haut (sélecteur de langue uniquement).
+// Maximum 4 onglets en bas, outils secondaires accessibles en haut.
 const TABS: { id: View; label: string }[] = [
   { id: 'dashboard', label: 'Accueil' },
   { id: 'session', label: 'Session' },
@@ -27,6 +28,7 @@ const TABS: { id: View; label: string }[] = [
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
+  const [dictionaryReturnView, setDictionaryReturnView] = useState<View>('dashboard');
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [updateAvailable, setUpdateAvailable] = useState(false);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
@@ -86,6 +88,16 @@ export default function App() {
     await db.meta.put({ key: 'activeLang', value: code });
   }
 
+  function toggleDictionary() {
+    setLangMenuOpen(false);
+    if (view === 'dictionary') {
+      setView(dictionaryReturnView);
+      return;
+    }
+    setDictionaryReturnView(view);
+    setView('dictionary');
+  }
+
   return (
     <main className="app" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <header className="app-header">
@@ -97,7 +109,9 @@ export default function App() {
             aria-haspopup="listbox"
             aria-expanded={langMenuOpen}
           >
-            {activeLang ? (AVAILABLE_LANGS.find((l) => l.code === activeLang)?.name ?? activeLang) : 'Langue'}
+            <span className="lang-btn-label">
+              {activeLang ? (AVAILABLE_LANGS.find((l) => l.code === activeLang)?.name ?? activeLang) : 'Langue'}
+            </span>
             <span aria-hidden="true"> ▾</span>
           </button>
           {langMenuOpen && (
@@ -119,6 +133,20 @@ export default function App() {
             </div>
           )}
         </div>
+        {activeLang && (
+          <button
+            className={view === 'dictionary' ? 'gear-btn active' : 'gear-btn'}
+            onClick={toggleDictionary}
+            aria-label="Ouvrir le dictionnaire"
+            aria-pressed={view === 'dictionary'}
+            title="Rechercher un mot ou un verbe"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-4-4" />
+            </svg>
+          </button>
+        )}
         <button
           className="gear-btn"
           onClick={() => setView(view === 'options' ? 'dashboard' : 'options')}
@@ -167,6 +195,9 @@ export default function App() {
       )}
       {activeLang && view === 'practice' && <Practice lang={activeLang} onExit={() => setView('dashboard')} />}
       {activeLang && view === 'options' && <Options lang={activeLang} />}
+      {activeLang && view === 'dictionary' && (
+        <Dictionary lang={activeLang} onExit={() => setView(dictionaryReturnView)} />
+      )}
       {activeLang && view === 'parcours' && (
         <Parcours
           lang={activeLang}
