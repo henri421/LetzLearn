@@ -873,6 +873,7 @@ h2 {
 .update-banner {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.6rem;
   background: var(--accent-soft);
   border: 1px solid var(--accent);
@@ -880,6 +881,10 @@ h2 {
   padding: 0.7rem 1rem;
   margin-top: 1rem;
   font-size: 0.95rem;
+}
+
+.update-banner > span:first-child {
+  flex: 1 1 10rem;
 }
 
 .update-banner button {
@@ -890,6 +895,40 @@ h2 {
   padding: 0.4rem 0.9rem;
   cursor: pointer;
   white-space: nowrap;
+}
+
+.update-banner .update-reload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 7.5rem;
+}
+
+.update-banner button:disabled {
+  cursor: wait;
+  opacity: 0.8;
+}
+
+.update-spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgb(255 255 255 / 45%);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: update-spin 0.7s linear infinite;
+}
+
+@keyframes update-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .update-spinner {
+    animation: none;
+  }
 }
 
 .update-banner .link {

@@ -5,13 +5,17 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { readFileSync } from 'node:fs';
 
 let buildId = 'dev';
+let builtAt = '';
 try {
-  buildId = JSON.parse(readFileSync('public/version.json', 'utf-8')).id;
+  const version = JSON.parse(readFileSync('public/version.json', 'utf-8')) as { id: string; builtAt: string };
+  buildId = version.id;
+  builtAt = version.builtAt;
 } catch {}
 
 export default defineConfig({
   define: {
     'import.meta.env.VITE_BUILD_ID': JSON.stringify(buildId),
+    'import.meta.env.VITE_BUILD_AT': JSON.stringify(builtAt),
   },
   // Déploiement GitHub Pages : https://henri421.github.io/LetzLearn/
   base: '/LetzLearn/',
@@ -44,8 +48,13 @@ export default defineConfig({
       workbox: {
         // Les audios (packs) sont nombreux : cache runtime à la demande, pas en precache.
         globPatterns: ['**/*.{js,css,html,svg,json}'],
+        globIgnores: ['**/version.json'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
+          {
+            urlPattern: /\/version\.json(?:\?.*)?$/,
+            handler: 'NetworkOnly',
+          },
           {
             urlPattern: /\/packs\/.*\.ogg$/,
             handler: 'CacheFirst',
