@@ -241,15 +241,7 @@ function ThemeDetail({
               return (
                 <span key={id} className="word-chip" title={lex.senses[0].gloss_fr}>
                   {lex.lemma}
-                  {url && (
-                    <button
-                      className="mini-audio"
-                      aria-label={`Écouter ${lex.lemma}`}
-                      onClick={() => new Audio(url).play().catch(() => undefined)}
-                    >
-                      ▶
-                    </button>
-                  )}
+                  {url && <AudioButton compact url={url} label={`Écouter ${lex.lemma}`} />}
                 </span>
               );
             })}
