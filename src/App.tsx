@@ -25,12 +25,16 @@ const TABS: { id: View; label: string }[] = [
   { id: 'practice', label: "S'entraîner" },
 ];
 
+const RELOAD_FEEDBACK_MS = 450;
+
 export default function App() {
   const [activeLang, setActiveLang] = useState<string | null>(null);
   const [view, setView] = useState<View>('dashboard');
   const [dictionaryReturnView, setDictionaryReturnView] = useState<View>('dashboard');
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [updateAvailable, setUpdateAvailable] = useState(false);
+  const [reloading, setReloading] = useState(false);
+  const reloadStarted = useRef(false);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   // Swipe horizontal entre les onglets (mobile) : gauche = suivant, droite = précédent.
@@ -56,14 +60,13 @@ export default function App() {
   useEffect(() => {
     let alive = true;
     const check = async () => {
-      if (await isNewerVersionAvailable()) {
-        if (alive) setUpdateAvailable(true);
-      }
+      const available = await isNewerVersionAvailable();
+      if (alive && !reloadStarted.current) setUpdateAvailable(available);
     };
     void check();
-    const t = setInterval(check, 60 * 60 * 1000); // toutes les heures
+    const t = setInterval(() => void check(), 60 * 60 * 1000); // toutes les heures
     const onSwUpdated = () => {
-      if (alive) setUpdateAvailable(true);
+      void check();
     };
     window.addEventListener('sw-updated', onSwUpdated);
     return () => {
@@ -81,6 +84,13 @@ export default function App() {
       if (entry && typeof entry.value === 'string') setActiveLang(entry.value);
     });
   }, []);
+
+  function reloadUpdate() {
+    if (reloadStarted.current) return;
+    reloadStarted.current = true;
+    setReloading(true);
+    window.setTimeout(() => window.location.reload(), RELOAD_FEEDBACK_MS);
+  }
 
   async function selectLang(code: string) {
     setActiveLang(code);
@@ -164,18 +174,30 @@ export default function App() {
 
       {updateAvailable && (
         <div className="update-banner">
-          <span>Nouvelle version disponible.</span>
-          <button onClick={() => location.reload()}>Recharger</button>
+          <span role="status" aria-live="polite">
+            {reloading ? 'Installation de la nouvelle version…' : 'Nouvelle version disponible.'}
+          </span>
           <button
-            className="link"
-            onClick={async () => {
-              const v = await fetchRemoteVersion();
-              if (v) await dismissUpdate(v.id);
-              setUpdateAvailable(false);
-            }}
+            className="update-reload"
+            onClick={reloadUpdate}
+            disabled={reloading}
+            aria-busy={reloading}
           >
-            Plus tard
+            {reloading && <span className="update-spinner" aria-hidden="true" />}
+            {reloading ? 'Chargement…' : 'Recharger'}
           </button>
+          {!reloading && (
+            <button
+              className="link"
+              onClick={async () => {
+                const v = await fetchRemoteVersion();
+                if (v) await dismissUpdate(v.id);
+                setUpdateAvailable(false);
+              }}
+            >
+              Plus tard
+            </button>
+          )}
         </div>
       )}
 

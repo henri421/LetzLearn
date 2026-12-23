@@ -1,13 +1,24 @@
 import { db } from '../db/database';
 
-// Vérification de version : compare l'id de build embarqué avec version.json servi.
-// Si différent -> nouvelle version disponible, l'app propose de recharger.
+// Vérification de version : compare le build embarqué avec version.json servi.
+// Si plus récent -> nouvelle version disponible, l'app propose de recharger.
 
 export const BUILD_ID: string = (import.meta.env.VITE_BUILD_ID as string) ?? 'dev';
+export const BUILD_AT: string = (import.meta.env.VITE_BUILD_AT as string) ?? '';
 
 export interface VersionInfo {
   id: string;
   builtAt: string;
+}
+
+export function isVersionNewer(remote: VersionInfo, current: VersionInfo): boolean {
+  if (remote.id === current.id) return false;
+  const remoteTime = Date.parse(remote.builtAt);
+  const currentTime = Date.parse(current.builtAt);
+  if (Number.isFinite(remoteTime) && Number.isFinite(currentTime) && remoteTime !== currentTime) {
+    return remoteTime > currentTime;
+  }
+  return true;
 }
 
 export async function fetchRemoteVersion(): Promise<VersionInfo | null> {
@@ -25,7 +36,7 @@ export async function fetchRemoteVersion(): Promise<VersionInfo | null> {
 export async function isNewerVersionAvailable(): Promise<boolean> {
   const remote = await fetchRemoteVersion();
   if (!remote) return false;
-  if (remote.id === BUILD_ID) return false;
+  if (!isVersionNewer(remote, { id: BUILD_ID, builtAt: BUILD_AT })) return false;
   const dismissed = await db.meta.get('update:dismissed');
   return dismissed?.value !== remote.id;
 }
