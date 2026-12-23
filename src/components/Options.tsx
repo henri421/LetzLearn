@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
 import { loadPack } from '../engine/packLoader';
 import { db } from '../db/database';
-import { loadSettings, saveSettings, type SessionSettings } from '../engine/settings';
+import { loadSettings, parseSettingValue, saveSettings, type SessionSettings } from '../engine/settings';
 
 interface Props {
   lang: string;
@@ -22,32 +22,60 @@ interface NumberSettingProps {
 
 // Réglage numérique : presets cliquables + valeur personnalisée libre.
 function NumberSetting({ label, presets, min, max, value, onChange }: NumberSettingProps) {
+  const inputId = useId();
+  const [draft, setDraft] = useState(String(value));
   const isPreset = presets.includes(value);
+
+  useEffect(() => setDraft(String(value)), [value]);
+
+  function commitDraft() {
+    const next = parseSettingValue(draft, min, max);
+    if (next === null) {
+      setDraft(String(value));
+      return;
+    }
+    setDraft(String(next));
+    if (next !== value) onChange(next);
+  }
+
   return (
-    <div className="setting-row">
+    <div className="setting-row number-setting">
       <span>{label}</span>
-      <div className="segmented">
-        {presets.map((n) => (
-          <button
-            key={n}
-            className={value === n ? 'active' : ''}
-            onClick={() => onChange(n)}
-          >
-            {n}
-          </button>
-        ))}
-        <input
-          type="number"
-          min={min}
-          max={max}
-          className={isPreset ? 'num-input' : 'num-input custom active'}
-          value={value}
-          aria-label={`${label} — valeur personnalisée`}
-          onChange={(e) => {
-            const v = Number(e.target.value);
-            if (Number.isFinite(v)) onChange(Math.max(min, Math.min(max, Math.round(v))));
-          }}
-        />
+      <div className="number-setting-controls">
+        <div className="segmented" role="group" aria-label={`${label} — préréglages`}>
+          {presets.map((n) => (
+            <button
+              type="button"
+              key={n}
+              className={value === n ? 'active' : ''}
+              onClick={() => {
+                setDraft(String(n));
+                onChange(n);
+              }}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+        <label className="custom-number" htmlFor={inputId}>
+          <span>Valeur libre ({min}–{max})</span>
+          <input
+            id={inputId}
+            type="number"
+            inputMode="numeric"
+            step={1}
+            min={min}
+            max={max}
+            className={isPreset ? 'num-input' : 'num-input custom active'}
+            value={draft}
+            aria-label={`${label} — valeur personnalisée`}
+            onChange={(e) => setDraft(e.target.value)}
+            onBlur={commitDraft}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') e.currentTarget.blur();
+            }}
+          />
+        </label>
       </div>
     </div>
   );
@@ -166,7 +194,7 @@ export default function Options({ lang }: Props) {
 
       <h3 className="section-title">Révision</h3>
       <NumberSetting
-        label="Nouvelles cartes / jour"
+        label="Nouvelles cartes par jour"
         presets={[5, 10, 15, 20]}
         min={1}
         max={200}

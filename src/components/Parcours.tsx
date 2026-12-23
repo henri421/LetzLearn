@@ -41,6 +41,34 @@ const FICHES = [
   { href: 'c2-nuances.html', title: 'Nuances fines de sens', cefr: 'C2', resume: 'schonn / eréischt' },
 ];
 
+const UNIT_FICHES: Record<string, string> = {
+  'u3-sinn-hunn': 'a1-sinn-hunn.html',
+  'u4-present': 'a1-present.html',
+  'u5-questions': 'a1-questions.html',
+  'u6-articles': 'a1-articles-genre.html',
+  'u8-modaux': 'a2-modaux.html',
+  'u14-pronoms': 'a2-pronoms.html',
+  'u15-perfekt': 'a2-parfait.html',
+  'u16-negation': 'a1-negation.html',
+  'u17-conditionnel': 'b1-conditionnel.html',
+  'u18-subjonctif': 'b1-subjonctif.html',
+  'u19-discours-indirect': 'b1-discours-indirect.html',
+  'u20-relatives': 'b1-relatives.html',
+  'u21-reflechis': 'b1-reflechis.html',
+  'u22-comparatif': 'b2-comparatif.html',
+  'u23-plus-que-parfait': 'b2-plus-que-parfait.html',
+  'u24-connecteurs': 'b2-connecteurs.html',
+  'u25-passif': 'b2-passif.html',
+  'u27-registres': 'c1-registres.html',
+  'u28-nominalisations': 'c1-nominalisations.html',
+  'u30-connecteurs-avances': 'c1-connecteurs-avances.html',
+  'u31-passif-avance': 'c1-passif-avance.html',
+  'u33-idiomes': 'c2-idiomes.html',
+  'u34-proverbes': 'c2-proverbes.html',
+  'u35-style-soutenu': 'c2-style-soutenu.html',
+  'u36-nuances': 'c2-nuances.html',
+};
+
 export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const [parcours, setParcours] = useState<Parcours | null>(null);
   const [themes, setThemes] = useState<Theme[] | null>(null);
@@ -88,6 +116,9 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const completedCount = parcours.units.filter((unit) => isUnitDone(unit, done, themes, themeDone)).length;
 
   if (selected) {
+    const fiche = lang === 'lb'
+      ? FICHES.find((f) => f.href === UNIT_FICHES[selected.id])
+      : undefined;
     return (
       <section className="panel">
         <div className="dashboard-head">
@@ -97,6 +128,21 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
           </button>
         </div>
         <p className="info">{selected.subtitle}</p>
+
+        {lang === 'lb' && selected.kind === 'lesson' && (
+          <a
+            className="menu-card parcours-card"
+            href={fiche ? `${BASE}fiches/${fiche.href}` : `${BASE}fiches/index.html`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="parcours-text">
+              <strong>{fiche ? `Fiche : ${fiche.title}` : 'Fiches théoriques et de révision'}</strong>
+              <span className="parcours-subtitle">À lire directement, sans faire les exercices</span>
+            </span>
+            <span className="unit-cta">Lire</span>
+          </a>
+        )}
 
         {selected.kind === 'lesson' &&
           selected.points?.map((p) => <p key={p} className="lesson-point">{p}</p>)}
@@ -159,19 +205,30 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
           );
         })}
       </div>
-      <h3 className="section-title">Fiches de grammaire (téléchargeables)</h3>
-      <div className="theme-list">
-        {FICHES.map((f) => (
-          <a key={f.href} className="unit-card" href={`${BASE}fiches/${f.href}`} download>
-            <span className="unit-state">↓</span>
-            <span className="unit-body">
-              <strong>{f.title}</strong>
-              <span className="theme-context">{f.resume}</span>
-            </span>
-            <span className="level-badge">{f.cefr}</span>
-          </a>
-        ))}
-      </div>
+      {lang === 'lb' && (
+        <>
+          <h3 className="section-title">Fiches théoriques et de révision</h3>
+          <p className="info">Ouvre une fiche pour la lire dans le navigateur ou l’imprimer en PDF.</p>
+          <div className="theme-list">
+            {FICHES.map((f) => (
+              <a
+                key={f.href}
+                className="unit-card"
+                href={`${BASE}fiches/${f.href}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span className="unit-state" aria-hidden="true">→</span>
+                <span className="unit-body">
+                  <strong>{f.title}</strong>
+                  <span className="theme-context">{f.resume}</span>
+                </span>
+                <span className="level-badge">{f.cefr}</span>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
 
       <button className="link" onClick={onBack}>
         Retour

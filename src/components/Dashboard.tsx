@@ -142,6 +142,21 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
         {parcoursSummary?.resumable && <span className="unit-cta">Reprendre</span>}
       </button>
 
+      {lang === 'lb' && (
+        <a
+          className="menu-card parcours-card"
+          href={`${import.meta.env.BASE_URL}fiches/index.html`}
+          target="_blank"
+          rel="noreferrer"
+        >
+          <span className="parcours-text">
+            <strong>Fiches théoriques et de révision</strong>
+            <span className="parcours-subtitle">Grammaire luxembourgeoise A1 à C2 — lire ou imprimer</span>
+          </span>
+          <span className="unit-cta">Ouvrir</span>
+        </a>
+      )}
+
       <h3 className="section-title">Cette semaine</h3>
       <div className="week-recap" role="group" aria-label="Minutes de pratique par jour cette semaine">
         <div className="week-bars">
