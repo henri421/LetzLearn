@@ -795,9 +795,16 @@ h2 {
 
 .audio-controls {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
   align-items: center;
   margin-top: 0.5rem;
+}
+
+.audio-error {
+  flex: 1 1 100%;
+  color: var(--ko);
+  font-size: 0.85rem;
 }
 
 .audio-btn.small {

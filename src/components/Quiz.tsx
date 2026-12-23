@@ -2,7 +2,7 @@ const BASE = import.meta.env.BASE_URL;
 
 import { useEffect, useState } from 'react';
 import type { Pack } from '../schema/pack';
-import { loadPack } from '../engine/packLoader';
+import { audioUrl, loadPack } from '../engine/packLoader';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import AudioButton from './AudioButton';
 import { db } from '../db/database';
@@ -154,7 +154,7 @@ export default function Quiz({ lang, onExit }: Props) {
       <h2 className="gloss">{q.lexeme.lemma}</h2>
       {q.lexeme.audio?.file && (
         <AudioButton
-          url={`${BASE}packs/${pack.lang}-${pack.source_lang}/audio/${q.lexeme.audio.file}`}
+          url={audioUrl(pack, q.lexeme.audio.file) ?? ''}
           label={`Écouter ${q.lexeme.lemma}`}
           autoPlay={picked !== null}
         />

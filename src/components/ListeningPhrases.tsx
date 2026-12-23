@@ -1,8 +1,6 @@
-const BASE = import.meta.env.BASE_URL;
-
 import { useEffect, useState } from 'react';
 import type { Pack } from '../schema/pack';
-import { loadPack } from '../engine/packLoader';
+import { audioUrl as getAudioUrl, loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { db } from '../db/database';
 
@@ -58,7 +56,7 @@ export default function ListeningPhrases({ lang, onExit }: Props) {
         ).filter((f) => f !== fr).slice(0, 3);
         const options = shuffle([fr, ...distractors], Math.random);
         qs.push({
-          audioUrl: `${BASE}packs/${p.lang}-${p.source_lang}/audio/${ex.audio}`,
+          audioUrl: getAudioUrl(p, ex.audio) ?? '',
           text: ex.text,
           fr,
           options,

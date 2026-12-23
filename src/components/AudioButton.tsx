@@ -9,54 +9,82 @@ interface Props {
 // Lecteur audio LOD : lecture, répétition, ralenti (playbackRate).
 export default function AudioButton({ url, label, autoPlay }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playRequest = useRef(0);
   const [slow, setSlow] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  // Lecture automatique au chargement (exercice audio : pas de clic parasite).
   useEffect(() => {
-    if (autoPlay) play();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    const audio = audioRef.current;
+    if (!audio) return;
+    playRequest.current += 1;
+    setPlaying(false);
+    setError(null);
+    audio.load();
+    if (autoPlay) void play();
+    return () => {
+      playRequest.current += 1;
+      audio.pause();
+    };
   }, [url, autoPlay]);
 
-  function ensure(): HTMLAudioElement {
-    if (!audioRef.current) {
-      audioRef.current = new Audio(url);
-      audioRef.current.preload = 'auto';
-      audioRef.current.onended = () => setPlaying(false);
+  useEffect(() => {
+    if (audioRef.current) audioRef.current.playbackRate = slow ? 0.75 : 1;
+  }, [slow]);
+
+  async function play() {
+    const audio = audioRef.current;
+    if (!audio) return;
+    const request = ++playRequest.current;
+    try {
+      audio.playbackRate = slow ? 0.75 : 1;
+      await audio.play();
+      if (request !== playRequest.current) return;
+      setPlaying(true);
+      setError(null);
+    } catch (cause) {
+      if (request !== playRequest.current) return;
+      setPlaying(false);
+      const name = (cause as { name?: string })?.name;
+      setError(name === 'NotAllowedError' ? 'Appuie sur Écouter pour lancer le son.' : 'Audio indisponible.');
     }
-    return audioRef.current;
   }
 
-  function play() {
-    const a = ensure();
-    a.playbackRate = slow ? 0.75 : 1;
-    void a.play().then(() => setPlaying(true)).catch(() => undefined);
-  }
-
-  function toggleSlow() {
-    setSlow((s) => {
-      const next = !s;
-      if (audioRef.current) audioRef.current.playbackRate = next ? 0.75 : 1;
-      return next;
-    });
+  function repeat() {
+    if (audioRef.current) audioRef.current.currentTime = 0;
+    void play();
   }
 
   return (
     <span className="audio-controls">
-      <button className="audio-btn" onClick={play} aria-label={label ?? 'Écouter'}>
+      <audio
+        key={url}
+        ref={audioRef}
+        src={url}
+        preload="auto"
+        onEnded={() => setPlaying(false)}
+        onPause={() => setPlaying(false)}
+        onError={() => {
+          setPlaying(false);
+          setError('Audio indisponible.');
+        }}
+      />
+      <button type="button" className="audio-btn" onClick={() => void play()} aria-label={label ?? 'Écouter'}>
         {playing ? '▶…' : '▶ Écouter'}
       </button>
-      <button className="audio-btn small" onClick={play} aria-label="Répéter">
+      <button type="button" className="audio-btn small" onClick={repeat} aria-label="Répéter">
         🔁
       </button>
       <button
+        type="button"
         className={slow ? 'audio-btn small active' : 'audio-btn small'}
-        onClick={toggleSlow}
+        onClick={() => setSlow((value) => !value)}
         aria-label="Ralenti"
         aria-pressed={slow}
       >
         🐢
       </button>
+      {error && <span className="audio-error" role="alert">{error}</span>}
     </span>
   );
 }

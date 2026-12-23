@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import type { Pack } from '../schema/pack';
-import { loadPack } from '../engine/packLoader';
+import { audioUrl, loadPack } from '../engine/packLoader';
 import { db } from '../db/database';
 import { loadSettings, parseSettingValue, saveSettings, type SessionSettings } from '../engine/settings';
 
@@ -110,9 +110,12 @@ export default function Options({ lang }: Props) {
     try {
       const urls = new Set<string>();
       for (const l of pack.lexemes.filter((l) => l.tier === 1)) {
-        const base = `${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/`;
-        if (l.audio?.file) urls.add(base + l.audio.file);
-        for (const ex of l.examples) if (ex.audio) urls.add(base + ex.audio);
+        const wordAudio = audioUrl(pack, l.audio?.file ?? null);
+        if (wordAudio) urls.add(wordAudio);
+        for (const ex of l.examples) {
+          const exampleAudio = audioUrl(pack, ex.audio);
+          if (exampleAudio) urls.add(exampleAudio);
+        }
       }
       const cache = await caches.open('letzlearn-audio');
       const list = [...urls];

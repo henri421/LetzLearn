@@ -1,8 +1,6 @@
-const BASE = import.meta.env.BASE_URL;
-
 import { useEffect, useState } from 'react';
 import type { Pack, Lexeme } from '../schema/pack';
-import { loadPack } from '../engine/packLoader';
+import { audioUrl, loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { makeQuizQuestion, type QuizQuestion } from '../engine/exercises';
 import { db } from '../db/database';
@@ -46,7 +44,6 @@ export default function Listening({ lang, onExit }: Props) {
     setPicked(i);
     const ok = i === q.answerIndex;
     if (ok) setScore((s) => s + 1);
-    const url = `${BASE}packs/${pack.lang}-${pack.source_lang}/audio/${q.lexeme.audio?.file}`;
     await db.practiceLogs.add({
       at: Date.now(),
       lang,
@@ -55,7 +52,6 @@ export default function Listening({ lang, onExit }: Props) {
       success: ok,
       elapsedMs: 0,
     });
-    void url;
   }
 
   if (!pack || questions.length === 0) return <p>Chargement de l'écoute…</p>;
@@ -81,7 +77,7 @@ export default function Listening({ lang, onExit }: Props) {
       {q.lexeme.audio?.file && (
         <AudioButton
           key={q.lexeme.id}
-          url={`${BASE}packs/${pack.lang}-${pack.source_lang}/audio/${q.lexeme.audio.file}`}
+          url={audioUrl(pack, q.lexeme.audio.file) ?? ''}
           label="Écouter le mot"
           autoPlay
         />

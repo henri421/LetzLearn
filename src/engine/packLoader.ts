@@ -43,5 +43,9 @@ export async function loadPack(lang: string, sourceLang = 'fr'): Promise<Pack> {
 
 export function audioUrl(pack: Pack, file: string | null): string | null {
   if (!file) return null;
-  return `${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${file}`;
+  const encodedFile = file
+    .split('/')
+    .map((part) => encodeURIComponent(part).replace(/%3A/gi, ':'))
+    .join('/');
+  return `${import.meta.env.BASE_URL}packs/${pack.lang}-${pack.source_lang}/audio/${encodedFile}`;
 }

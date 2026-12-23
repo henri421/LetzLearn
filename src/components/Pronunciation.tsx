@@ -1,8 +1,6 @@
-const BASE = import.meta.env.BASE_URL;
-
 import { useEffect, useRef, useState } from 'react';
 import type { Pack, Lexeme } from '../schema/pack';
-import { loadPack } from '../engine/packLoader';
+import { audioUrl, loadPack } from '../engine/packLoader';
 import AudioButton from './AudioButton';
 import { asrAvailable, transcribe } from '../engine/asr';
 import { scorePronunciation, type PronunciationVerdict } from '../engine/pronunciationScore';
@@ -135,7 +133,7 @@ export default function Pronunciation({ lang, onExit }: Props) {
   }
 
   const w = words[index];
-  const audioUrl = `${BASE}packs/${pack.lang}-${pack.source_lang}/audio/${w.audio?.file}`;
+  const modelAudioUrl = audioUrl(pack, w.audio?.file ?? null) ?? '';
 
   return (
     <section className="panel">
@@ -148,7 +146,7 @@ export default function Pronunciation({ lang, onExit }: Props) {
       {w.ipa && <p className="ipa">[{w.ipa}]</p>}
 
       <div className="audio-controls">
-        <AudioButton url={audioUrl} label={`Écouter ${w.lemma}`} autoPlay />
+        <AudioButton url={modelAudioUrl} label={`Écouter ${w.lemma}`} autoPlay />
       </div>
 
       <div className="io-row" style={{ marginTop: '1rem' }}>
