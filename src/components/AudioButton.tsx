@@ -4,10 +4,12 @@ interface Props {
   url: string;
   label?: string;
   autoPlay?: boolean;
+  compact?: boolean;
+  playText?: string;
 }
 
 // Lecteur audio LOD : lecture, répétition, ralenti (playbackRate).
-export default function AudioButton({ url, label, autoPlay }: Props) {
+export default function AudioButton({ url, label, autoPlay, compact, playText }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playRequest = useRef(0);
   const [slow, setSlow] = useState(false);
@@ -51,26 +53,48 @@ export default function AudioButton({ url, label, autoPlay }: Props) {
   }
 
   function repeat() {
-    if (audioRef.current) audioRef.current.currentTime = 0;
+    const audio = audioRef.current;
+    if (audio && audio.readyState > 0) audio.currentTime = 0;
     void play();
+  }
+
+  const audioElement = (
+    <audio
+      key={url}
+      ref={audioRef}
+      src={url}
+      preload="auto"
+      onEnded={() => setPlaying(false)}
+      onPause={() => setPlaying(false)}
+      onError={() => {
+        setPlaying(false);
+        setError('Audio indisponible.');
+      }}
+    />
+  );
+
+  if (compact) {
+    return (
+      <span className="audio-compact">
+        {audioElement}
+        <button
+          type="button"
+          className={playText ? 'audio-btn' : 'mini-audio'}
+          onClick={() => void play()}
+          aria-label={label ?? 'Écouter'}
+        >
+          {playing ? '▶…' : playText ?? '▶'}
+        </button>
+        {error && <span className="audio-error" role="alert">{error}</span>}
+      </span>
+    );
   }
 
   return (
     <span className="audio-controls">
-      <audio
-        key={url}
-        ref={audioRef}
-        src={url}
-        preload="auto"
-        onEnded={() => setPlaying(false)}
-        onPause={() => setPlaying(false)}
-        onError={() => {
-          setPlaying(false);
-          setError('Audio indisponible.');
-        }}
-      />
+      {audioElement}
       <button type="button" className="audio-btn" onClick={() => void play()} aria-label={label ?? 'Écouter'}>
-        {playing ? '▶…' : '▶ Écouter'}
+        {playing ? '▶…' : playText ?? '▶ Écouter'}
       </button>
       <button type="button" className="audio-btn small" onClick={repeat} aria-label="Répéter">
         🔁

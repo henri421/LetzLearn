@@ -801,6 +801,17 @@ h2 {
   margin-top: 0.5rem;
 }
 
+.audio-compact {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.audio-compact .audio-btn {
+  margin-top: 0;
+}
+
 .audio-error {
   flex: 1 1 100%;
   color: var(--ko);

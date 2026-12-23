@@ -155,7 +155,14 @@ export default function Pronunciation({ lang, onExit }: Props) {
         ) : (
           <button onClick={() => void startRecording()}>● Enregistrer ma voix</button>
         )}
-        {recordingUrl && <button onClick={() => new Audio(recordingUrl).play().catch(() => undefined)}>▶ Réécouter</button>}
+        {recordingUrl && (
+          <AudioButton
+            compact
+            url={recordingUrl}
+            label="Réécouter mon enregistrement"
+            playText="▶ Réécouter"
+          />
+        )}
       </div>
       {error && <p className="error">{error}</p>}
       {recording && <p className="info">Enregistrement en mémoire uniquement, jamais stocké.</p>}
