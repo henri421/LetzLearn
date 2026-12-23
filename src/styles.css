@@ -611,6 +611,7 @@ h2 {
   cursor: pointer;
   color: var(--ink);
   box-shadow: var(--shadow);
+  text-decoration: none;
 }
 
 .menu-card span {
@@ -830,9 +831,14 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-top: 1.25rem;
   font-size: 0.95rem;
+}
+
+.setting-row > span:first-child {
+  flex: 1 1 12rem;
 }
 
 .segmented {
@@ -855,6 +861,49 @@ h2 {
   background: var(--accent);
   color: #fff;
   font-weight: 700;
+}
+
+.number-setting {
+  align-items: stretch;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.number-setting > span:first-child {
+  flex: 0 0 auto;
+}
+
+.number-setting-controls {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.number-setting .segmented {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 1 1 14rem;
+  border-radius: 0.65rem;
+}
+
+.number-setting .segmented button {
+  padding: 0.45rem 0.35rem;
+}
+
+.custom-number {
+  display: flex;
+  flex: 0 1 7rem;
+  flex-direction: column;
+  gap: 0.25rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.number-setting-controls .custom-number .num-input {
+  width: 100%;
+  min-height: 2.3rem;
 }
 
 .settings-panel {
