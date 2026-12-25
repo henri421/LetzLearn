@@ -6,6 +6,7 @@ import { db } from '../db/database';
 import { validateParcours } from '../schema/parcours';
 import { themePackSchema } from '../schema/theme';
 import { currentUnit } from '../engine/parcoursProgress';
+import FicheViewer from './FicheViewer';
 
 interface Props {
   lang: string;
@@ -60,9 +61,11 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
   const [message, setMessage] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
   const [visible, setVisible] = useState<string[]>(DEFAULT_WIDGETS);
+  const [ficheOpen, setFicheOpen] = useState(false);
 
   useEffect(() => {
     setParcoursSummary(null);
+    setFicheOpen(false);
     void (async () => {
       const p = await loadPack(lang);
       setPack(p);
@@ -119,6 +122,17 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
     await db.meta.put({ key: `dashboard:widgets:${lang}`, value: next });
   }
 
+  if (ficheOpen) {
+    return (
+      <FicheViewer
+        src={`${import.meta.env.BASE_URL}fiches/index.html`}
+        title="Fiches théoriques et de révision"
+        onBack={() => setFicheOpen(false)}
+        backLabel="Retour à l’accueil"
+      />
+    );
+  }
+
   if (!pack || !stats) return <p>Chargement du tableau de bord…</p>;
 
   return (
@@ -143,18 +157,17 @@ export default function Dashboard({ lang, onStartSession, onOpenParcours }: Prop
       </button>
 
       {lang === 'lb' && (
-        <a
+        <button
+          type="button"
           className="menu-card parcours-card"
-          href={`${import.meta.env.BASE_URL}fiches/index.html`}
-          target="_blank"
-          rel="noreferrer"
+          onClick={() => setFicheOpen(true)}
         >
           <span className="parcours-text">
             <strong>Fiches théoriques et de révision</strong>
             <span className="parcours-subtitle">Grammaire luxembourgeoise A1 à C2 — lire ou imprimer</span>
           </span>
           <span className="unit-cta">Ouvrir</span>
-        </a>
+        </button>
       )}
 
       <h3 className="section-title">Cette semaine</h3>
