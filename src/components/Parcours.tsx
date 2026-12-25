@@ -3,6 +3,7 @@ import { validateParcours, type Parcours, type Unit } from '../schema/parcours';
 import { themePackSchema, type Theme } from '../schema/theme';
 import { db } from '../db/database';
 import { currentUnit, isUnitDone } from '../engine/parcoursProgress';
+import FicheViewer from './FicheViewer';
 
 interface Props {
   lang: string;
@@ -75,9 +76,11 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const [done, setDone] = useState<string[]>([]);
   const [themeDone, setThemeDone] = useState<Record<string, number>>({});
   const [selected, setSelected] = useState<Unit | null>(null);
+  const [ficheOpen, setFicheOpen] = useState<{ src: string; title: string } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
+    setFicheOpen(null);
     void (async () => {
       try {
         const [pRes, tRes] = await Promise.all([
@@ -115,6 +118,17 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const firstUndone = current?.index ?? parcours.units.length;
   const completedCount = parcours.units.filter((unit) => isUnitDone(unit, done, themes, themeDone)).length;
 
+  if (ficheOpen) {
+    return (
+      <FicheViewer
+        src={ficheOpen.src}
+        title={ficheOpen.title}
+        onBack={() => setFicheOpen(null)}
+        backLabel={selected ? 'Retour à la leçon' : 'Retour au parcours'}
+      />
+    );
+  }
+
   if (selected) {
     const fiche = lang === 'lb'
       ? FICHES.find((f) => f.href === UNIT_FICHES[selected.id])
@@ -130,18 +144,20 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
         <p className="info">{selected.subtitle}</p>
 
         {lang === 'lb' && selected.kind === 'lesson' && (
-          <a
+          <button
+            type="button"
             className="menu-card parcours-card"
-            href={fiche ? `${BASE}fiches/${fiche.href}` : `${BASE}fiches/index.html`}
-            target="_blank"
-            rel="noreferrer"
+            onClick={() => setFicheOpen({
+              src: fiche ? `${BASE}fiches/${fiche.href}` : `${BASE}fiches/index.html`,
+              title: fiche ? `Fiche : ${fiche.title}` : 'Fiches théoriques et de révision',
+            })}
           >
             <span className="parcours-text">
               <strong>{fiche ? `Fiche : ${fiche.title}` : 'Fiches théoriques et de révision'}</strong>
               <span className="parcours-subtitle">À lire directement, sans faire les exercices</span>
             </span>
             <span className="unit-cta">Lire</span>
-          </a>
+          </button>
         )}
 
         {selected.kind === 'lesson' &&
@@ -208,15 +224,14 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
       {lang === 'lb' && (
         <>
           <h3 className="section-title">Fiches théoriques et de révision</h3>
-          <p className="info">Ouvre une fiche pour la lire dans le navigateur ou l’imprimer en PDF.</p>
+          <p className="info">Ouvre une fiche pour la lire dans l’application ou l’imprimer en PDF.</p>
           <div className="theme-list">
             {FICHES.map((f) => (
-              <a
+              <button
+                type="button"
                 key={f.href}
                 className="unit-card"
-                href={`${BASE}fiches/${f.href}`}
-                target="_blank"
-                rel="noreferrer"
+                onClick={() => setFicheOpen({ src: `${BASE}fiches/${f.href}`, title: f.title })}
               >
                 <span className="unit-state" aria-hidden="true">→</span>
                 <span className="unit-body">
@@ -224,7 +239,7 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
                   <span className="theme-context">{f.resume}</span>
                 </span>
                 <span className="level-badge">{f.cefr}</span>
-              </a>
+              </button>
             ))}
           </div>
         </>
