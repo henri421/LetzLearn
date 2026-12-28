@@ -8,6 +8,7 @@ import Conjugation from './Conjugation';
 import GrammarQuiz from './GrammarQuiz';
 import Reading from './Reading';
 import Writing from './Writing';
+import { useBackHandler } from '../engine/navigation';
 
 interface Props {
   lang: string;
@@ -18,6 +19,14 @@ type Sub = 'menu' | 'quiz' | 'phrases' | 'listening' | 'listeningPhrases' | 'pro
 
 export default function Practice({ lang, onExit }: Props) {
   const [sub, setSub] = useState<Sub>('menu');
+
+  useBackHandler(() => {
+    if (sub !== 'menu') {
+      setSub('menu');
+      return true;
+    }
+    return false;
+  }, [sub]);
 
   if (sub === 'quiz') return <Quiz lang={lang} onExit={() => setSub('menu')} />;
   if (sub === 'phrases') return <Phrases lang={lang} onExit={() => setSub('menu')} />;

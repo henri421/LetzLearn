@@ -8,6 +8,7 @@ import Dashboard from './components/Dashboard';
 import Options from './components/Options';
 import Dictionary from './components/Dictionary';
 import { dismissUpdate, fetchRemoteVersion, isNewerVersionAvailable } from './engine/version';
+import { setupHistoryBackNavigation, setRootBackCallback, pushHistoryState, useBackHandler } from './engine/navigation';
 
 const AVAILABLE_LANGS = [
   { code: 'lb', name: 'Lëtzebuergesch' },
@@ -34,8 +35,44 @@ export default function App() {
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [updateAvailable, setUpdateAvailable] = useState(false);
   const [reloading, setReloading] = useState(false);
+  const [showExitToast, setShowExitToast] = useState(false);
   const reloadStarted = useRef(false);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const viewRef = useRef(view);
+  viewRef.current = view;
+  const dictionaryReturnViewRef = useRef(dictionaryReturnView);
+  dictionaryReturnViewRef.current = dictionaryReturnView;
+
+  // Navigation : empirer l'historique navigateur pour intercepter le bouton retour Android.
+  useEffect(() => {
+    setRootBackCallback(() => {
+      setShowExitToast(true);
+      window.setTimeout(() => setShowExitToast(false), 2000);
+    });
+    return setupHistoryBackNavigation();
+  }, []);
+
+  // Bouton retour matériel : ferme les overlays puis revient à l'accueil depuis les vues principales.
+  useBackHandler(() => {
+    if (langMenuOpen) {
+      setLangMenuOpen(false);
+      return true;
+    }
+    const v = viewRef.current;
+    if (v === 'dashboard') return false;
+    if (v === 'dictionary') {
+      setView(dictionaryReturnViewRef.current);
+    } else {
+      setView('dashboard');
+    }
+    return true;
+  }, [langMenuOpen]);
+
+  function navigateTo(v: View) {
+    if (v === viewRef.current) return;
+    pushHistoryState();
+    setView(v);
+  }
 
   // Swipe horizontal entre les onglets (mobile) : gauche = suivant, droite = précédent.
   function onTouchStart(e: TouchEvent) {
@@ -54,7 +91,7 @@ export default function App() {
     const dy = t.clientY - start.y;
     if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
     const next = dx < 0 ? Math.min(idx + 1, TABS.length - 1) : Math.max(idx - 1, 0);
-    if (next !== idx) setView(TABS[next].id);
+    if (next !== idx) navigateTo(TABS[next].id);
   }
 
   useEffect(() => {
@@ -94,18 +131,18 @@ export default function App() {
 
   async function selectLang(code: string) {
     setActiveLang(code);
-    setView('dashboard');
+    navigateTo('dashboard');
     await db.meta.put({ key: 'activeLang', value: code });
   }
 
   function toggleDictionary() {
     setLangMenuOpen(false);
     if (view === 'dictionary') {
-      setView(dictionaryReturnView);
+      navigateTo(dictionaryReturnView);
       return;
     }
     setDictionaryReturnView(view);
-    setView('dictionary');
+    navigateTo('dictionary');
   }
 
   return (
@@ -159,7 +196,7 @@ export default function App() {
         )}
         <button
           className="gear-btn"
-          onClick={() => setView(view === 'options' ? 'dashboard' : 'options')}
+          onClick={() => navigateTo(view === 'options' ? 'dashboard' : 'options')}
           aria-label="Paramètres"
           title="Paramètres"
         >
@@ -202,31 +239,31 @@ export default function App() {
       )}
 
       {activeLang && view === 'dashboard' && (
-        <Dashboard lang={activeLang} onStartSession={() => setView('session')} onOpenParcours={() => setView('parcours')} />
+        <Dashboard lang={activeLang} onStartSession={() => navigateTo('session')} onOpenParcours={() => navigateTo('parcours')} />
       )}
-      {activeLang && view === 'session' && <Session lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'session' && <Session lang={activeLang} onExit={() => navigateTo('dashboard')} />}
       {activeLang && view === 'themes' && (
         <Themes
           lang={activeLang}
           initialThemeId={themeFromParcours}
           onExit={() => {
             setThemeFromParcours(null);
-            setView('dashboard');
+            navigateTo('dashboard');
           }}
         />
       )}
-      {activeLang && view === 'practice' && <Practice lang={activeLang} onExit={() => setView('dashboard')} />}
+      {activeLang && view === 'practice' && <Practice lang={activeLang} onExit={() => navigateTo('dashboard')} />}
       {activeLang && view === 'options' && <Options lang={activeLang} />}
       {activeLang && view === 'dictionary' && (
-        <Dictionary lang={activeLang} onExit={() => setView(dictionaryReturnView)} />
+        <Dictionary lang={activeLang} onExit={() => navigateTo(dictionaryReturnView)} />
       )}
       {activeLang && view === 'parcours' && (
         <Parcours
           lang={activeLang}
-          onBack={() => setView('dashboard')}
+          onBack={() => navigateTo('dashboard')}
           onOpenTheme={(id) => {
             setThemeFromParcours(id);
-            setView('themes');
+            navigateTo('themes');
           }}
         />
       )}
@@ -237,12 +274,18 @@ export default function App() {
             <button
               key={t.id}
               className={view === t.id ? 'tab active' : 'tab'}
-              onClick={() => setView(t.id)}
+              onClick={() => navigateTo(t.id)}
             >
               {t.label}
             </button>
           ))}
         </nav>
+      )}
+
+      {showExitToast && (
+        <div className="exit-toast" role="status" aria-live="polite">
+          Appuie à nouveau pour quitter
+        </div>
       )}
     </main>
   );
