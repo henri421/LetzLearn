@@ -1,0 +1,961 @@
+#!/usr/bin/env python3
+"""Génère des traductions FR (draft) et des explications pour TOUS les exemples du paquet lb.
+
+Stratégie :
+1. Dictionnaire de mots-outils LB→FR (articles, pronoms, prépositions, auxiliaires…)
+2. Dictionnaire du paquet (lemmes + formes → glose FR) pour les mots de contenu
+3. Traduction mot-à-mot avec expressions multi-mots reconnues
+4. Explication : mot clé + décomposition mot-à-mot + motifs grammaticaux détectés
+
+Les traductions générées sont marquées « draft » : elles alimentent la file de
+relecture existante (scripts/import_translations.py les passe en « validated »).
+
+Usage : python3 scripts/generate_example_translations.py
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+
+# ---------------------------------------------------------------------------
+# Mots-outils luxembourgeois → français (formes fléchies incluses)
+# En cas d'ambiguïté, le sens le plus fréquent est retenu.
+# ---------------------------------------------------------------------------
+FUNCTION_WORDS: dict[str, str] = {
+    "ech": "je",
+    "du": "tu",
+    "hien": "il",
+    "hie": "il",
+    "si": "elle/ils",
+    "et": "il/elle",
+    "mir": "nous",
+    "mer": "nous",
+    "dir": "vous",
+    "mech": "me",
+    "dech": "te",
+    "sech": "se",
+    "se": "se/les",
+    "eis": "nous/notre",
+    "iech": "vous",
+    "mäi": "mon/ma",
+    "meng": "mon/ma",
+    "mäin": "mon",
+    "män": "mon",
+    "deng": "ton/ta",
+    "dein": "ton",
+    "säi": "son/sa",
+    "seng": "son/sa/leur",
+    "säin": "son",
+    "hiert": "son/sa",
+    "hieren": "leur",
+    "hir": "leur/sa",
+    "eise": "notre",
+    "eiser": "notre",
+    "eisen": "nos",
+    "eises": "notre",
+    "aid": "votre",
+    "ait": "votre",
+    "de": "le/la",
+    "den": "le",
+    "dem": "au/du",
+    "der": "du/de la",
+    "des": "du/des",
+    "déi": "les/ceux",
+    "d'": "l'",
+    "d':": "l'",
+    "dat": "ce/cela",
+    "dës": "ce/cette",
+    "dëse": "ce/cet",
+    "dësem": "ce",
+    "dëses": "de ce",
+    "jener": "ce/celui-là",
+    "jene": "cette/celle-là",
+    "e": "un/une",
+    "en": "un",
+    "eng": "une",
+    "een": "un",
+    "eent": "un",
+    "engem": "à un",
+    "enger": "à une",
+    "enges": "d'une",
+    "net": "ne…pas",
+    "nët": "ne…pas",
+    "né": "ne…pas",
+    "keen": "ne…pas de/aucun",
+    "kee": "ne…pas de/aucun",
+    "keng": "ne…pas de/aucune",
+    "kees": "aucun",
+    "kengen": "aucun",
+    "nëmme": "seulement",
+    "nëmmen": "seulement",
+    "nicks": "rien",
+    "näischt": "rien",
+    "ni": "jamais",
+    "nio": "jamais",
+    "nerens": "nulle part",
+    "op": "sur",
+    "ënner": "sous",
+    "iwwer": "sur/au sujet de",
+    "an": "dans",
+    "aus": "de/hors de",
+    "vun": "de",
+    "vu": "de",
+    "vum": "du",
+    "bei": "chez",
+    "beim": "chez le",
+    "mat": "avec",
+    "mam": "avec le",
+    "ouni": "sans",
+    "fir": "pour",
+    "géint": "contre",
+    "ëm": "autour de",
+    "duerch": "à travers",
+    "no": "après",
+    "nom": "après le",
+    "vir": "avant/devant",
+    "viru": "il y a/avant",
+    "hanner": "derrière",
+    "nieft": "à côté de",
+    "tëscht": "entre",
+    "bis": "jusqu'à",
+    "zënter": "depuis",
+    "wärend": "pendant",
+    "wéinst": "à cause de",
+    "dank": "grâce à",
+    "als": "comme/en tant que",
+    "wéi": "comme",
+    "ewéi": "comme",
+    "zu": "à",
+    "zem": "au",
+    "zir": "à la",
+    "üm": "autour de",
+    "ausser": "sauf/hors",
+    "ausserdeem": "en outre",
+    "entgéint": "à l'encontre de",
+    "cô": "chez (colloquial)",
+    "um": "sur le",
+    "am": "dans le/au",
+    "aufs": "sur le",
+    "zum": "au/chez le",
+    "zur": "à la",
+    "bem": "chez le",
+    "ban": "dans le",
+    "ënnert": "sous le",
+    "tësch": "entre les",
+    "a": "et/à",
+    "oder": "ou",
+    "awer": "mais",
+    "mee": "mais",
+    "well": "parce que",
+    "wann": "si/quand",
+    "dann": "alors/puis",
+    "datt": "que",
+    "ob": "si",
+    "sou": "si/tellement",
+    "esou": "ainsi",
+    "eso": "ainsi",
+    "entweeder": "soit",
+    "souwuel": "aussi bien",
+    "je": "plus (je…dësto)",
+    "dësto": "plus",
+    "trotz": "malgré",
+    "trotzdem": "quand même",
+    "wei": "parce que (colloquial)",
+    "wëll": "parce que/veut",
+    "hunn": "avoir",
+    "hu": "ai/ont",
+    "hues": "as",
+    "huet": "a",
+    "hutt": "avez",
+    "hat": "avait",
+    "has": "avais",
+    "haten": "avaient",
+    "gehat": "eu",
+    "hät": "aurait",
+    "hätt": "aurait",
+    "sinn": "être",
+    "ass": "est",
+    "bass": "es",
+    "sidd": "êtes",
+    "war": "était",
+    "worns": "étais",
+    "woor": "était",
+    "waren": "étaient",
+    "gewiescht": "été",
+    "gewesen": "été",
+    "wier": "serait",
+    "wär": "serait/était",
+    "wieren": "seraient",
+    "bes": "sois",
+    "ginn": "devenir",
+    "gët": "devient/donne",
+    "gëtt": "devient/il y a",
+    "gëss": "deviens",
+    "geet": "va",
+    "goung": "allait",
+    "gouf": "devint",
+    "goufen": "devinrent",
+    "gaang": "allé",
+    "gin": "donne",
+    "géif": "donnerais",
+    "gutt": "bon/bien",
+    "kann": "peut",
+    "kënns": "peux",
+    "kënnt": "peut/pouvez",
+    "kënnen": "pouvoir",
+    "koum": "pouvait/venait",
+    "gekonnt": "pu",
+    "wëlls": "veux",
+    "wëllt": "veut/voulez",
+    "wëllen": "vouloir",
+    "wollt": "voulait",
+    "gewollt": "voulu",
+    "muss": "doit/faut",
+    "mussen": "devoir",
+    "mouss": "devais",
+    "gemuss": "dû",
+    "däerf": "peut (permission)",
+    "däerfs": "peux",
+    "däerfen": "pouvoir",
+    "sollt": "devrait",
+    "soll": "doit",
+    "solls": "dois",
+    "sollen": "devoir",
+    "wäert": "va (futur)",
+    "wäerte": "irais",
+    "mag": "aime/pourrait",
+    "méchs": "aime",
+    "och": "aussi",
+    "scho": "déjà",
+    "schonn": "déjà",
+    "nach": "encore",
+    "elo": "maintenant",
+    "da": "alors",
+    "dunn": "alors/fait",
+    "hei": "ici",
+    "do": "là",
+    "dohier": "de là",
+    "dohin": "vers là",
+    "fort": "parti",
+    "zeréck": "en arrière",
+    "erëm": "de nouveau",
+    "erof": "en bas",
+    "erop": "en haut",
+    "eran": "dedans",
+    "eraus": "dehors",
+    "ewech": "loin",
+    "bäi": "présent",
+    "derbäi": "avec",
+    "immer": "toujours",
+    "heiansdo": "parfois",
+    "dacks": "souvent",
+    "selten": "rarement",
+    "normalerweis": "normalement",
+    "gläich": "tout de suite",
+    "geschwënn": "bientôt",
+    "spéider": "plus tard",
+    "fréi": "tôt",
+    "spéit": "tard",
+    "haut": "aujourd'hui",
+    "muer": "demain",
+    "gëschter": "hier",
+    "virgëschter": "avant-hier",
+    "iwwermuer": "après-demain",
+    "virdrun": "avant",
+    "duerno": "après",
+    "kuerzem": "récemment",
+    "zënterhier": "depuis",
+    "wou": "où",
+    "wat": "que/quoi",
+    "wéini": "quand",
+    "firwat": "pourquoi",
+    "wien": "qui",
+    "wiem": "à qui",
+    "wouhier": "d'où",
+    "wouhin": "où (direction)",
+    "wéivill": "combien",
+    "jo": "oui",
+    "nee": "non",
+    "vläicht": "peut-être",
+    "sicher": "sûrement",
+    "gern": "volontiers",
+    "gär": "volontiers",
+    "merci": "merci",
+    "danke": "merci",
+    "pardon": "pardon",
+    "entschëllegt": "désolé",
+    "bitte": "s'il vous plaît",
+    "vill": "beaucoup",
+    "wéineg": "peu",
+    "méi": "plus",
+    "manner": "moins",
+    "genausou": "autant",
+    "all": "tous/tout",
+    "alles": "tout",
+    "eppes": "quelque chose",
+    "ee": "on/quelqu'un",
+    "e puer": "quelques",
+    "puer": "quelques",
+    "verschidden": "différents",
+    "anner": "autre",
+    "aner": "autre",
+    "selwecht": "même",
+    "selwer": "soi-même",
+    "béid": "les deux",
+    "beid": "les deux",
+    "ganz": "tout/entier",
+    "hallef": "demi",
+    "ze": "à/de (infinitif)",
+    "geno": "assez",
+    "genuch": "assez",
+    "béiser": "meilleur",
+    "bescht": "meilleur",
+    "schlëmm": "mauvais",
+    "nei": "nouveau",
+    "neier": "nouveau/nouvelle",
+    "neies": "nouveau",
+    "neien": "nouveaux",
+    "al": "vieux",
+    "aler": "vieux/vieille",
+    "ales": "vieux",
+    "grouss": "grand",
+    "grousser": "grand/grande",
+    "grousst": "grand",
+    "kleng": "petit",
+    "klenger": "petit/petite",
+    "klenges": "petit",
+    "laang": "long",
+    "laanger": "long/longue",
+    "laangt": "long",
+    "kuerz": "court",
+    "kuerzer": "court/courte",
+    "séier": "rapide",
+    "lues": "lent",
+    "héich": "haut",
+    "héijer": "haut/haute",
+    "déif": "bas/profond",
+    "waarm": "chaud",
+    "waarmer": "chaud/chaude",
+    "kal": "froid",
+    "scheen": "beau",
+    "schéin": "beau",
+    "schéiner": "beau/belle",
+    "hässlech": "laid",
+    "einfach": "simple",
+    "schwéier": "difficile/lourd",
+    "schwéierer": "difficile",
+    "wichteg": "important",
+    "wichteger": "important",
+    "richteg": "correct/vrai",
+    "falsch": "faux",
+    "deier": "cher/coûteux",
+    "bëlleg": "bon marché",
+    "frou": "content",
+    "fro": "content/heureux",
+    "traureg": "triste",
+    "mid": "fatigué",
+    "midd": "fatigué",
+    "krank": "malade",
+    "gesond": "sain",
+    "staark": "fort",
+    "schwaach": "faible",
+    "bewosst": "conscient",
+    "sécher": "sûr",
+    "maachen": "faire",
+    "maacht": "faites",
+    "mécht": "fait",
+    "maach": "fais",
+    "gemaach": "fait",
+    "doen": "faire",
+    "gedoen": "fait",
+    "deet": "fait",
+    "goen": "aller",
+    "kommen": "venir",
+    "komm": "viens/venu",
+    "gekommen": "venu",
+    "stoen": "être debout",
+    "stinn": "sont debout",
+    "steet": "se trouve/est",
+    "gestanen": "debout",
+    "sëtzen": "être assis",
+    "sëtzt": "est assis",
+    "leeën": "être couché/poser",
+    "leit": "est couché",
+    "gesinn": "voir",
+    "gesäit": "voit",
+    "säit": "voit/depuis",
+    "soen": "dire",
+    "sot": "dit",
+    "soot": "dit",
+    "gesot": "dit",
+    "sää": "dit",
+    "so": "dis",
+    "kritt": "reçoit",
+    "krut": "reçut",
+    "kréien": "recevoir",
+    "gewonnen": "gagné",
+    "gewënnt": "gagne",
+    "verléiert": "perd",
+    "verluer": "perdu",
+    "fannen": "trouver",
+    "fënnt": "trouve",
+    "fonnt": "trouvé",
+    "geduecht": "pensé",
+    "denken": "penser",
+    "denkt": "pense",
+    "meent": "pense",
+    "gemengt": "pensé",
+    "wësse": "savoir",
+    "weess": "sait",
+    "wësst": "sait",
+    "gewosst": "su",
+    "wousst": "savait",
+    "kennen": "connaître",
+    "kennt": "connaît",
+    "gekannt": "connu",
+    "verstoen": "comprendre",
+    "verstinn": "comprend",
+    "verstanen": "compris",
+    "schwätzen": "parler",
+    "schwätzt": "parle",
+    "geschwat": "parlé",
+    "reden": "parler",
+    "reet": "parle",
+    "geriet": "parlé",
+    "héieren": "entendre",
+    "héiert": "entend",
+    "gehéiert": "entendu",
+    "lauschteren": "écouter",
+    "lauschert": "écoute",
+    "spillen": "jouer",
+    "spillt": "joue",
+    "gespillt": "joué",
+    "schaffen": "travailler",
+    "schafft": "travaille",
+    "geschafft": "travaillé",
+    "léieren": "apprendre",
+    "léiert": "apprend",
+    "geléiert": "appris",
+    "studéieren": "étudier",
+    "studéiert": "étudie",
+    "liesen": "lire",
+    "lies": "lis",
+    "liescht": "lit",
+    "gelies": "lu",
+    "schreiwen": "écrire",
+    "schreift": "écrit",
+    "geschriwen": "écrit",
+    "iessen": "manger",
+    "ësst": "mange",
+    "giess": "mangé",
+    "drénken": "boire",
+    "drénkt": "boit",
+    "gedronk": "bu",
+    "schlofen": "dormir",
+    "schléift": "dort",
+    "geschlof": "dormi",
+    "opstoen": "se lever",
+    "opgestanen": "levé",
+    "fueren": "conduire",
+    "fiert": "conduit",
+    "gefuer": "conduit",
+    "fuert": "conduit",
+    "bleiwen": "rester",
+    "bleift": "reste",
+    "gebléift": "resté",
+    "werten": "attendre",
+    "waart": "attend",
+    "gewaart": "attendu",
+    "waarde": "attendre",
+    "hëllefen": "aider",
+    "hälleft": "aide",
+    "gehollef": "aidé",
+    "huelen": "prendre",
+    "hëlt": "prend",
+    "geholl": "pris",
+    "huel": "prends",
+    "bréngen": "apporter",
+    "bréngt": "apporte",
+    "bruecht": "apporté",
+    "kafen": "acheter",
+    "keeft": "achète",
+    "kaaft": "acheté",
+    "verkafen": "vendre",
+    "verkeeft": "vend",
+    "verkaaft": "vendu",
+    "bezuelen": "payer",
+    "bezuelt": "paie/payé",
+    "kaschten": "coûter",
+    "kascht": "coûte/coûté",
+    "opmaachen": "ouvrir",
+    "opgemaach": "ouvert",
+    "zoumaachen": "fermer",
+    "zougemaach": "fermé",
+    "ufänken": "commencer",
+    "ugafaangen": "commencé",
+    "opheieren": "finir/arrêter",
+    "opgehalen": "arrêté",
+    "wunnen": "habiter",
+    "wunnt": "habite",
+    "gewunnt": "habité",
+    "wunns": "habites",
+    "liewen": "vivre",
+    "lieft": "vit",
+    "gelieft": "vécu/aimé",
+    "léiwen": "aimer",
+    "léift": "aime",
+    "gleewen": "croire",
+    "gleeft": "croit",
+    "gegleeft": "cru",
+    "fallen": "tomber",
+    "fält": "tombe",
+    "gefall": "tombé",
+    "stoussen": "pousser",
+    "stéisst": "pousse",
+    "halen": "tenir",
+    "hält": "tient",
+    "gehalen": "tenu",
+    "loossen": "laisser",
+    "léisst": "laisse",
+    "gelooss": "laissé",
+    "setzen": "mettre/asseoir",
+    "setzt": "met",
+    "gesat": "mis/assis",
+    "stellen": "poser/mettre",
+    "stellt": "pose",
+    "gestallt": "posé",
+    "benotzen": "utiliser",
+    "benotzt": "utilise",
+    "brauch": "besoin/utilise",
+    "brauchen": "avoir besoin",
+    "braucht": "a besoin",
+    "gebraucht": "utilisé",
+    "fänken": "attraper/commencer",
+    "fänkt": "attrape",
+    "gefangen": "attrapé",
+    "gewannen": "gagner",
+    "verléieren": "perdre",
+    "schécken": "envoyer",
+    "schéckt": "envoie",
+    "geschéckt": "envoyé",
+    "antworten": "répondre",
+    "äntwert": "répond",
+    "geäntwert": "répondu",
+    "frooen": "demander",
+    "freet": "demande",
+    "gefrot": "demandé",
+    "erzielen": "raconter",
+    "erziel": "raconte",
+    "erzielt": "raconté",
+    "erklären": "expliquer",
+    "erkläert": "explique",
+    "widderhuelen": "répéter",
+    "widderhuelt": "répète",
+    "moien": "matin/bonjour",
+    "moies": "le matin",
+    "mëtten": "midi",
+    "mëttes": "à midi",
+    "owend": "soir",
+    "owes": "le soir",
+    "nuecht": "nuit",
+    "nuets": "la nuit",
+    "dag": "jour",
+    "deeg": "jours",
+    "woch": "semaine",
+    "wéich": "semaines",
+    "mount": "mois",
+    "joer": "an/année",
+    "auer": "heure",
+    "minutt": "minute",
+    "minutten": "minutes",
+    "sekonn": "seconde",
+    "zäit": "temps",
+    "stonn": "heure",
+    "stonnen": "heures",
+    "mueres": "demain matin",
+    "moment": "moment",
+    "augement": "instant",
+    "null": "zéro",
+    "zwéin": "deux",
+    "zwee": "deux",
+    "dräi": "trois",
+    "véier": "quatre",
+    "fënnef": "cinq",
+    "sechs": "six",
+    "siwen": "sept",
+    "aacht": "huit",
+    "néng": "neuf",
+    "zéng": "dix",
+    "eeleft": "onze",
+    "zwieleft": "douze",
+    "dräizéng": "treize",
+    "véierzéng": "quatorze",
+    "fofzéng": "quinze",
+    "siechzéng": "seize",
+    "siwwenzéng": "dix-sept",
+    "uechtzéng": "dix-huit",
+    "nonzéng": "dix-neuf",
+    "zwanzeg": "vingt",
+    "drësseg": "trente",
+    "véierzeg": "quarante",
+    "fofzeg": "cinquante",
+    "siechzeg": "soixante",
+    "siwwenzeg": "soixante-dix",
+    "aachtzeg": "quatre-vingts",
+    "nonzeg": "quatre-vingt-dix",
+    "honnert": "cent",
+    "dausend": "mille",
+    "éischte": "premier",
+    "zweet": "deuxième",
+    "drëtten": "troisième",
+    "véiert": "quatrième",
+    "dofir": "pour cela",
+    "doriwwer": "à ce sujet",
+    "domat": "avec cela",
+    "dovun": "de cela",
+    "dran": "là-dedans",
+    "drop": "là-dessus",
+    "dorop": "là-dessus",
+    "doran": "là-dedans",
+    "derno": "après cela",
+    "dernieft": "à côté",
+    "dovunner": "de cela",
+    "douter": "là-bas",
+    "dëst": "ceci",
+    "jent": "cela/là-bas",
+    "solch": "tel",
+    "deeselwecht": "le même",
+    "gitt": "il y a",
+    "gib": "il y a (colloquial)",
+    "genauso": "tout aussi",
+    "sowuel": "aussi bien",
+    "wéi och": "ainsi que",
+    "ewell": "déjà",
+    "souwisou": "de toute façon",
+    "opallefall": "en tout cas",
+    "opallee": "en tout cas",
+}
+
+# Expressions multi-mots (reconnues avant les mots simples, plus long d'abord)
+MULTI_WORD: list[tuple[str, str]] = [
+    ("viru kuerzem", "récemment"),
+    ("viru laanger zäit", "il y a longtemps"),
+    ("wann ech gelift", "s'il vous plaît"),
+    ("wann dir gelift", "s'il vous plaît"),
+    ("et gëtt", "il y a"),
+    ("et ass", "c'est"),
+    ("dat ass", "c'est"),
+    ("och net", "non plus"),
+    ("nach net", "pas encore"),
+    ("e puer", "quelques"),
+    ("wéi vill", "combien"),
+    ("wéi laang", "combien de temps"),
+    ("gär geschitt", "de rien"),
+    ("huet gesot", "a dit"),
+    ("huet gemaach", "a fait"),
+    ("huet gehollef", "a aidé"),
+    ("huet verstanen", "a compris"),
+    ("steet op", "se lève"),
+    ("mécht op", "ouvre"),
+    ("mécht zou", "ferme"),
+    ("fänkt un", "commence"),
+    ("héiert op", "arrête"),
+    ("hält op", "arrête"),
+    ("all dag", "chaque jour"),
+    ("all woch", "chaque semaine"),
+    ("all mount", "chaque mois"),
+    ("all joer", "chaque année"),
+    ("dës woch", "cette semaine"),
+    ("lescht woch", "la semaine dernière"),
+    ("nächst woch", "la semaine prochaine"),
+    ("nach eemol", "encore une fois"),
+    ("nach eng kéier", "encore une fois"),
+    ("eng kéier", "une fois"),
+    ("eemol", "une fois"),
+    ("mat mir", "avec moi"),
+    ("mat dir", "avec toi"),
+    ("fir mech", "pour moi"),
+    ("fir dech", "pour toi"),
+    ("op alle fall", "en tout cas"),
+    ("bis spéider", "à plus tard"),
+    ("bis muer", "à demain"),
+    ("bis herno", "à tout à l'heure"),
+    ("wéi geet et", "comment ça va"),
+    ("wéi geet's", "comment ça va"),
+    ("wéi heeschs du", "comment tu t'appelles"),
+    ("wéi heescht dir", "comment vous appelez-vous"),
+    ("ech heeschen", "je m'appelle"),
+    ("ech sinn", "je suis"),
+    ("du bass", "tu es"),
+    ("hien ass", "il est"),
+    ("mir sinn", "nous sommes"),
+    ("dir sidd", "vous êtes"),
+    ("ech hunn", "j'ai"),
+    ("du hues", "tu as"),
+    ("hien huet", "il a"),
+    ("mir hunn", "nous avons"),
+    ("dir hutt", "vous avez"),
+    ("ech hat", "j'avais"),
+    ("ech war", "j'étais"),
+    ("ech ginn", "je vais"),
+    ("du gees", "tu vas"),
+    ("hien geet", "il va"),
+    ("ech muss", "je dois"),
+    ("ech kann", "je peux"),
+    ("ech wëll", "je veux"),
+    ("ech hätt gär", "je voudrais"),
+    ("kanns du", "peux-tu"),
+    ("kënnt dir", "pouvez-vous"),
+    ("wëlls du", "veux-tu"),
+    ("hues du", "as-tu"),
+    ("bass du", "es-tu"),
+    ("wat maachs du", "que fais-tu"),
+    ("wou wunns du", "où habites-tu"),
+    ("wéini kënns du", "quand viens-tu"),
+    ("firwat net", "pourquoi pas"),
+    ("ech verstinn net", "je ne comprends pas"),
+    ("ech verstinn dat net", "je ne comprends pas cela"),
+    ("ech verstinn dat net ganz", "je ne comprends pas tout à fait"),
+    ("kënnt dir dat widderhuelen", "pouvez-vous répéter cela"),
+    ("méi lues", "plus lentement"),
+    ("méi séier", "plus vite"),
+    ("zu Fouss", "à pied"),
+    ("mat dem Auto", "en voiture"),
+    ("mat dem Bus", "en bus"),
+    ("mat dem Zuch", "en train"),
+    ("op der Aarbecht", "au travail"),
+    ("doheem", "à la maison"),
+    ("do heem", "à la maison"),
+    ("an d'Schoul", "à l'école"),
+    ("an d'Vakanz", "en vacances"),
+    ("an d'fräi", "dehors/à l'air libre"),
+    ("fir d'éischt", "pour la première fois"),
+    ("zum Beispill", "par exemple"),
+    ("zum Schluss", "enfin/pour finir"),
+    ("zu gudder Lescht", "finalement"),
+    ("um Enn", "à la fin"),
+    ("um Ufank", "au début"),
+    ("am Ufank", "au début"),
+    ("am Laf", "au cours de"),
+    ("im Laf", "au cours de"),
+    ("a Mengem", "à mon avis"),
+    ("no menger Meenung", "selon moi"),
+    ("ech mengen", "je pense"),
+    ("ech mengen", "je crois"),
+    ("ech gleewen", "je crois"),
+    ("ech 웨ess net", "je ne sais pas"),
+    ("ech weess net", "je ne sais pas"),
+    ("dat weess ech net", "je ne sais pas"),
+    ("kee Problem", "pas de problème"),
+    ("keen Problem", "pas de problème"),
+    ("dat mécht näischt", "ça ne fait rien"),
+    ("dat deet näischt", "ça ne fait rien"),
+    ("et deet näischt", "ça ne fait rien"),
+    ("villmools merci", "merci beaucoup"),
+    ("villmols merci", "merci beaucoup"),
+    ("merci villmols", "merci beaucoup"),
+    ("schéinen Dag", "bonne journée"),
+    ("schéinen Owend", "bonne soirée"),
+    ("gutt Nuecht", "bonne nuit"),
+    ("gutte Moien", "bonjour"),
+    ("gutte Mëtteg", "bon midi"),
+    ("gutte Owend", "bonsoir"),
+    ("wéi spel", "comment"),
+]
+
+# Motifs grammaticaux détectés → explication
+GRAMMAR_PATTERNS: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\b(hunn|hu|hues|huet|hutt|hat|has|haten)\b\s+\w+", re.I),
+     "Passé composé avec « hunn » (avoir) : auxiliaire conjugué + participe passé."),
+    (re.compile(r"\bnet\b|\bnët\b", re.I),
+     "Négation avec « net » : se place généralement après le verbe conjugué."),
+    (re.compile(r"\b(keen|kee|keng|kees)\b", re.I),
+     "Négation d'un nom avec « keen/kee/keng » (= ne… pas de, aucun)."),
+    (re.compile(r"\b(gëtt|ginn|gouf|gët)\b", re.I),
+     "« ginn » sert de verbe passif (être + participe) ou de verbe « devenir »."),
+    (re.compile(r"\b(kann|kënns|kënnt|muss|wëll|soll|däerf|wäert)\b", re.I),
+     "Verbe modal : le modal se conjugue, l'infinitif du verbe principal va en fin de phrase."),
+    (re.compile(r"\bze\b\s+\w+", re.I),
+     "Infinitif avec « ze » : équivalent de « à/de + infinitif » en français."),
+    (re.compile(r"\b(datt|ob|wann|well)\b", re.I),
+     "Subordonnée : en luxembourgeois, le verbe conjugué va en fin de subordonnée."),
+    (re.compile(r"\b(mäi|meng|deng|säi|seng|eis|eise| hire)\w*\b", re.I),
+     "Possessif : s'accorde avec le nom possédé (genre et nombre)."),
+    (re.compile(r"\b(zwéin|zwee|dräi|véier|fënnef|sechs|siwen|aacht|néng|zéng|zwanzeg|drësseg)\b", re.I),
+     "Nombre : en luxembourgeois, l'unité se place avant la dizaine (ex. fënnef + zwanzeg = cinquante)."),
+    (re.compile(r"\b(wou|wéi|wat|wéini|firwat|wien)\b", re.I),
+     "Mot interrogatif en tête de phrase, suivi du verbe conjugué."),
+    (re.compile(r"\bsech\b", re.I),
+     "Verbe pronominal avec « sech » (équiv. de « se » en français)."),
+    (re.compile(r"\b(erëm|zeréck|fort|ewech|eran|eraus|erof|erop|op|zu|of|an)\b\s*$", re.I),
+     "Particule séparable : elle se détache du verbe et va en fin de phrase."),
+    (re.compile(r"\bviru\b", re.I),
+     "« viru » + durée = « il y a » (ex. viru Kuerzem = récemment)."),
+    (re.compile(r"\bzënter\b", re.I),
+     "« zënter » = « depuis » (temps)."),
+]
+
+POS_LABELS: dict[str, str] = {
+    "SUBST": "nom", "VRB": "verbe", "ADJ": "adjectif", "ADV": "adverbe",
+    "PRON": "pronom", "CONJ": "conjonction", "PREP": "préposition",
+    "NB": "nombre", "INTERJ": "interjection", "PART": "particule", "ART": "article",
+}
+
+TOKEN_RE = re.compile(r"\x00\d+\x00|[a-zA-Zäöüßéèêëàâäîïôöùûüç'’-]+|[^\s\w]")
+
+
+def norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s.replace("’", "'")).strip().rstrip(".,;:!?").lower()
+
+
+def build_lookup(pack: dict) -> dict[str, tuple[str, str]]:
+    """lemma/formes → (glose FR, label POS)."""
+    lookup: dict[str, tuple[str, str]] = {}
+    for lex in pack["lexemes"]:
+        gloss = lex["senses"][0]["gloss_fr"] if lex.get("senses") else "?"
+        pos = POS_LABELS.get(lex.get("pos", ""), lex.get("pos", ""))
+        lookup[lex["lemma"].lower()] = (gloss, pos)
+        for form in lex.get("forms", []):
+            lookup.setdefault(form["form"].lower(), (gloss, pos))
+    return lookup
+
+
+def translate_sentence(
+    text: str, lookup: dict[str, tuple[str, str]]
+) -> tuple[str, list[tuple[str, str]]]:
+    """Traduction mot-à-mot + liste (mot LB, traduction FR) pour l'explication."""
+    words: list[tuple[str, str]] = []
+
+    # 1) Remplacer les expressions multi-mots par des placeholder (casse préservée)
+    remaining = text
+    placeholder_map: dict[str, str] = {}
+    for lb, fr in sorted(MULTI_WORD, key=lambda x: -len(x[0])):
+        pattern = re.compile(r"(?<![a-zA-Zäöüß])" + re.escape(lb) + r"(?![a-zA-Zäöüß])", re.I)
+        m = pattern.search(remaining)
+        if m:
+            key = f"\x00{len(placeholder_map)}\x00"
+            placeholder_map[key] = fr
+            remaining = remaining[: m.start()] + f" {key} " + remaining[m.end():]
+
+    tokens = TOKEN_RE.findall(remaining)
+    fr_parts: list[str] = []
+    for tok in tokens:
+        if tok.startswith("\x00"):
+            fr = placeholder_map.get(tok, "")
+            fr_parts.append(fr)
+            continue
+        low = tok.lower()
+        # Ponctuation : garder telle quelle
+        if not re.match(r"[a-zäöüß''-]", low):
+            fr_parts.append(tok)
+            continue
+        clean = low.strip("'’-")
+        if not clean:
+            fr_parts.append(tok)
+            continue
+        # Élisions : d', op', an', etc.
+        if "'" in low:
+            parts = low.split("'")
+            base = parts[-1]
+            prefix = "'".join(parts[:-1]) + "'"
+            prefix_fr = FUNCTION_WORDS.get(prefix, FUNCTION_WORDS.get(prefix.rstrip("'"), ""))
+            base_fr = FUNCTION_WORDS.get(base) or lookup.get(base, (base, ""))[0]
+            combined = (prefix_fr + base_fr) if prefix_fr else base_fr
+            fr_parts.append(combined)
+            words.append((tok, combined))
+            continue
+        if clean in FUNCTION_WORDS:
+            fr = FUNCTION_WORDS[clean]
+        elif clean in lookup:
+            fr = lookup[clean][0]
+        elif tok[0].isupper() and len(tok) > 2 and clean not in FUNCTION_WORDS:
+            fr = tok  # nom propre probable : garder tel quel
+        else:
+            fr = f"[{tok}]"  # mot inconnu : entre crochets pour relecture
+        fr_parts.append(fr)
+        words.append((tok, fr))
+
+    # Réassembler
+    fr_text = " ".join(p for p in fr_parts if p)
+    fr_text = re.sub(r"\s+([,.;:!?])", r"\1", fr_text)
+    fr_text = re.sub(r"\s+", " ", fr_text).strip()
+    if fr_text:
+        fr_text = fr_text[0].upper() + fr_text[1:]
+    return fr_text, words
+
+
+def detect_grammar(text: str) -> list[str]:
+    notes: list[str] = []
+    seen: set[str] = set()
+    for pattern, note in GRAMMAR_PATTERNS:
+        if pattern.search(text) and note not in seen:
+            seen.add(note)
+            notes.append(note)
+    return notes[:3]
+
+
+def build_explanation(lexeme: dict, text: str, words: list[tuple[str, str]]) -> str:
+    """Construit l'explication : mot clé + grammaire + décomposition."""
+    lemma = lexeme["lemma"]
+    gloss = lexeme["senses"][0]["gloss_fr"] if lexeme.get("senses") else "?"
+    pos = POS_LABELS.get(lexeme.get("pos", ""), lexeme.get("pos", ""))
+    lines: list[str] = []
+    lines.append(f"Mot clé : « {lemma} » = {gloss} ({pos}).")
+    grammar = detect_grammar(text)
+    lines.extend(grammar)
+    breakdown = [
+        f"{lb} = {fr}"
+        for lb, fr in words
+        if fr and not fr.startswith("[") and fr != lb and len(fr) < 40
+    ]
+    if breakdown:
+        lines.append("Décomposition : " + " · ".join(breakdown[:12]))
+    return "\n".join(lines)
+
+
+def main() -> int:
+    pack_path = REPO / "public/packs/lb-fr/pack.json"
+    out_path = REPO / "public/packs/lb-fr/examples_fr.json"
+    pack = json.loads(pack_path.read_text(encoding="utf-8"))
+    lookup = build_lookup(pack)
+
+    doc = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {
+        "schema_version": 1, "lang": "lb", "status": "draft", "examples_fr": {},
+    }
+
+    generated = 0
+    kept = 0
+    for lex in pack["lexemes"]:
+        lex_id = lex["id"]
+        for ex in lex.get("examples", []):
+            text = ex["text"].strip()
+            existing = doc["examples_fr"].get(lex_id, {}).get(text)
+            # Ne pas écraser une traduction validée par un humain
+            if existing and existing.get("status") == "validated":
+                kept += 1
+                continue
+            # Ne pas écraser une draft existante issue du SEED (meilleure qualité)
+            if existing and existing.get("fr") and not existing.get("note"):
+                kept += 1
+                continue
+            fr_text, words = translate_sentence(text, lookup)
+            note = build_explanation(lex, text, words)
+            doc["examples_fr"].setdefault(lex_id, {})[text] = {
+                "fr": fr_text,
+                "status": "draft",
+                "note": note,
+            }
+            generated += 1
+
+    out_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    total = sum(len(v) for v in doc["examples_fr"].values())
+    print(f"{generated} générées, {kept} conservées, {total} total dans {out_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

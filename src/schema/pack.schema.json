@@ -78,7 +78,8 @@
               "text": { "type": "string", "description": "Phrase en langue cible" },
               "fr": { "type": "string", "description": "Traduction en langue source" },
               "fr_status": { "enum": ["draft", "validated"] },
-              "audio": { "type": ["string", "null"], "description": "Fichier audio relatif au paquet, même origine" }
+              "audio": { "type": ["string", "null"], "description": "Fichier audio relatif au paquet, même origine" },
+              "note": { "type": "string", "description": "Explication pédagogique : mot clé, points de grammaire, décomposition mot-à-mot" }
             }
           }
         },

@@ -20,7 +20,9 @@ export async function loadPack(lang: string, sourceLang = 'fr'): Promise<Pack> {
   try {
     const tRes = await fetch(`${BASE}packs/${key}/examples_fr.json`);
     if (tRes.ok) {
-      const t = (await tRes.json()) as { examples_fr?: Record<string, Record<string, { fr: string; status: string }>> };
+      const t = (await tRes.json()) as {
+        examples_fr?: Record<string, Record<string, { fr: string; status: string; note?: string }>>;
+      };
       for (const lex of pack.lexemes) {
         const byText = t.examples_fr?.[lex.id];
         if (!byText) continue;
@@ -29,7 +31,8 @@ export async function loadPack(lang: string, sourceLang = 'fr'): Promise<Pack> {
           const tr = byText[key] ?? byText[Object.keys(byText).find((k) => normKey(k) === normKey(key)) ?? ''];
           if (tr) {
             ex.fr = tr.fr;
-            ex.fr_status = 'draft';
+            ex.fr_status = tr.status === 'validated' ? 'validated' : 'draft';
+            if (tr.note) ex.note = tr.note;
           }
         }
       }

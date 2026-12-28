@@ -39,6 +39,9 @@ export interface ClozeExercise {
   lexeme: Lexeme;
   prompt: string; // phrase avec ___ à la place du lemme
   answer: string;
+  fullSentence: string; // phrase complète en langue cible
+  translation: string; // traduction FR de la phrase
+  note?: string; // explication pédagogique
 }
 
 export function makeCloze(lexeme: Lexeme): ClozeExercise | null {
@@ -47,13 +50,23 @@ export function makeCloze(lexeme: Lexeme): ClozeExercise | null {
   );
   if (!ex) return null;
   const re = new RegExp(escapeRegExp(lexeme.lemma), 'i');
-  return { lexeme, prompt: ex.text.replace(re, '___'), answer: lexeme.lemma };
+  return {
+    lexeme,
+    prompt: ex.text.replace(re, '___'),
+    answer: lexeme.lemma,
+    fullSentence: ex.text,
+    translation: ex.fr,
+    note: ex.note,
+  };
 }
 
 export interface WordOrderExercise {
   lexeme: Lexeme;
   tokens: string[]; // tokens mélangés
   solution: string[];
+  fullSentence: string; // phrase complète en langue cible
+  translation: string; // traduction FR de la phrase
+  note?: string; // explication pédagogique
 }
 
 export function makeWordOrder(lexeme: Lexeme, rng: () => number = Math.random): WordOrderExercise | null {
@@ -65,7 +78,14 @@ export function makeWordOrder(lexeme: Lexeme, rng: () => number = Math.random): 
     const j = Math.floor(rng() * (i + 1));
     [tokens[i], tokens[j]] = [tokens[j], tokens[i]];
   }
-  return { lexeme, tokens, solution };
+  return {
+    lexeme,
+    tokens,
+    solution,
+    fullSentence: ex.text,
+    translation: ex.fr,
+    note: ex.note,
+  };
 }
 
 function escapeRegExp(s: string): string {

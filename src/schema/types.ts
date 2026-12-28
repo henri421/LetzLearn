@@ -39,6 +39,7 @@ export interface Example {
   fr: string;
   fr_status: 'draft' | 'validated';
   audio: string | null;
+  note?: string;
 }
 
 export interface LexemeAudio {

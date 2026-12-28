@@ -119,6 +119,17 @@ export default function Phrases({ lang, onExit }: Props) {
           ) : (
             <div className={checked ? 'feedback ok' : 'feedback ko'}>
               <p>{checked ? 'Correct !' : `Réponse : ${cloze.answer}`}</p>
+              <p className="sentence-full">{cloze.fullSentence}</p>
+              {cloze.translation && (
+                <p className="sentence-translation">{cloze.translation}</p>
+              )}
+              {cloze.note && (
+                <div className="sentence-note">
+                  {cloze.note.split('\n').map((line, i) => (
+                    <p key={i}>{line}</p>
+                  ))}
+                </div>
+              )}
               <button className="primary" onClick={nextCloze}>
                 Phrase suivante
               </button>
@@ -156,6 +167,17 @@ export default function Phrases({ lang, onExit }: Props) {
           ) : (
             <div className={checked ? 'feedback ok' : 'feedback ko'}>
               <p>{checked ? 'Correct !' : `Réponse : ${order.solution.join(' ')}`}</p>
+              <p className="sentence-full">{order.fullSentence}</p>
+              {order.translation && (
+                <p className="sentence-translation">{order.translation}</p>
+              )}
+              {order.note && (
+                <div className="sentence-note">
+                  {order.note.split('\n').map((line, i) => (
+                    <p key={i}>{line}</p>
+                  ))}
+                </div>
+              )}
               <button className="primary" onClick={nextOrder}>
                 Phrase suivante
               </button>

@@ -191,16 +191,25 @@ export default function Session({ lang, onExit }: Props) {
           {(() => {
             const ex = item.lexeme.examples.find((e) => e.fr) ?? item.lexeme.examples[0];
             return ex ? (
-              <p className="example-line">
-                {highlightLemma(ex.text, item.lexeme.lemma).map((segment, i) =>
-                  segment.match ? (
-                    <strong key={i} className="example-hit">{segment.text}</strong>
-                  ) : (
-                    <span key={i}>{segment.text}</span>
-                  ),
+              <>
+                <p className="example-line">
+                  {highlightLemma(ex.text, item.lexeme.lemma).map((segment, i) =>
+                    segment.match ? (
+                      <strong key={i} className="example-hit">{segment.text}</strong>
+                    ) : (
+                      <span key={i}>{segment.text}</span>
+                    ),
+                  )}
+                  {ex.fr && <span className="example-fr"> — {ex.fr}</span>}
+                </p>
+                {ex.note && (
+                  <div className="sentence-note">
+                    {ex.note.split('\n').map((line, i) => (
+                      <p key={i}>{line}</p>
+                    ))}
+                  </div>
                 )}
-                {ex.fr && <span className="example-fr"> — {ex.fr}</span>}
-              </p>
+              </>
             ) : null;
           })()}
           {item.lexeme.audio?.file && pack && (

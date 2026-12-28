@@ -38,6 +38,7 @@ const exampleSchema = z.object({
   fr: z.string(), // vide tant que la traduction n'est pas relue (fr_status = draft)
   fr_status: z.enum(['draft', 'validated']),
   audio: z.string().nullable(),
+  note: z.string().optional(), // explication pédagogique (mot clé, grammaire, décomposition)
 });
 
 const audioSchema = z.object({
