@@ -640,6 +640,235 @@ FUNCTION_WORDS: dict[str, str] = {
     "opallee": "en tout cas",
 }
 
+# ---------------------------------------------------------------------------
+# Compléments v2 : formes fléchies fréquentes et corrections
+# (fusionnés dans FUNCTION_WORDS au chargement, ces valeurs priment)
+# ---------------------------------------------------------------------------
+FUNCTION_WORDS_V2: dict[str, str] = {
+    # --- Demonstratifs fléchis ---
+    "dee": "ce", "deem": "ce", "deen": "ce", "deene": "ces", "deenen": "ces",
+    "där": "de la/du", "dësem": "ce", "dëser": "cette", "dëses": "cette",
+    "jene": "cela", "jenem": "celui", "jener": "celui",
+    # --- Possessifs fléchis (datif/accusatif) ---
+    "mengem": "mon", "menger": "ma/mon", "menges": "mon",
+    "dengem": "ton", "denger": "ta/ton", "denges": "ton",
+    "sengem": "son", "senger": "sa/son", "senges": "son",
+    "hirem": "son/leur", "hirer": "sa/leur", "hire": "leurs",
+    "eisem": "notre", "eiser": "notre", "eist": "notre",
+    "däi": "ton", "däin": "ton",
+    # --- Adjectifs fléchis ---
+    "neie": "nouveau", "nees": "nouveau", "neit": "nouveau", "neien": "nouveaux",
+    "neier": "nouvelle", "neies": "nouvelle",
+    "nächst": "prochain", "nächste": "prochaine", "nächsten": "prochains",
+    "lescht": "dernier", "leschte": "dernière", "leschten": "derniers",
+    "ganzen": "tous/entiers", "ganze": "toute/entière", "ganzt": "tout",
+    "klenge": "petit", "klengen": "petits", "klenger": "petite",
+    "grousse": "grand", "groussen": "grands", "grousser": "grande",
+    "déck": "gros/épais", "décke": "grosse", "décken": "gros",
+    "schéi": "beau", "schéie": "belle", "schéien": "beaux",
+    "besser": "meilleur", "bessere": "meilleure", "besseren": "meilleurs",
+    "verschidde": "différent", "verschiddene": "différente", "verschiddenen": "différents",
+    "stänneg": "constant", "stännege": "constante",
+    "léifsten": "préférés", "léifste": "préférée",
+    "fréier": "plus tôt/ancien", "fréiere": "plus tôt/ancienne",
+    "héije": "haute", "héijen": "hauts",
+    "déije": "profonde", "déijen": "profonds",
+    "waarme": "chaude", "waarmen": "chauds",
+    "kale": "froide", "kalen": "froids",
+    "wichtege": "importante", "wichtegen": "importants",
+    "richtege": "correcte", "richtegen": "corrects",
+    "einfach": "simple", "einfache": "simple", "einfachen": "simples",
+    "schwéiere": "difficile", "schwéieren": "difficiles",
+    "laange": "longue", "laangen": "longs",
+    "kuerze": "courte", "kuerzen": "courts",
+    "gudde": "bon", "guddes": "bon", "gudden": "bons", "guddes": "bonne",
+    # --- Verbes conjugués manquants ---
+    "kanns": "peux", "konnt": "pouvais", "konnt": "pouvais",
+    "gi": "donne", "ginn": "donnez/devenir",
+    "gaangen": "allés", "gaard": "allé",
+    "läggs": "couché", "leit": "gens",
+    "vergëss": "oublie", "vergiess": "oublie", "vergies": "oublies",
+    " vergiess": "oublié", "vergiess": "oublié",
+    "hate": "aviez/avaient", "hatt": "avait",
+    "gäer": "volontiers", "gäeren": "volontiers", "gäer": "volontiers",
+    "maachen": "faites/faites",
+    "géifs": "donnerais", "géift": "donnerait",
+    "wësst": "savez/sait", "wësse": "savoir/savez",
+    "kënnt": "connaissez/venez/peut",
+    "géifs": "donnerais", "wier": "serais/étiez",
+    "wieren": "seriez/étiez", "wäer": "serait/était",
+    "sinn": "sont/être", "seid": "soyez/êtes",
+    "huet": "a", "hunn": "avons/ont", "hues": "as",
+    "hutt": "avez", "hat": "avait", "haten": "aviez/avaient",
+    # --- Nombres ---
+    "zwou": "deux", "zwoo": "deux",
+    # --- Prépositions/adverbes manquants ---
+    "un": "à", "u": "à", "um": "à le/sur le",
+    "virun": "devant/il y a", "virum": "il y a/devant le",
+    "zou": "trop/fermé", "zou": "fermé/trop",
+    "tëschent": "entre", "tësch": "entre",
+    "laanscht": "le long de", "laang": "le long de/long",
+    "bal": "bientôt/presque", "just": "juste/instant",
+    "emol": "fois", "emol": "fois/une fois",
+    "nees": "de nouveau", "wa": "quand/comme",
+    "him": "lui", "hir": "elle/lui/leur",
+    "s": "se", "sech": "se",
+    "duer": "à travers", "duerch": "à travers",
+    # --- Noms fréquents manquants ---
+    "fro": "question", "froen": "questions",
+    "leit": "gens/personnes",
+    "bierger": "montagnes/citoyens", "bierg": "montagne",
+    "grenze": "frontière", "grenzen": "frontières",
+    "äerdbiewe": "tremblement de terre", "erdbiewe": "tremblement de terre",
+    "bauch": "ventre", "bauch": "ventre",
+    "anere": "autres", "aner": "autre", "anert": "autre",
+    "läit": "est couché/se trouve", "leit": "est couché",
+    "schroen": "grave/sérieux", "schro": "grave",
+    "vermësst": "disparu/manquant", "vermëssen": "manquer",
+    "joer": "an/année",
+    "euro": "euros",
+    "prozent": "%",
+    "meter": "mètres",
+    "kilo": "kilos", "kilogramm": "kilogrammes",
+    "stonn": "heure", "stonnen": "heures",
+    "minutt": "minute", "minutten": "minutes",
+    "sekonn": "seconde", "sekonnen": "secondes",
+    "auer": "heures",
+    "kapp": "tête", "képp": "têtes",
+    "hand": "main", "hänn": "mains",
+    "oori": "oreille", "oueren": "oreilles",
+    "nues": "nez", "mënd": "bouche",
+    "mënder": "bouches",
+    "zänn": "dents", "zant": "dent",
+    "häerz": "cœur", "häerzer": "cœurs",
+    "a": "et", "an": "et/dans",
+    # --- Corrections de sens ambigus ---
+    "frou": "content/heureux",
+    "gären": "volontiers", "gär": "volontiers",
+    "gudde": "bon", "gutt": "bon/bien",
+    # --- Mots grammaticaux supplémentaires ---
+    "gedeelt": "partagé/divisé",
+    "ville": "beaucoup",
+    "méi": "plus",
+    "esou": "ainsi/tel", "sou": "si/tel",
+    "genauso": "autant", "genausou": "autant",
+    "wéi": "comme/comment", "ewéi": "que/comme",
+    "als": "que/comme (comparaison)",
+    # --- Compléments v3 : mots inconnus fréquents restants ---
+    "ier": "à elle/lui", "däi": "ton", "däin": "ton", "sengen": "ses/leurs",
+    "gären": "volontiers", "grad": "juste/à l'instant", "meescht": "la plupart",
+    "meeschten": "la plupart", "meeschtens": "le plus souvent",
+    "bësse": "un peu", "bisschen": "un peu", "eleng": "seul",
+    "alle": "tous/toutes", "ale": "tous", "plus": "plus",
+    "heem": "à la maison", "doheem": "à la maison", "amgaang": "en train de",
+    "em": "au/à le", "anert": "autre", "anert": "autre",
+    "ganze": "toute/entière", "ganzer": "tout/entier", "ganzes": "tout",
+    "groussen": "grands", "grousser": "grande", "klengen": "petits",
+    "klenger": "petite", "klenge": "petit",
+    "wannechgelift": "s'il vous plaît", "wann ech gelift": "s'il vous plaît",
+    # Verbes supplémentaires
+    "geklappt": "marché/fonctionné", "klappt": "marche/fonctionne",
+    "schéngt": "semble/paraît", "schénge": "sembler/paraître", "geschéngt": "semblé",
+    "missen": "devoir/Manquer", "feelen": "manquer", "feelt": "manque",
+    "geruff": "appelé", "ruffen": "appeler", "riff": "appelle",
+    "ka": "peux (colloquial)", "hatt": "avait", "looss": "laisse",
+    "loossen": "laisser", "gelooss": "laissé",
+    "fuere": "conduisent/vont (véhicule)", "géi": "donne/va (colloquial)",
+    "ware": "étaient", "kruten": "reçurent", "kréien": "recevoir",
+    "operéiert": "opéré", "operéieren": "opérer",
+    "bléist": "reste", "bleiwen": "rester",
+    "verbessert": "amélioré", "verbesseren": "améliorer", "verbessert": "améliore",
+    "kënne": "pouvoir/connaître", "kenne": "connaissent/peuvent",
+    "komme": "viennent", "bekannt": "connu", "bekannte": "connue",
+    "derzou": "en plus/à cela", "derbai": "avec/présents",
+    "reservéieren": "réserver", "reservéiert": "réservé", "reservéiert": "réserve",
+    "réservéieren": "réserver",
+    # Adjectifs fléchis supplémentaires
+    "béiser": "meilleur", "béischte": "meilleur", "béischten": "meilleurs",
+    "schlëmmer": "pire/plus mauvais", "schlëmmst": "pire",
+    "héichst": "plus haut", "héichste": "plus haute",
+    "déifst": "plus bas/profond", "déifste": "plus profonde",
+    "laangst": "plus long", "laangste": "plus longue",
+    "kuerzest": "plus court", "kuerzeste": "plus courte",
+    # Noms supplémentaires
+    "dësch": "table", "dëscher": "tables", "stull": "chaise", "stull": "chaises",
+    "bett": "lit", "better": "lits", "schaf": "mouton", "schof": "moutons",
+    "honn": "chien", "hënn": "chiens", "katz": "chat", "kazen": "chats",
+    "vull": "oiseau", "vullen": "oiseaux", "fësch": "poisson", "fësch": "poissons",
+    "blumm": "fleur", "blummen": "fleurs", "bam": "arbre", "beem": "arbres",
+    "bierg": "montagne", "bierger": "montagnes", "dall": "vallée", "däller": "vallées",
+    "see": "lac", "séin": "lacs", "floss": "rivière", "flëss": "rivières",
+    "mier": "mer", "mier": "mers", "strand": "plage", "stränn": "plages",
+    "stad": "ville", "stied": "villes", "duerf": "village", "dierfer": "villages",
+    "land": "pays", "länner": "pays", "welt": "monde", "welten": "mondes",
+    "sonn": "soleil", "mound": "lune", "stär": "étoile", "stären": "étoiles",
+    "rement": "pluie", "schnéi": "neige", "wand": "vent", "wënn": "vents",
+    "wieder": "temps/météo", "hëtzt": "chaleur", "keelt": "froid",
+    "fréijoer": "printemps", "summer": "été", "hierscht": "automne", "wanter": "hiver",
+    "januar": "janvier", "februar": "février", "mäerz": "mars", "abrëll": "avril",
+    "mee": "mai", "juni": "juin", "juli": "juillet", "august": "août",
+    "september": "septembre", "oktober": "octobre", "november": "novembre", "dezember": "décembre",
+    "méindeg": "lundi", "déinste": "mardi", "mëttwoch": "mercredi",
+    "donnesch": "jeudi", "freide": "vendredi", "samsch": "samedi", "sonndeg": "dimanche",
+    # --- Compléments v4 : dernieres formes frequentes ---
+    " séngs": "es (colloquial)", "séngs": "es",
+    "leie": "laisser/poser", "gelee": "laissé/posé", "leie": "laissé",
+    "gespaant": "curieux/tendu", "gespaant": "curieux",
+    "opmécht": "ouvre", "opmaachen": "ouvrir", "opgemaach": "ouvert",
+    "danzen": "danser", "danzt": "danse", "gedanzt": "dansé",
+    "agelueden": "invité", "aluden": "inviter", "lët": "invite",
+    "opgetaucht": "apparu/surgi", "optauchen": "apparaître/surgir",
+    "enttäüscht": "déçu", "enttäuschen": "décevoir", "enttäuscht": "déçoit",
+    "bedeelegt": "associé/impliqué", "bedeelegen": "associer/impliquer",
+    "internationaler": "international", "international": "internationale",
+    "internationalen": "internationaux",
+    "är": "son/sa (colloquial)", "éischt": "premier", "éischte": "première",
+    "ënnerschriwwen": "signé", "ënnerschreiwen": "signer", "ënnerschreift": "signe",
+    "getraff": "rencontré/touché", "draffen": "rencontrer/toucher", "tréfft": "rencontre",
+    "schéinen": "beaux/belles", "schéine": "belle", "schéinen": "beaux",
+    "bestëmmt": "certain/déterminé", "bestëmmen": "déterminer/commander",
+    "gefält": "plaît", "gefalen": "plaire", "gefält": "plu",
+    "guer": "du tout/absolument", "guer": "du tout",
+    "probéiert": "essayé/goûté", "probéieren": "essayer/goûter", "probéiert": "essaie",
+    "erënnert": "rappelé/souvenu", "erënneren": "rappeler/souvenir",
+    "musst": "devais/dois (2ps)", "musse": "devoir (pl.)", "misse": "devoir (colloquial)",
+    "gespaart": "économisé/épargné", "spueren": "économiser/épargner",
+    "schwätz": "parle (colloquial)", "schwätzen": "parler",
+    "elauter": "rien que/uniquement", "elauder": "rien que",
+    "schneit": "neige", "schneien": "neiger", "geschneit": "neigé",
+    "mateneen": "ensemble/l'un avec l'autre", "zesummen": "ensemble",
+    "gestierzt": "renversé/tombé", "stierzen": "renverser/tomber",
+    "Verbrieche": "crime", "verbriechen": "crime", "verbriechen": "crimes",
+    "Prisong": "prison", "prisong": "prison",
+    "Kaddo": "cadeau", "kaddoe": "cadeaux", "geschenk": "cadeau", "geschenker": "cadeaux",
+    "Tickete": "billets/tickets", "ticket": "billet/ticket", "ticketen": "billets",
+    "Kino": "cinéma", "kino": "cinéma",
+    "Vakanz": "vacances", "vakanz": "vacances", "vakanzen": "vacances",
+    "Occasiounen": "occasions", "occasion": "occasion", "occasionen": "occasions",
+    "Pensionnairen": "retraités/pensionnaires", "pensionnaire": "retraité",
+    "Fläsch": "bouteille", "fläschen": "bouteilles",
+    "Kompromëss": "compromis", "kompromëss": "compromis",
+    "Waasser": "eau", "waasser": "eau",
+    "Wäin": "vin", "wäin": "vin", "wäiner": "vins",
+    "Presidence": "présidence", "presidence": "présidence",
+    "Konferenz": "conférence", "konferenz": "conférence", "konferenzen": "conférences",
+    "Nervesee": "nerveux/nerveuse (personne)", "nervesee": "nerveux",
+    "Fest": "fête", "fest": "fête", "fester": "fêtes",
+    "Verkaf": "vente", "verkaf": "vente", "verkaf": "ventes",
+    "Gewënn": "profit/bénéfice", "gewënn": "profit", "gewënner": "profits",
+    "Reaktioun": "réaction", "reaktioun": "réaction", "reaktiounen": "réactions",
+    "Papp": "papa/père", "papp": "papa", "pappen": "papas",
+    "Mëllech": "lait", "mëllech": "lait",
+    "Cousin": "cousin", "cousin": "cousin", "cousinen": "cousins",
+    "Länner": "pays", "land": "pays",
+    "Joer": "an/année", "joer": "an/année",
+    "Stad": "ville", "stad": "ville", "stied": "villes",
+    "Programm": "programme/émission", "programm": "programme",
+    "Kanal": "canal/chaîne", "kanal": "canal", "kanäl": "canaux",
+    "Hochzäiten": "mariages", "hochzäit": "mariage", "hochzäiten": "mariages",
+    "Pensionnairen": "retraités",
+}
+
 # Expressions multi-mots (reconnues avant les mots simples, plus long d'abord)
 MULTI_WORD: list[tuple[str, str]] = [
     ("viru kuerzem", "récemment"),
@@ -765,6 +994,23 @@ MULTI_WORD: list[tuple[str, str]] = [
     ("gutte Mëtteg", "bon midi"),
     ("gutte Owend", "bonsoir"),
     ("wéi spel", "comment"),
+    # ze + adjectif = trop + adjectif
+    ("ze kuerz", "trop court"),
+    ("ze spéit", "trop tard"),
+    ("ze fréi", "trop tôt"),
+    ("ze vill", "beaucoup trop"),
+    ("ze wéineg", "trop peu"),
+    ("ze deier", "trop cher"),
+    ("ze grouss", "trop grand"),
+    ("ze kleng", "trop petit"),
+    ("ze schwéier", "trop difficile"),
+    ("ze laang", "trop long"),
+    ("ze waarm", "trop chaud"),
+    ("ze kal", "trop froid"),
+    ("ze mid", "trop fatigué"),
+    ("ze midd", "trop fatigué"),
+    ("ze lues", "trop lent"),
+    ("ze séier", "trop rapide"),
 ]
 
 # Motifs grammaticaux détectés → explication
@@ -805,7 +1051,10 @@ POS_LABELS: dict[str, str] = {
     "NB": "nombre", "INTERJ": "interjection", "PART": "particule", "ART": "article",
 }
 
-TOKEN_RE = re.compile(r"\x00\d+\x00|[a-zA-Zäöüßéèêëàâäîïôöùûüç'’-]+|[^\s\w]")
+TOKEN_RE = re.compile(r"\x00\d+\x00|\d+(?:[.,]\d+)?|[a-zA-ZäöüßÄÖÜéèêëàâäîïôöùûüÉÈÊËÀÂÄÎÏÔÖÙÛÜçÇ'’-]+|[^\s\w]")
+
+# Fusion des compléments v2 (prioritaires sur les valeurs v1)
+FUNCTION_WORDS.update(FUNCTION_WORDS_V2)
 
 
 def norm(s: str) -> str:
@@ -849,8 +1098,12 @@ def translate_sentence(
             fr_parts.append(fr)
             continue
         low = tok.lower()
+        # Nombres : garder tels quels
+        if re.match(r"^\d+([.,]\d+)?$", tok):
+            fr_parts.append(tok)
+            continue
         # Ponctuation : garder telle quelle
-        if not re.match(r"[a-zäöüß''-]", low):
+        if not re.match(r"[a-zäöüßäöüéèêëàâäîïôöùûüç''-]", low):
             fr_parts.append(tok)
             continue
         clean = low.strip("'’-")
@@ -868,11 +1121,17 @@ def translate_sentence(
             fr_parts.append(combined)
             words.append((tok, combined))
             continue
-        if clean in FUNCTION_WORDS:
+        # Lookup sensible à la casse : en luxembourgeois, les noms sont capitalisés.
+        # Si le mot est capitalisé (et pas en début de phrase), on préfère le
+        # dictionnaire du pack (nom) aux mots-outils (souvent verbes/adjectifs).
+        is_capitalized = tok[0].isupper() and len(tok) > 1
+        if is_capitalized and clean in lookup and lookup[clean][1] in ("nom", "nombre"):
+            fr = lookup[clean][0]
+        elif clean in FUNCTION_WORDS:
             fr = FUNCTION_WORDS[clean]
         elif clean in lookup:
             fr = lookup[clean][0]
-        elif tok[0].isupper() and len(tok) > 2 and clean not in FUNCTION_WORDS:
+        elif is_capitalized and len(tok) > 2:
             fr = tok  # nom propre probable : garder tel quel
         else:
             fr = f"[{tok}]"  # mot inconnu : entre crochets pour relecture
