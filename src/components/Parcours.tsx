@@ -3,6 +3,7 @@ import { validateParcours, type Parcours, type Unit } from '../schema/parcours';
 import { themePackSchema, type Theme } from '../schema/theme';
 import { db } from '../db/database';
 import { currentUnit, isUnitDone } from '../engine/parcoursProgress';
+import { useBackHandler } from '../engine/navigation';
 
 interface Props {
   lang: string;
@@ -76,6 +77,14 @@ export default function Parcours({ lang, onBack, onOpenTheme }: Props) {
   const [themeDone, setThemeDone] = useState<Record<string, number>>({});
   const [selected, setSelected] = useState<Unit | null>(null);
   const [error, setError] = useState<string | null>(null);
+
+  useBackHandler(() => {
+    if (selected) {
+      setSelected(null);
+      return true;
+    }
+    return false;
+  }, [selected]);
 
   useEffect(() => {
     void (async () => {

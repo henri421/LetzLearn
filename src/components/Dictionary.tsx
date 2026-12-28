@@ -4,6 +4,7 @@ import { buildDictionary, searchDictionary } from '../engine/dictionary';
 import { audioUrl, loadPack } from '../engine/packLoader';
 import type { Pack } from '../schema/pack';
 import { validateParcours, type Parcours } from '../schema/parcours';
+import { useBackHandler } from '../engine/navigation';
 
 interface Props {
   lang: string;
@@ -31,6 +32,18 @@ export default function Dictionary({ lang, onExit }: Props) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+
+  useBackHandler(() => {
+    if (selectedId) {
+      setSelectedId(null);
+      return true;
+    }
+    if (query) {
+      setQuery('');
+      return true;
+    }
+    return false;
+  }, [selectedId, query]);
 
   useEffect(() => {
     let alive = true;

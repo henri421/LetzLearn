@@ -1353,3 +1353,29 @@ h2 {
     padding: 0 0.55rem;
   }
 }
+
+.exit-toast {
+  position: fixed;
+  bottom: 5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink, #1a1a1a);
+  color: var(--bg, #ffffff);
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: exit-toast-in 0.2s ease-out;
+}
+
+@keyframes exit-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}

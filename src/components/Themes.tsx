@@ -4,6 +4,7 @@ import { loadPack, audioUrl } from '../engine/packLoader';
 import type { Pack } from '../schema/pack';
 import { db } from '../db/database';
 import AudioButton from './AudioButton';
+import { useBackHandler } from '../engine/navigation';
 
 interface Props {
   lang: string;
@@ -26,6 +27,18 @@ export default function Themes({ lang, onExit, initialThemeId }: Props) {
   const [error, setError] = useState<string | null>(null);
   const [progress, setProgress] = useState<Record<string, number>>({});
   const [openCategory, setOpenCategory] = useState<string | null>(null);
+
+  useBackHandler(() => {
+    if (selected) {
+      setSelected(null);
+      return true;
+    }
+    if (openCategory) {
+      setOpenCategory(null);
+      return true;
+    }
+    return false;
+  }, [selected, openCategory]);
 
   useEffect(() => {
     void (async () => {
